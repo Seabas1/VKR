@@ -1,0 +1,48 @@
+{
+ "id": "municipal.pmo",
+ "schema": 1,
+ "title": "Численность населения по муниципалитетам",
+ "unit": "субъект или муниципалитет на дату среза",
+ "source": {
+  "name": "Росстат, бюллетень по МО (НЦСЭД)",
+  "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+  "date": "2024-01-01"
+ },
+ "rows": 46,
+ "size_mb": 0.01,
+ "fields": [
+  "municipality",
+  "population",
+  "code",
+  "code_source",
+  "level",
+  "as_of",
+  "source"
+ ],
+ "uses": [
+  "overview.py",
+  "finance.py",
+  "make_region_card.py"
+ ],
+ "limitations": [
+  "В наборе итог субъекта и отдельные районы и округа; итог не складывается с муниципальными строками."
+ ],
+ "built": "2026-12-18",
+ "availability": {
+  "status": "ready",
+  "checked_at": "2026-12-18T00:31:54.207334+00:00",
+  "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+  "reason": null,
+  "snapshot": {
+   "status": "ready",
+   "collected_at": "2026-12-18T00:31:54.207334+00:00",
+   "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+   "rows": 46,
+   "size_bytes": 13397,
+   "as_of": "2024-01-01"
+  },
+  "has_data": true
+ },
+ "status_file": "regions/tatarstan/data/municipal/status.json",
+ "file": "regions/tatarstan/data/municipal/mo_population.csv"
+}

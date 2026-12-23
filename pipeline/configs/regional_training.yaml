@@ -1,0 +1,17 @@
+# Подготовленные параметры для последующего обучения QLoRA
+generation:
+  base_model: "Qwen/Qwen3-1.7B"
+training:
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  learning_rate: 0.0002
+  num_epochs: 3
+  max_seq_len: 1536
+  batch_size: 1
+  grad_accum: 16
+  seed: 42
+  quant_type: nf4
+  double_quant: true
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+

@@ -1,0 +1,372 @@
+﻿indicator;period;value;unit;source
+business_credit_debt;2019-02-01;12361562.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-02-01;866935.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-02-01;7.013;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_credit_debt;2019-03-01;12351008.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-03-01;870734.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-03-01;7.05;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_credit_debt;2019-04-01;12344359.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-04-01;910948.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-04-01;7.379;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_credit_debt;2019-05-01;12455285.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-05-01;921835.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-05-01;7.401;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_credit_debt;2019-06-01;12529432.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-06-01;978033.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-06-01;7.806;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_credit_debt;2019-07-01;12600769.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-07-01;969279.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-07-01;7.692;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2019-07-01;10190601.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2019-08-01;12649846.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-08-01;973733.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-08-01;7.698;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2019-08-01;10256297.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2019-09-01;13054839.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-09-01;967137.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-09-01;7.408;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2019-09-01;10477241.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2019-10-01;12918652.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-10-01;966676.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-10-01;7.483;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2019-10-01;10345871.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2019-11-01;12966170.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-11-01;977043.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-11-01;7.535;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2019-11-01;10355702.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2019-12-01;13026008.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2019-12-01;926907.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2019-12-01;7.116;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2019-12-01;10412615.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-01-01;13210157.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-01-01;908906.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-01-01;6.88;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-01-01;10702550.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-02-01;13184617.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-02-01;913029.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-02-01;6.925;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-02-01;10600685.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-03-01;13209609.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-03-01;878830.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-03-01;6.653;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-03-01;10790585.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-04-01;14097294.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-04-01;893298.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-04-01;6.337;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-04-01;11323349.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-05-01;14292252.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-05-01;889792.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-05-01;6.226;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-05-01;11278450.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-06-01;14117542.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-06-01;895996.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-06-01;6.347;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-06-01;11062272.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-07-01;14360918.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-07-01;948264.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-07-01;6.603;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-07-01;11083915.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-08-01;14679902.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-08-01;1030259.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-08-01;7.018;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-08-01;11330217.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-09-01;14918624.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-09-01;1039403.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-09-01;6.967;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-09-01;11374749.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-10-01;15341226.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-10-01;1061245.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-10-01;6.918;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-10-01;11632848.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-11-01;15509713.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-11-01;1052335.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-11-01;6.785;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-11-01;11543375.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2020-12-01;15411508.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2020-12-01;1021604.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2020-12-01;6.629;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2020-12-01;11404455.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-01-01;15123082.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-01-01;1027046.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-01-01;6.791;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-01-01;11978759.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-02-01;15202574.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-02-01;1024336.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-02-01;6.738;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-02-01;11785984.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-03-01;15132853.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-03-01;1024286.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-03-01;6.769;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-03-01;11648556.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-04-01;15315420.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-04-01;1009399.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-04-01;6.591;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-04-01;11735545.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-05-01;15593360.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-05-01;999800.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-05-01;6.412;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-05-01;11981006.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-06-01;15690745.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-06-01;1004106.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-06-01;6.399;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-06-01;11760824.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-07-01;15872880.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-07-01;1557558.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-07-01;9.813;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-07-01;11722095.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-08-01;16110582.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-08-01;1488920.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-08-01;9.242;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-08-01;11871790.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-09-01;16411212.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-09-01;1513225.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-09-01;9.221;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-09-01;11898873.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-10-01;16593797.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-10-01;1504672.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-10-01;9.068;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-10-01;11893743.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-11-01;16815799.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-11-01;1516205.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-11-01;9.017;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-11-01;11877542.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2021-12-01;17173584.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2021-12-01;1672676.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2021-12-01;9.74;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2021-12-01;12091122.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-01-01;16987016.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-01-01;1656284.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-01-01;9.75;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-01-01;12631750.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-02-01;16972154.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-02-01;1671260.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-02-01;9.847;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-02-01;12573425.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-03-01;17525454.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-03-01;1664537.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-03-01;9.498;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-03-01;12214224.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-04-01;17456093.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-04-01;1784347.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-04-01;10.222;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-04-01;11965171.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-05-01;17314249.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-05-01;1774857.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-05-01;10.251;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-05-01;11741462.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-06-01;17005312.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-06-01;1743589.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-06-01;10.253;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-06-01;11411590.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-07-01;16734920.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-07-01;1596411.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-07-01;9.539;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-07-01;11024382.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-08-01;17229884.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-08-01;1605974.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-08-01;9.321;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-08-01;11500538.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-09-01;17889576.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-09-01;1575010.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-09-01;8.804;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-09-01;11430506.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-10-01;18042369.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-10-01;1563982.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-10-01;8.668;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-10-01;11059751.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-11-01;18367723.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-11-01;1580720.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-11-01;8.606;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-11-01;11190133.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2022-12-01;18680551.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2022-12-01;1589793.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2022-12-01;8.51;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2022-12-01;11248154.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-01-01;19471360.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-01-01;1635495.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-01-01;8.399;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-01-01;12435709.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-02-01;19397365.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-02-01;1662579.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-02-01;8.571;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-02-01;12233560.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-03-01;20318086.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-03-01;1641421.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-03-01;8.079;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-03-01;12514746.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-04-01;20884914.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-04-01;1624135.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-04-01;7.777;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-04-01;12601439.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-05-01;21480103.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-05-01;1662757.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-05-01;7.741;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-05-01;12883169.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-06-01;21830435.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-06-01;1672446.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-06-01;7.661;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-06-01;13006172.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-07-01;22248090.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-07-01;1673362.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-07-01;7.521;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-07-01;13371604.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-08-01;22915721.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-08-01;1682185.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-08-01;7.341;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-08-01;13627234.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-09-01;23412604.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-09-01;1681226.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-09-01;7.181;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-09-01;13897202.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-10-01;23993272.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-10-01;1663308.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-10-01;6.932;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-10-01;14003493.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-11-01;24495511.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-11-01;1645411.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-11-01;6.717;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-11-01;14116956.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2023-12-01;24934151.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2023-12-01;1645800.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2023-12-01;6.601;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2023-12-01;14311478.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-01-01;25122244.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-01-01;1571328.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-01-01;6.255;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-01-01;15416064.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-02-01;25114708.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-02-01;1582464.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-02-01;6.301;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-02-01;15367882.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-03-01;25575855.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-03-01;1594115.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-03-01;6.233;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-03-01;15752386.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-04-01;26191796.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-04-01;1596485.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-04-01;6.095;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-04-01;16105613.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-05-01;26639391.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-05-01;1589821.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-05-01;5.968;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-05-01;16474905.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-06-01;27258291.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-06-01;1595268.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-06-01;5.852;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-06-01;16778963.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-07-01;27300003.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-07-01;1634877.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-07-01;5.989;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-07-01;16851383.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-08-01;27800978.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-08-01;1635661.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-08-01;5.883;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-08-01;17194087.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-09-01;28663094.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-09-01;1604511.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-09-01;5.598;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-09-01;17545355.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-10-01;29523359.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-10-01;1612766.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-10-01;5.463;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-10-01;17877651.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-11-01;30618103.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-11-01;1611211.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-11-01;5.262;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-11-01;18257360.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2024-12-01;31061326.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2024-12-01;1564182.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2024-12-01;5.036;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2024-12-01;19171495.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-01-01;31366173.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-01-01;1573040.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-01-01;5.015;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-01-01;20275323.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-02-01;30551820.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-02-01;1598559.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-02-01;5.232;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-02-01;20749001.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-03-01;30445535.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-03-01;1593329.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-03-01;5.233;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-03-01;20386601.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-04-01;30860719.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-04-01;1611836.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-04-01;5.223;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-04-01;20059750.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-05-01;31131773.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-05-01;1566821.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-05-01;5.033;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-05-01;20383117.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-06-01;31251160.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-06-01;1571565.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-06-01;5.029;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-06-01;20268104.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-07-01;31303813.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-07-01;1586915.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-07-01;5.069;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-07-01;20321817.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-08-01;31419344.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-08-01;1579267.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-08-01;5.026;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-08-01;20548938.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-09-01;31614909.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-09-01;1576950.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-09-01;4.988;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-09-01;20353152.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-10-01;32372317.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-10-01;1612923.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-10-01;4.982;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-10-01;20222852.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-11-01;32787809.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-11-01;1660372.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-11-01;5.064;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-11-01;20608396.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2025-12-01;33152469.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2025-12-01;1654496.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2025-12-01;4.991;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2025-12-01;20484710.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-01-01;33526478.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-01-01;1572251.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-01-01;4.69;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-01-01;21399843.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-02-01;33127467.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-02-01;1574092.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-02-01;4.752;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-02-01;21106455.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-03-01;33149609.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-03-01;1577476.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-03-01;4.759;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-03-01;21574570.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-04-01;33403623.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-04-01;1606748.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-04-01;4.81;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-04-01;21590149.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-05-01;33573109.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-05-01;1632908.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-05-01;4.864;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-05-01;21890758.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-06-01;33797808.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-06-01;1667995.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-06-01;4.935;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-06-01;21622238.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-07-01;34194791.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-07-01;1617360.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-07-01;4.73;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-07-01;21734537.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-08-01;35099511.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-08-01;1621882.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-08-01;4.621;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-08-01;21829633.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-09-01;35626072.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-09-01;1641554.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-09-01;4.608;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-09-01;22009988.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-10-01;35680020.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-10-01;1665823.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-10-01;4.669;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-10-01;21735723.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx
+business_credit_debt;2026-11-01;36172122.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_debt;2026-11-01;1663165.0;млн руб.;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+business_overdue_share;2026-11-01;4.598;%;https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx
+household_deposits_excl_escrow;2026-11-01;21909433.0;млн руб.;https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx

@@ -1,0 +1,729 @@
+{
+ "version": 1,
+ "default": "saratovskaya",
+ "districts": {
+  "central-fed-district": {
+   "title": "Центральный",
+   "url": "https://download.geofabrik.de/russia/central-fed-district-latest.osm.pbf"
+  },
+  "northwestern-fed-district": {
+   "title": "Северо-Западный",
+   "url": "https://download.geofabrik.de/russia/northwestern-fed-district-latest.osm.pbf"
+  },
+  "south-fed-district": {
+   "title": "Южный",
+   "url": "https://download.geofabrik.de/russia/south-fed-district-latest.osm.pbf"
+  },
+  "north-caucasus-fed-district": {
+   "title": "Северо-Кавказский",
+   "url": "https://download.geofabrik.de/russia/north-caucasus-fed-district-latest.osm.pbf"
+  },
+  "volga-fed-district": {
+   "title": "Приволжский",
+   "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf"
+  },
+  "ural-fed-district": {
+   "title": "Уральский",
+   "url": "https://download.geofabrik.de/russia/ural-fed-district-latest.osm.pbf"
+  },
+  "siberian-fed-district": {
+   "title": "Сибирский",
+   "url": "https://download.geofabrik.de/russia/siberian-fed-district-latest.osm.pbf"
+  },
+  "far-eastern-fed-district": {
+   "title": "Дальневосточный",
+   "url": "https://download.geofabrik.de/russia/far-eastern-fed-district-latest.osm.pbf"
+  },
+  "crimean-fed-district": {
+   "title": "Крымский",
+   "url": "https://download.geofabrik.de/russia/crimean-fed-district-latest.osm.pbf"
+  },
+  "kaliningrad": {
+   "title": "Калининградская",
+   "url": "https://download.geofabrik.de/russia/kaliningrad/kaliningrad-latest.osm.pbf"
+  }
+ },
+ "regions": {
+  "adygeya": {
+   "code2": 1,
+   "name": "Республика Адыгея",
+   "trudvsem_code": "0100000000000",
+   "rosstat_match": "Республика Адыгея",
+   "district": "south-fed-district",
+   "rosstat_hits": 11
+  },
+  "bashkortostan": {
+   "code2": 2,
+   "name": "Республика Башкортостан",
+   "trudvsem_code": "0200000000000",
+   "rosstat_match": "Республика Башкортостан",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "buryatiya": {
+   "code2": 3,
+   "name": "Республика Бурятия",
+   "trudvsem_code": "0300000000000",
+   "rosstat_match": "Республика Бурятия",
+   "district": "far-eastern-fed-district",
+   "osm_district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "altay": {
+   "code2": 4,
+   "name": "Республика Алтай",
+   "trudvsem_code": "0400000000000",
+   "rosstat_match": "Республика Алтай",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "dagestan": {
+   "code2": 5,
+   "name": "Республика Дагестан",
+   "trudvsem_code": "0500000000000",
+   "rosstat_match": "Республика Дагестан",
+   "district": "north-caucasus-fed-district",
+   "rosstat_hits": 11
+  },
+  "ingushetiya": {
+   "code2": 6,
+   "name": "Республика Ингушетия",
+   "trudvsem_code": "0600000000000",
+   "rosstat_match": "Республика Ингушетия",
+   "district": "north-caucasus-fed-district",
+   "rosstat_hits": 11
+  },
+  "kabardino-balkarskaya-respublika": {
+   "code2": 7,
+   "name": "Кабардино-Балкарская Республика",
+   "trudvsem_code": "0700000000000",
+   "rosstat_match": "Кабардино-Балкарская Республика",
+   "district": "north-caucasus-fed-district",
+   "rosstat_hits": 4
+  },
+  "kalmykiya": {
+   "code2": 8,
+   "name": "Республика Калмыкия",
+   "trudvsem_code": "0800000000000",
+   "rosstat_match": "Республика Калмыкия",
+   "district": "south-fed-district",
+   "rosstat_hits": 11
+  },
+  "karachaevo-cherkesskaya-respublika": {
+   "code2": 9,
+   "name": "Карачаево-Черкесская Республика",
+   "trudvsem_code": "0900000000000",
+   "rosstat_match": "Карачаево-Черкесская Республика",
+   "district": "north-caucasus-fed-district",
+   "rosstat_hits": 4
+  },
+  "kareliya": {
+   "code2": 10,
+   "name": "Республика Карелия",
+   "trudvsem_code": "1000000000000",
+   "rosstat_match": "Республика Карелия",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "komi": {
+   "code2": 11,
+   "name": "Республика Коми",
+   "trudvsem_code": "1100000000000",
+   "rosstat_match": "Республика Коми",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "mariy-el": {
+   "code2": 12,
+   "name": "Республика Марий Эл",
+   "trudvsem_code": "1200000000000",
+   "rosstat_match": "Республика Марий Эл",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "mordoviya": {
+   "code2": 13,
+   "name": "Республика Мордовия",
+   "trudvsem_code": "1300000000000",
+   "rosstat_match": "Республика Мордовия",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "sakha": {
+   "code2": 14,
+   "name": "Республика Саха",
+   "trudvsem_code": "1400000000000",
+   "rosstat_match": "Республика Саха",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 11
+  },
+  "severnaya-osetiya-alaniya": {
+   "code2": 15,
+   "name": "Республика Северная Осетия - Алания",
+   "trudvsem_code": "1500000000000",
+   "rosstat_match": "Северная Осетия",
+   "district": "north-caucasus-fed-district",
+   "rosstat_hits": 3
+  },
+  "tatarstan": {
+   "code2": 16,
+   "name": "Республика Татарстан",
+   "trudvsem_code": "1600000000000",
+   "rosstat_match": "Республика Татарстан",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "tyva": {
+   "code2": 17,
+   "name": "Республика Тыва",
+   "trudvsem_code": "1700000000000",
+   "rosstat_match": "Республика Тыва",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "udmurtskaya-respublika": {
+   "code2": 18,
+   "name": "Удмуртская Республика",
+   "trudvsem_code": "1800000000000",
+   "rosstat_match": "Удмуртская Республика",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "khakasiya": {
+   "code2": 19,
+   "name": "Республика Хакасия",
+   "trudvsem_code": "1900000000000",
+   "rosstat_match": "Республика Хакасия",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "chechenskaya-respublika": {
+   "code2": 20,
+   "name": "Чеченская Республика",
+   "trudvsem_code": "2000000000000",
+   "rosstat_match": "Чеченская Республика",
+   "district": "north-caucasus-fed-district",
+   "rosstat_hits": 11
+  },
+  "chuvashskaya-respublika-chuvashiya": {
+   "code2": 21,
+   "name": "Чувашская Республика - Чувашия",
+   "trudvsem_code": "2100000000000",
+   "rosstat_match": "Чувашская Республика",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "altayskiy": {
+   "code2": 22,
+   "name": "Алтайский край",
+   "trudvsem_code": "2200000000000",
+   "rosstat_match": "Алтайский край",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "krasnodarskiy": {
+   "code2": 23,
+   "name": "Краснодарский край",
+   "trudvsem_code": "2300000000000",
+   "rosstat_match": "Краснодарский край",
+   "district": "south-fed-district",
+   "rosstat_hits": 11
+  },
+  "krasnoyarskiy": {
+   "code2": 24,
+   "name": "Красноярский край",
+   "trudvsem_code": "2400000000000",
+   "rosstat_match": "Красноярский край",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "primorskiy": {
+   "code2": 25,
+   "name": "Приморский край",
+   "trudvsem_code": "2500000000000",
+   "rosstat_match": "Приморский край",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 11
+  },
+  "stavropolskiy": {
+   "code2": 26,
+   "name": "Ставропольский край",
+   "trudvsem_code": "2600000000000",
+   "rosstat_match": "Ставропольский край",
+   "district": "north-caucasus-fed-district",
+   "rosstat_hits": 11
+  },
+  "khabarovskiy": {
+   "code2": 27,
+   "name": "Хабаровский край",
+   "trudvsem_code": "2700000000000",
+   "rosstat_match": "Хабаровский край",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 11
+  },
+  "amurskaya": {
+   "code2": 28,
+   "name": "Амурская область",
+   "trudvsem_code": "2800000000000",
+   "rosstat_match": "Амурская область",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 11
+  },
+  "arkhangelskaya": {
+   "code2": 29,
+   "name": "Архангельская область",
+   "trudvsem_code": "2900000000000",
+   "rosstat_match": "Архангельская область",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 22
+  },
+  "astrakhanskaya": {
+   "code2": 30,
+   "name": "Астраханская область",
+   "trudvsem_code": "3000000000000",
+   "rosstat_match": "Астраханская область",
+   "district": "south-fed-district",
+   "rosstat_hits": 11
+  },
+  "belgorodskaya": {
+   "code2": 31,
+   "name": "Белгородская область",
+   "trudvsem_code": "3100000000000",
+   "rosstat_match": "Белгородская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "bryanskaya": {
+   "code2": 32,
+   "name": "Брянская область",
+   "trudvsem_code": "3200000000000",
+   "rosstat_match": "Брянская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "vladimirskaya": {
+   "code2": 33,
+   "name": "Владимирская область",
+   "trudvsem_code": "3300000000000",
+   "rosstat_match": "Владимирская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "volgogradskaya": {
+   "code2": 34,
+   "name": "Волгоградская область",
+   "trudvsem_code": "3400000000000",
+   "rosstat_match": "Волгоградская область",
+   "district": "south-fed-district",
+   "rosstat_hits": 11
+  },
+  "vologodskaya": {
+   "code2": 35,
+   "name": "Вологодская область",
+   "trudvsem_code": "3500000000000",
+   "rosstat_match": "Вологодская область",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "voronezhskaya": {
+   "code2": 36,
+   "name": "Воронежская область",
+   "trudvsem_code": "3600000000000",
+   "rosstat_match": "Воронежская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "ivanovskaya": {
+   "code2": 37,
+   "name": "Ивановская область",
+   "trudvsem_code": "3700000000000",
+   "rosstat_match": "Ивановская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "irkutskaya": {
+   "code2": 38,
+   "name": "Иркутская область",
+   "trudvsem_code": "3800000000000",
+   "rosstat_match": "Иркутская область",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "kaliningradskaya": {
+   "code2": 39,
+   "name": "Калининградская область",
+   "trudvsem_code": "3900000000000",
+   "rosstat_match": "Калининградская область",
+   "district": "kaliningrad",
+   "rosstat_hits": 11
+  },
+  "kaluzhskaya": {
+   "code2": 40,
+   "name": "Калужская область",
+   "trudvsem_code": "4000000000000",
+   "rosstat_match": "Калужская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "kamchatskiy": {
+   "code2": 41,
+   "name": "Камчатский край",
+   "trudvsem_code": "4100000000000",
+   "rosstat_match": "Камчатский край",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 11
+  },
+  "kemerovskaya-oblast-kuzbass": {
+   "code2": 42,
+   "name": "Кемеровская область - Кузбасс",
+   "trudvsem_code": "4200000000000",
+   "rosstat_match": "Кемеровская область",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "kirovskaya": {
+   "code2": 43,
+   "name": "Кировская область",
+   "trudvsem_code": "4300000000000",
+   "rosstat_match": "Кировская область",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "kostromskaya": {
+   "code2": 44,
+   "name": "Костромская область",
+   "trudvsem_code": "4400000000000",
+   "rosstat_match": "Костромская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "kurganskaya": {
+   "code2": 45,
+   "name": "Курганская область",
+   "trudvsem_code": "4500000000000",
+   "rosstat_match": "Курганская область",
+   "district": "ural-fed-district",
+   "rosstat_hits": 11
+  },
+  "kurskaya": {
+   "code2": 46,
+   "name": "Курская область",
+   "trudvsem_code": "4600000000000",
+   "rosstat_match": "Курская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "leningradskaya": {
+   "code2": 47,
+   "name": "Ленинградская область",
+   "trudvsem_code": "4700000000000",
+   "rosstat_match": "Ленинградская область",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "lipetskaya": {
+   "code2": 48,
+   "name": "Липецкая область",
+   "trudvsem_code": "4800000000000",
+   "rosstat_match": "Липецкая область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "magadanskaya": {
+   "code2": 49,
+   "name": "Магаданская область",
+   "trudvsem_code": "4900000000000",
+   "rosstat_match": "Магаданская область",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 11
+  },
+  "moskovskaya": {
+   "code2": 50,
+   "name": "Московская область",
+   "trudvsem_code": "5000000000000",
+   "rosstat_match": "Московская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "murmanskaya": {
+   "code2": 51,
+   "name": "Мурманская область",
+   "trudvsem_code": "5100000000000",
+   "rosstat_match": "Мурманская область",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "nizhegorodskaya": {
+   "code2": 52,
+   "name": "Нижегородская область",
+   "trudvsem_code": "5200000000000",
+   "rosstat_match": "Нижегородская область",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "novgorodskaya": {
+   "code2": 53,
+   "name": "Новгородская область",
+   "trudvsem_code": "5300000000000",
+   "rosstat_match": "Новгородская область",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "novosibirskaya": {
+   "code2": 54,
+   "name": "Новосибирская область",
+   "trudvsem_code": "5400000000000",
+   "rosstat_match": "Новосибирская область",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "omskaya": {
+   "code2": 55,
+   "name": "Омская область",
+   "trudvsem_code": "5500000000000",
+   "rosstat_match": "Омская область",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "orenburgskaya": {
+   "code2": 56,
+   "name": "Оренбургская область",
+   "trudvsem_code": "5600000000000",
+   "rosstat_match": "Оренбургская область",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "orlovskaya": {
+   "code2": 57,
+   "name": "Орловская область",
+   "trudvsem_code": "5700000000000",
+   "rosstat_match": "Орловская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "penzenskaya": {
+   "code2": 58,
+   "name": "Пензенская область",
+   "trudvsem_code": "5800000000000",
+   "rosstat_match": "Пензенская область",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "permskiy": {
+   "code2": 59,
+   "name": "Пермский край",
+   "trudvsem_code": "5900000000000",
+   "rosstat_match": "Пермский край",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "pskovskaya": {
+   "code2": 60,
+   "name": "Псковская область",
+   "trudvsem_code": "6000000000000",
+   "rosstat_match": "Псковская область",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "rostovskaya": {
+   "code2": 61,
+   "name": "Ростовская область",
+   "trudvsem_code": "6100000000000",
+   "rosstat_match": "Ростовская область",
+   "district": "south-fed-district",
+   "rosstat_hits": 11
+  },
+  "ryazanskaya": {
+   "code2": 62,
+   "name": "Рязанская область",
+   "trudvsem_code": "6200000000000",
+   "rosstat_match": "Рязанская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "samarskaya": {
+   "code2": 63,
+   "name": "Самарская область",
+   "trudvsem_code": "6300000000000",
+   "rosstat_match": "Самарская область",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "saratovskaya": {
+   "code2": 64,
+   "name": "Саратовская область",
+   "trudvsem_code": "6400000000000",
+   "rosstat_match": "Саратовская область",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "sakhalinskaya": {
+   "code2": 65,
+   "name": "Сахалинская область",
+   "trudvsem_code": "6500000000000",
+   "rosstat_match": "Сахалинская область",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 11
+  },
+  "sverdlovskaya": {
+   "code2": 66,
+   "name": "Свердловская область",
+   "trudvsem_code": "6600000000000",
+   "rosstat_match": "Свердловская область",
+   "district": "ural-fed-district",
+   "rosstat_hits": 11
+  },
+  "smolenskaya": {
+   "code2": 67,
+   "name": "Смоленская область",
+   "trudvsem_code": "6700000000000",
+   "rosstat_match": "Смоленская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "tambovskaya": {
+   "code2": 68,
+   "name": "Тамбовская область",
+   "trudvsem_code": "6800000000000",
+   "rosstat_match": "Тамбовская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "tverskaya": {
+   "code2": 69,
+   "name": "Тверская область",
+   "trudvsem_code": "6900000000000",
+   "rosstat_match": "Тверская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "tomskaya": {
+   "code2": 70,
+   "name": "Томская область",
+   "trudvsem_code": "7000000000000",
+   "rosstat_match": "Томская область",
+   "district": "siberian-fed-district",
+   "rosstat_hits": 11
+  },
+  "tulskaya": {
+   "code2": 71,
+   "name": "Тульская область",
+   "trudvsem_code": "7100000000000",
+   "rosstat_match": "Тульская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "tyumenskaya": {
+   "code2": 72,
+   "name": "Тюменская область",
+   "trudvsem_code": "7200000000000",
+   "rosstat_match": "Тюменская область",
+   "district": "ural-fed-district",
+   "rosstat_hits": 22
+  },
+  "ulyanovskaya": {
+   "code2": 73,
+   "name": "Ульяновская область",
+   "trudvsem_code": "7300000000000",
+   "rosstat_match": "Ульяновская область",
+   "district": "volga-fed-district",
+   "rosstat_hits": 11
+  },
+  "chelyabinskaya": {
+   "code2": 74,
+   "name": "Челябинская область",
+   "trudvsem_code": "7400000000000",
+   "rosstat_match": "Челябинская область",
+   "district": "ural-fed-district",
+   "rosstat_hits": 11
+  },
+  "zabaykalskiy": {
+   "code2": 75,
+   "name": "Забайкальский край",
+   "trudvsem_code": "7500000000000",
+   "rosstat_match": "Забайкальский край",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 11
+  },
+  "yaroslavskaya": {
+   "code2": 76,
+   "name": "Ярославская область",
+   "trudvsem_code": "7600000000000",
+   "rosstat_match": "Ярославская область",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "moskva": {
+   "code2": 77,
+   "name": "Город Москва",
+   "trudvsem_code": "7700000000000",
+   "rosstat_match": "Москва",
+   "district": "central-fed-district",
+   "rosstat_hits": 11
+  },
+  "sankt-peterburg": {
+   "code2": 78,
+   "name": "Город Санкт-Петербург",
+   "trudvsem_code": "7800000000000",
+   "rosstat_match": "Санкт-Петербург",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "evreyskaya-avtonomnaya": {
+   "code2": 79,
+   "name": "Еврейская автономная область",
+   "trudvsem_code": "7900000000000",
+   "rosstat_match": "Еврейская автономная область",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 7
+  },
+  "nenetskiy-avtonomnyy-okrug": {
+   "code2": 83,
+   "name": "Ненецкий автономный округ",
+   "trudvsem_code": "8300000000000",
+   "rosstat_match": "Ненецкий автономный округ",
+   "district": "northwestern-fed-district",
+   "rosstat_hits": 11
+  },
+  "khanty-mansiyskiy-avtonomnyy-okrug-yugra": {
+   "code2": 86,
+   "name": "Ханты-Мансийский автономный округ - Югра",
+   "trudvsem_code": "8600000000000",
+   "rosstat_match": "Ханты-Мансийский",
+   "district": "ural-fed-district",
+   "rosstat_hits": 11
+  },
+  "chukotskiy-avtonomnyy-okrug": {
+   "code2": 87,
+   "name": "Чукотский автономный округ",
+   "trudvsem_code": "8700000000000",
+   "rosstat_match": "Чукотский автономный округ",
+   "district": "far-eastern-fed-district",
+   "rosstat_hits": 9
+  },
+  "yamalo-nenetskiy-avtonomnyy-okrug": {
+   "code2": 89,
+   "name": "Ямало-Ненецкий автономный округ",
+   "trudvsem_code": "8900000000000",
+   "rosstat_match": "Ямало-Ненецкий автономный округ",
+   "district": "ural-fed-district",
+   "rosstat_hits": 4
+  },
+  "krym": {
+   "code2": 91,
+   "name": "Республика Крым",
+   "trudvsem_code": "9100000000000",
+   "rosstat_match": "Республика Крым",
+   "district": "crimean-fed-district",
+   "rosstat_hits": 11
+  },
+  "sevastopol": {
+   "code2": 92,
+   "name": "Город Севастополь",
+   "trudvsem_code": "9200000000000",
+   "rosstat_match": "Севастополь",
+   "district": "crimean-fed-district",
+   "rosstat_hits": 11
+  }
+ }
+}

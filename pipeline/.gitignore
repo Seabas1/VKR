@@ -1,0 +1,37 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# сырые данные и временные артефакты исключаются; региональный эксперимент версионируется
+data/raw/*
+data/processed/*
+!data/processed/regional_labor/
+artifacts/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!artifacts/.gitkeep
+
+# результаты экспериментов
+mlruns/
+*.db
+*.sqlite
+outputs/
+runs/
+checkpoints/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# системное
+.DS_Store
+Thumbs.db
+
+.env
+.pytest_cache/
+.ruff_cache/

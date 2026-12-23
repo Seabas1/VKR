@@ -1,0 +1,549 @@
+{
+ "schema": 1,
+ "built": "2026-12-18",
+ "region": {
+  "slug": "nizhegorodskaya",
+  "name": "Нижегородская область",
+  "district": "volga-fed-district",
+  "district_title": "Приволжский",
+  "code2": 52,
+  "trudvsem_code": "5200000000000",
+  "rosstat_match": "Нижегородская область"
+ },
+ "indicators": {
+  "area_ths_km2": 76.6,
+  "population_ths": 3060.3,
+  "population_2010_ths": 3307.6,
+  "population_change_pct": -7.5,
+  "urban_share_pct": 80,
+  "employed_ths": 1628.6,
+  "income_rub_month": 61278,
+  "wage_rub": 69546,
+  "grp_bln_rub": 2672,
+  "grp_per_capita_rub": 870132.1,
+  "investment_bln_rub": 728.2,
+  "investment_share_of_grp_pct": 27.3,
+  "municipalities": 51,
+  "municipal_districts": null,
+  "urban_okrugs": null
+ },
+ "sectors": {
+  "grp_pct": {
+   "primary": 3,
+   "secondary": 34.2,
+   "tertiary": 62.8
+  },
+  "employment_pct": {
+   "primary": 3.6,
+   "secondary": 32.3,
+   "tertiary": 64.1
+  }
+ },
+ "ownership": {
+  "organizations_total": 67907,
+  "organizations_private_share_pct": 87.5,
+  "organizations_state_municipal_share_pct": 7.6,
+  "turnover_bln_rub": 5986.3,
+  "turnover_private_share_pct": 74.6,
+  "turnover_state_municipal_share_pct": 5.1
+ },
+ "finance": {
+  "credit_organizations": {
+   "2011": 14,
+   "2025": 4
+  },
+  "branches": {
+   "2011": 92,
+   "2025": 18
+  },
+  "deposits_mln_rub": {
+   "2011": 199417,
+   "2025": 1259239
+  },
+  "deposits_population_mln_rub": {
+   "2011": 163857,
+   "2025": 1021535
+  },
+  "deposits_legal_mln_rub": {
+   "2011": 35560,
+   "2025": 237704
+  },
+  "credits_legal_mln_rub": {
+   "2011": 238030,
+   "2025": 910959
+  },
+  "deposits_per_capita_rub": {
+   "2011": 49540,
+   "2025": 333802
+  },
+  "household_deposits_per_capita_rub": {
+   "2011": 49540,
+   "2025": 333802
+  },
+  "all_deposits_per_capita_rub": {
+   "2011": 60291,
+   "2025": 411476
+  },
+  "deposits_population_as_of": {
+   "2011": "2011-01-01",
+   "2025": "2024-01-01"
+  },
+  "bank_of_russia": {
+   "business_credit_debt": {
+    "label": "Задолженность по кредитам юрлиц и ИП",
+    "period": "2026-11-01",
+    "value": 980764,
+    "unit": "млн руб.",
+    "source": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx"
+   },
+   "business_overdue_debt": {
+    "label": "Просроченная задолженность по кредитам юрлиц и ИП",
+    "period": "2026-11-01",
+    "value": 24188,
+    "unit": "млн руб.",
+    "source": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx"
+   },
+   "business_overdue_share": {
+    "label": "Доля просроченной задолженности юрлиц и ИП",
+    "period": "2026-11-01",
+    "value": 2.466,
+    "unit": "%",
+    "source": "https://www.cbr.ru/vfs/statistics/BankSector/Loans_to_corporations/01_05_D_Debt_subj.xlsx"
+   },
+   "household_deposits_excl_escrow": {
+    "label": "Вклады и другие средства физлиц без эскроу",
+    "period": "2026-11-01",
+    "value": 1315937,
+    "unit": "млн руб.",
+    "source": "https://www.cbr.ru/vfs/statistics/banksector/borrowings/02_27_Dep_ind_excluding_escrow.xlsx"
+   }
+  },
+  "sberbank_deposits_mln_rub": 520816,
+  "sberbank_share_of_population_deposits_pct": 51,
+  "osm_objects": {
+   "banks": 489,
+   "atms": 338
+  },
+  "bank_to_atm_ratio": 1.45,
+  "top_brands": [
+   {
+    "brand": "Сбербанк",
+    "objects": 328
+   },
+   {
+    "brand": "Альфа-Банк",
+    "objects": 65
+   },
+   {
+    "brand": "ВТБ",
+    "objects": 57
+   },
+   {
+    "brand": "Промсвязьбанк",
+    "objects": 43
+   },
+   {
+    "brand": "Совкомбанк",
+    "objects": 29
+   }
+  ]
+ },
+ "cbr": {
+  "total_rf": 703,
+  "registered_in_region": 8,
+  "head_office_in_region": 6,
+  "banks_head_office": [
+   "ПАО \"НБД-Банк\"",
+   "АО \"ФОРУС Банк\"",
+   "ПАО Комбанк \"Химик\"",
+   "АО комбанк \"Арзамас\"",
+   "Банк \"Богородский\" (ООО)",
+   "ПАО НКБ \"РАДИОТЕХБАНК\""
+  ],
+  "checked_at": "2026-12-18"
+ },
+ "labor": {
+  "vacancies": 10140,
+  "with_salary_share": 0.999,
+  "salary_rub": {
+   "min": 13500,
+   "q1": 30000,
+   "median": 41500,
+   "mean": 48183,
+   "q3": 60000,
+   "max": 845000
+  },
+  "vacancies_above_100k": 242,
+  "spheres": 35,
+  "top_spheres": [
+   {
+    "sphere": "Здравоохранение и социальное обеспечение",
+    "vacancies": 2094,
+    "median_salary": 40000
+   },
+   {
+    "sphere": "Производство",
+    "vacancies": 1052,
+    "median_salary": 50000
+   },
+   {
+    "sphere": "Образование, наука",
+    "vacancies": 1004,
+    "median_salary": 28935
+   },
+   {
+    "sphere": "Продажи, закупки, снабжение, торговля",
+    "vacancies": 948,
+    "median_salary": 47000
+   },
+   {
+    "sphere": "ЖКХ, эксплуатация",
+    "vacancies": 707,
+    "median_salary": 41660
+   }
+  ],
+  "top_professions": [
+   {
+    "profession": "продавец",
+    "vacancies": 262
+   },
+   {
+    "profession": "уборщик производственных и служебных помещений",
+    "vacancies": 251
+   },
+   {
+    "profession": "подсобный рабочий",
+    "vacancies": 192
+   },
+   {
+    "profession": "дворник",
+    "vacancies": 178
+   },
+   {
+    "profession": "водитель автомобиля",
+    "vacancies": 137
+   }
+  ],
+  "hh": null,
+  "hh_stats": {
+   "hh_active_resumes": {
+    "label": "Среднедневное число активных резюме HH",
+    "period": "2026-11",
+    "value": 167395,
+    "unit": "резюме",
+    "source": "https://stats.hh.ru/api/v1/data/RU"
+   },
+   "hh_active_vacancies": {
+    "label": "Среднедневное число активных вакансий HH",
+    "period": "2026-11",
+    "value": 21175,
+    "unit": "вакансий",
+    "source": "https://stats.hh.ru/api/v1/data/RU"
+   },
+   "hh_expected_salary_median": {
+    "label": "Медианная ожидаемая зарплата HH",
+    "period": "2026-11",
+    "value": 71599.00343,
+    "unit": "₽/мес.",
+    "source": "https://stats.hh.ru/api/v1/data/RU"
+   },
+   "hh_index": {
+    "label": "hh.индекс",
+    "period": "2026-11",
+    "value": 7.9,
+    "unit": "резюме/вакансия",
+    "source": "https://stats.hh.ru/api/v1/data/RU"
+   },
+   "hh_offered_salary_median": {
+    "label": "Медианная предлагаемая зарплата HH",
+    "period": "2026-11",
+    "value": 80012.01725,
+    "unit": "₽/мес.",
+    "source": "https://stats.hh.ru/api/v1/data/RU"
+   }
+  }
+ },
+ "goods": {
+  "shops": 3702,
+  "services": 615,
+  "production_objects": 108,
+  "industry_bln_rub": 2550.8,
+  "manufacturing_bln_rub": 2331,
+  "manufacturing_share_of_industry_pct": 91.4,
+  "agriculture_bln_rub": 141,
+  "retail_bln_rub": 1266.8,
+  "industry_to_retail_ratio": 2.01,
+  "shop_to_production_ratio": 34.3,
+  "sme": {
+   "as_of": "2026-12-10",
+   "micro": 131206,
+   "small": 5700,
+   "medium": 598,
+   "enterprises": 137504,
+   "legal_entities": 44927,
+   "entrepreneurs": 92577,
+   "micro_share_pct": 95.42,
+   "per_10000_residents": 449.32,
+   "population_as_of": "2024-01-01"
+  },
+  "rosstat_market": {
+   "retail_turnover_month": {
+    "label": "Оборот розницы в текущих ценах за месяц",
+    "period": "2026-05",
+    "value": 131514.4,
+    "unit": "млн руб.",
+    "source": "https://repository.dataera.ru/dataset/ece69f12-0250-4bda-a970-d0488e85ebfb/resource/c9033bcc-a7bb-4500-ad5d-79941b12b9f9/download/rsdocs_1421000210037_long_monitoring_info-stat-05-2026.csv.gz"
+   },
+   "retail_turnover_ytd": {
+    "label": "Оборот розницы в текущих ценах с начала года",
+    "period": "2026-05",
+    "value": 600456.3,
+    "unit": "млн руб.",
+    "source": "https://repository.dataera.ru/dataset/ece69f12-0250-4bda-a970-d0488e85ebfb/resource/c9033bcc-a7bb-4500-ad5d-79941b12b9f9/download/rsdocs_1421000210037_long_monitoring_info-stat-05-2026.csv.gz"
+   },
+   "retail_volume_index": {
+    "label": "Индекс физического объёма розничного оборота",
+    "period": "2026-05",
+    "value": 108.3,
+    "unit": "% к тому же месяцу прошлого года",
+    "source": "https://repository.nsedc.ru/dataset/a835f266-8e11-4597-9de2-54b59fc91b16/resource/c6f39dc0-ef6c-4c92-b208-4efc50f48c14/download/rsdocs_1421000210039_long_monitoring_info-stat-05-2026.csv.gz"
+   },
+   "services_volume_index": {
+    "label": "Индекс физического объёма платных услуг населению",
+    "period": "2026-05",
+    "value": 102.3,
+    "unit": "% к тому же месяцу прошлого года",
+    "source": "https://repository.nsedc.ru/dataset/03cdd0ed-07d6-4819-8f12-40378c7eab6d/resource/5d36bd00-6cdd-4930-b7ea-621b4a949c86/download/rsdocs_1421000210055_long_monitoring_info-stat-05-2026.csv.gz"
+   }
+  },
+  "top_cities": [
+   {
+    "city": "Нижний Новгород",
+    "shops": 1205
+   },
+   {
+    "city": "Кстово",
+    "shops": 204
+   },
+   {
+    "city": "Дзержинск",
+    "shops": 182
+   },
+   {
+    "city": "Бор",
+    "shops": 179
+   },
+   {
+    "city": "Арзамас",
+    "shops": 137
+   }
+  ],
+  "top3_cities_shop_share_pct": 43
+ },
+ "municipal": {
+  "as_of": "2024-01-01",
+  "municipalities": 51,
+  "region_population": 3060335,
+  "largest_municipality": {
+   "name": "Городской округ г Нижний Новгород",
+   "code": "2270100000",
+   "population": 1228702
+  }
+ },
+ "source_status": {
+  "vacancies": {
+   "status": "partial",
+   "checked_at": "2026-12-18T00:09:50.449163+00:00",
+   "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+   "reason": "повреждённых строк региона: 2",
+   "snapshot": {
+    "status": "partial",
+    "collected_at": "2026-12-18T00:09:50.449163+00:00",
+    "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+    "rows": 10140,
+    "size_bytes": 5974981,
+    "expected": null,
+    "method": "official_csv",
+    "input_file": "D:\\экономика регионов\\shared\\trudvsem\\vacancy_4.csv",
+    "input_mtime_ns": 1797552476000000000,
+    "as_of": "2026-12-16"
+   },
+   "has_data": true
+  },
+  "cbr": {
+   "status": "ready",
+   "checked_at": "2026-12-18T00:09:52.131882+00:00",
+   "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+   "reason": null,
+   "snapshot": {
+    "status": "ready",
+    "collected_at": "2026-12-18T00:09:52.131882+00:00",
+    "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+    "rows": 8,
+    "size_bytes": 616,
+    "as_of": "2026-12-18"
+   },
+   "has_data": true
+  },
+  "cbr_series": {
+   "status": "ready",
+   "checked_at": "2026-12-18T00:09:58.017181+00:00",
+   "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+   "reason": null,
+   "snapshot": {
+    "status": "ready",
+    "collected_at": "2026-12-18T00:09:58.017181+00:00",
+    "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+    "rows": 277,
+    "size_bytes": 41824,
+    "as_of": "2026-11-01"
+   },
+   "has_data": true
+  },
+  "sme": {
+   "status": "ready",
+   "checked_at": "2026-12-18T00:10:01.744643+00:00",
+   "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=52&statDate=",
+   "reason": null,
+   "snapshot": {
+    "status": "ready",
+    "collected_at": "2026-12-18T00:10:01.744643+00:00",
+    "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=52&statDate=",
+    "rows": 4,
+    "size_bytes": 196,
+    "as_of": "2026-12-10"
+   },
+   "has_data": true
+  },
+  "hh": {
+   "status": "unavailable",
+   "checked_at": "2026-12-18T00:10:32.627398+00:00",
+   "url": "https://api.hh.ru/vacancies",
+   "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975526361041c00cb4120a81925007\"}",
+   "snapshot": null,
+   "source": "HH.ru (api.hh.ru)",
+   "region": "Нижегородская область",
+   "token_env": false,
+   "available": false,
+   "http": 403,
+   "area_id": "1679",
+   "found": null,
+   "collected": 0,
+   "pages_read": 0,
+   "has_data": false
+  },
+  "hh_stats": {
+   "status": "ready",
+   "checked_at": "2026-12-18T00:35:54.732619+00:00",
+   "url": "https://stats.hh.ru/api/v1/data/RU",
+   "reason": null,
+   "snapshot": {
+    "status": "ready",
+    "collected_at": "2026-12-18T00:35:54.732619+00:00",
+    "url": "https://stats.hh.ru/api/v1/data/RU",
+    "rows": 115,
+    "size_bytes": 10213,
+    "area_id": "1679",
+    "region": "Нижегородская область",
+    "period_from": "2025-01",
+    "as_of": "2026-11"
+   },
+   "has_data": true
+  },
+  "pmo": {
+   "status": "ready",
+   "checked_at": "2026-12-18T00:11:57.316068+00:00",
+   "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+   "reason": null,
+   "snapshot": {
+    "status": "ready",
+    "collected_at": "2026-12-18T00:11:57.316068+00:00",
+    "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+    "rows": 52,
+    "size_bytes": 14941,
+    "as_of": "2024-01-01"
+   },
+   "has_data": true
+  },
+  "rosstat_market": {
+   "status": "ready",
+   "checked_at": "2026-12-18T00:12:11.102240+00:00",
+   "url": "https://repository.nsedc.ru",
+   "reason": null,
+   "snapshot": {
+    "status": "ready",
+    "collected_at": "2026-12-18T00:12:11.102240+00:00",
+    "url": "https://repository.nsedc.ru",
+    "rows": 363,
+    "size_bytes": 103940,
+    "as_of": "2026-05",
+    "resources": [
+     "https://repository.dataera.ru/dataset/ece69f12-0250-4bda-a970-d0488e85ebfb/resource/c9033bcc-a7bb-4500-ad5d-79941b12b9f9/download/rsdocs_1421000210037_long_monitoring_info-stat-05-2026.csv.gz",
+     "https://repository.nsedc.ru/dataset/a835f266-8e11-4597-9de2-54b59fc91b16/resource/c6f39dc0-ef6c-4c92-b208-4efc50f48c14/download/rsdocs_1421000210039_long_monitoring_info-stat-05-2026.csv.gz",
+     "https://repository.nsedc.ru/dataset/03cdd0ed-07d6-4819-8f12-40378c7eab6d/resource/5d36bd00-6cdd-4930-b7ea-621b4a949c86/download/rsdocs_1421000210055_long_monitoring_info-stat-05-2026.csv.gz"
+    ]
+   },
+   "has_data": true
+  }
+ },
+ "cards": {
+  "analiz.summary": "analiz.summary.json",
+  "cbr.credit_orgs": "cbr.credit_orgs.json",
+  "cbr.series": "cbr.series.json",
+  "fns.sme": "fns.sme.json",
+  "labor.hh": "labor.hh.json",
+  "labor.hh_stats": "labor.hh_stats.json",
+  "labor.vacancies": "labor.vacancies.json",
+  "municipal.pmo": "municipal.pmo.json",
+  "osm.boundary": "osm.boundary.json",
+  "osm.objects": "osm.objects.json",
+  "rosstat.market": "rosstat.market.json",
+  "rosstat.tables": "rosstat.tables.json"
+ },
+ "sources": [
+  {
+   "name": "Росстат, «Регионы России — 2025»",
+   "url": "https://rosstat.gov.ru/folder/210/document/13204"
+  },
+  {
+   "name": "Портал «Работа в России» (API)",
+   "url": "https://opendata.trudvsem.ru"
+  },
+  {
+   "name": "OpenStreetMap (Geofabrik)",
+   "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf"
+  },
+  {
+   "name": "Nominatim (граница региона)",
+   "url": "https://nominatim.openstreetmap.org"
+  },
+  {
+   "name": "Банк России, справочник БИК",
+   "url": "https://www.cbr.ru/scripts/XML_bic.asp"
+  },
+  {
+   "name": "Банк России, вклады и кредиты",
+   "url": "https://www.cbr.ru/statistics/bank_sector/sors/"
+  },
+  {
+   "name": "ФНС, реестр МСП",
+   "url": "https://rmsp.nalog.ru/statistics.html"
+  },
+  {
+   "name": "Росстат, региональный мониторинг торговли и услуг (НЦСЭД)",
+   "url": "https://repository.nsedc.ru/dataset/rsdocs-1421000210037"
+  },
+  {
+   "name": "HH.ru (API вакансий)",
+   "url": "https://api.hh.ru/vacancies"
+  },
+  {
+   "name": "hh Статистика, публичная аналитика рынка труда",
+   "url": "https://stats.hh.ru/"
+  },
+  {
+   "name": "Росстат, население по муниципалитетам",
+   "url": "https://rosstat.gov.ru/compendium/document/13282"
+  }
+ ]
+}

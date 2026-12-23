@@ -1,0 +1,16 @@
+# Стартовый эксперимент на рынке труда
+seed: 42
+categories: [labor]
+document_max_facts: 10
+splits:
+  train: [saratovskaya, moskovskaya, ulyanovskaya, moskva, tatarstan, vladimirskaya]
+  validation: [sankt-peterburg, buryatiya]
+  test: [samarskaya, nizhegorodskaya]
+methodology:
+  - 01_методика.md
+  - 02_рынок_труда.md
+quotas:
+  train: {fact: 300, comparison: 70, calculation: 70, interpretation: 10, absent: 50}
+  validation: {fact: 20, comparison: 10, calculation: 8, interpretation: 2, absent: 10}
+  test: {fact: 40, comparison: 15, calculation: 15, interpretation: 10, absent: 20}
+

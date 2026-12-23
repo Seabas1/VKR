@@ -1,0 +1,45 @@
+{
+  "corpus_manifest_sha256": "51e0a6f8eedde6632f513573ace49c4fbf2e1ed247ef3fdbdd4a8b9b9308d657",
+  "plan_sha256": "9166bf4c4026f0fec60ba7f64622e951edcabaf78b8d961548d6b3de132f8c24",
+  "seed": 42,
+  "counts": {
+    "train": 500,
+    "validation": 50,
+    "test": 100
+  },
+  "by_kind": {
+    "train": {
+      "fact": 300,
+      "calculation": 70,
+      "comparison": 70,
+      "absent": 50,
+      "interpretation": 10
+    },
+    "validation": {
+      "absent": 10,
+      "fact": 20,
+      "calculation": 8,
+      "comparison": 10,
+      "interpretation": 2
+    },
+    "test": {
+      "comparison": 15,
+      "fact": 40,
+      "interpretation": 10,
+      "absent": 20,
+      "calculation": 15
+    }
+  },
+  "answerable": {
+    "train": 450,
+    "validation": 40,
+    "test": 80
+  },
+  "review_status": "automatic",
+  "human_review_required_for_final_test": true,
+  "output_sha256": {
+    "train.jsonl": "b5823d2d7592fe613dbf9f87759c9ba0981aad305eb4324576cf06489bb56792",
+    "validation.jsonl": "afe1c3a18c45d1f38ff2e2487d5304db5b97bbb512641cd4bebc252b3937ee13",
+    "test.jsonl": "73f2104ce501ae9cb831e7ac9ef9bdd4ad451efd5dd6a8417fa5dff1af982d5f"
+  }
+}

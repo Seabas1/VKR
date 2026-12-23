@@ -1,0 +1,77 @@
+# Конфигурация конвейера по умолчанию.
+# Соответствие с ВКР: п. 2.4 (разбиение), п. 2.5 (подзадачи), п. 3.3 (обучение), п. 4.5 (ресурсы).
+
+chunking:
+  # chunk_size + длина префикса должны укладываться в max_model_tokens,
+  # иначе фрагмент молча усекается (см. п. 3.2 ВКР).
+  chunk_size: 480
+  overlap: 64
+  tokenizer_name: "intfloat/multilingual-e5-large"
+  max_model_tokens: 512
+  prefix_tokens: 8
+  include_tail: true            # завершающий фрагмент, иначе теряется хвост документа
+
+embedding:
+  model_name: "intfloat/multilingual-e5-large"
+  dim: 1024
+  query_prefix: "query: "
+  passage_prefix: "passage: "
+  normalize: true               # cos = dot только для нормированных векторов
+  batch_size: 16
+
+retrieval:
+  top_k: 20                     # k — сколько забираем из индекса
+  top_k_rerank: 3               # k' — сколько идёт в контекст
+  rrf_kappa: 60                 # сглаживающая константа RRF
+  use_dense: true
+  use_bm25: true
+  reranker_enabled: true
+  reranker_name: "BAAI/bge-reranker-v2-m3"
+  min_relevance: 0.35           # порог маршрутизации: ниже — отказ от ответа
+
+generation:
+  base_model: ""                # ЗАПОЛНИТЬ: выбрано по п. 2.3
+  max_new_tokens: 512
+  temperature: 0.0
+  top_p: 1.0
+  system_prompt: |
+    Отвечай только на основании предоставленного контекста.
+    Если в контексте нет ответа, ответь ровно: "В документах ответа нет".
+    После ответа укажи идентификаторы источников в квадратных скобках.
+
+training:
+  rank: 16                      # r — подзадача (2.5)
+  alpha: 32
+  dropout: 0.05
+  learning_rate: 2.0e-4
+  num_epochs: 3
+  max_seq_len: 1024
+  batch_size: 1
+  grad_accum: 16
+  seed: 42
+  quant_type: "nf4"             # п. 1.4.1: NF4 != равномерная квантизация
+  block_size: 64
+  double_quant: true
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+evaluation:
+  judge_model: ""               # ЗАПОЛНИТЬ: локальная модель-судья
+  metrics: ["ndcg", "recall", "faithfulness", "answer_correctness", "refusal_rate"]
+  bootstrap_iters: 1000
+  seeds: [42, 43, 44]
+  wilcoxon_alpha: 0.05
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  artifacts: "artifacts"
+  index_dir: "artifacts/index"
+  adapter_dir: "artifacts/adapter"
+  runs_dir: "artifacts/runs"

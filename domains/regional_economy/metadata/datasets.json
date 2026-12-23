@@ -1,0 +1,672 @@
+{
+  "обзор_показатели.csv": {
+    "category": "overview",
+    "source_catalog_id": "rosstat.tables",
+    "fields": [
+      "показатель",
+      "значение",
+      "единица",
+      "источник"
+    ],
+    "key_within_region": [
+      "показатель"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/обзор_показатели.csv",
+        "rows": 13
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/обзор_показатели.csv",
+        "rows": 13
+      }
+    }
+  },
+  "обзор_секторы.csv": {
+    "category": "overview",
+    "source_catalog_id": "rosstat.tables",
+    "fields": [
+      "разрез",
+      "первичный",
+      "вторичный",
+      "третичный"
+    ],
+    "key_within_region": [
+      "разрез"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/обзор_секторы.csv",
+        "rows": 2
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/обзор_секторы.csv",
+        "rows": 2
+      }
+    }
+  },
+  "вакансии_источники.csv": {
+    "category": "labor",
+    "source_catalog_id": "labor.vacancies",
+    "fields": [
+      "источник",
+      "статус получения",
+      "статус среза",
+      "дата среза",
+      "объявлений",
+      "с зарплатой «от» в ₽",
+      "медиана зарплаты «от», ₽"
+    ],
+    "key_within_region": [
+      "источник"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/вакансии_источники.csv",
+        "rows": 2
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/вакансии_источники.csv",
+        "rows": 2
+      }
+    }
+  },
+  "вакансии_по_сферам.csv": {
+    "category": "labor",
+    "source_catalog_id": "labor.vacancies",
+    "fields": [
+      "сфера деятельности",
+      "вакансий",
+      "медиана зарплаты, ₽"
+    ],
+    "key_within_region": [
+      "сфера деятельности"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/вакансии_по_сферам.csv",
+        "rows": 31
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/вакансии_по_сферам.csv",
+        "rows": 35
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/вакансии_по_сферам.csv",
+        "rows": 35
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/вакансии_по_сферам.csv",
+        "rows": 35
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/вакансии_по_сферам.csv",
+        "rows": 35
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/вакансии_по_сферам.csv",
+        "rows": 35
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/вакансии_по_сферам.csv",
+        "rows": 35
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/вакансии_по_сферам.csv",
+        "rows": 35
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/вакансии_по_сферам.csv",
+        "rows": 34
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/вакансии_по_сферам.csv",
+        "rows": 34
+      }
+    }
+  },
+  "вакансии_топ_профессий.csv": {
+    "category": "labor",
+    "source_catalog_id": "labor.vacancies",
+    "fields": [
+      "профессия",
+      "вакансий"
+    ],
+    "key_within_region": [
+      "профессия"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/вакансии_топ_профессий.csv",
+        "rows": 1840
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/вакансии_топ_профессий.csv",
+        "rows": 4058
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/вакансии_топ_профессий.csv",
+        "rows": 5409
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/вакансии_топ_профессий.csv",
+        "rows": 3274
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/вакансии_топ_профессий.csv",
+        "rows": 3993
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/вакансии_топ_профессий.csv",
+        "rows": 4794
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/вакансии_топ_профессий.csv",
+        "rows": 2756
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/вакансии_топ_профессий.csv",
+        "rows": 3382
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/вакансии_топ_профессий.csv",
+        "rows": 1817
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/вакансии_топ_профессий.csv",
+        "rows": 1959
+      }
+    }
+  },
+  "рынок_труда_HH_динамика.csv": {
+    "category": "labor",
+    "source_catalog_id": "labor.hh_stats",
+    "fields": [
+      "месяц",
+      "показатель",
+      "значение",
+      "единица",
+      "источник"
+    ],
+    "key_within_region": [
+      "месяц",
+      "показатель"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/рынок_труда_HH_динамика.csv",
+        "rows": 115
+      }
+    }
+  },
+  "финансы_ряды.csv": {
+    "category": "finance",
+    "source_catalog_id": "rosstat.tables",
+    "fields": [
+      "показатель",
+      "2011",
+      "2025",
+      "кратность",
+      "источник"
+    ],
+    "key_within_region": [
+      "показатель"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/финансы_ряды.csv",
+        "rows": 10
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/финансы_ряды.csv",
+        "rows": 10
+      }
+    }
+  },
+  "финансы_Банк_России.csv": {
+    "category": "finance",
+    "source_catalog_id": "cbr.series",
+    "fields": [
+      "indicator",
+      "period",
+      "value",
+      "unit",
+      "source"
+    ],
+    "key_within_region": [
+      "indicator",
+      "period"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/финансы_Банк_России.csv",
+        "rows": 371
+      }
+    }
+  },
+  "финансы_бренды.csv": {
+    "category": "finance",
+    "source_catalog_id": "osm.objects",
+    "fields": [
+      "бренд",
+      "объектов"
+    ],
+    "key_within_region": [
+      "бренд"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/финансы_бренды.csv",
+        "rows": 17
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/финансы_бренды.csv",
+        "rows": 99
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/финансы_бренды.csv",
+        "rows": 157
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/финансы_бренды.csv",
+        "rows": 43
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/финансы_бренды.csv",
+        "rows": 47
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/финансы_бренды.csv",
+        "rows": 116
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/финансы_бренды.csv",
+        "rows": 49
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/финансы_бренды.csv",
+        "rows": 83
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/финансы_бренды.csv",
+        "rows": 30
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/финансы_бренды.csv",
+        "rows": 37
+      }
+    }
+  },
+  "объекты_по_городам.csv": {
+    "category": "goods",
+    "source_catalog_id": "osm.objects",
+    "fields": [
+      "населённый пункт",
+      "банки",
+      "банкоматы",
+      "производства",
+      "магазины",
+      "услуги",
+      "всего"
+    ],
+    "key_within_region": [
+      "населённый пункт"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/объекты_по_городам.csv",
+        "rows": 30
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/объекты_по_городам.csv",
+        "rows": 149
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/объекты_по_городам.csv",
+        "rows": 13
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/объекты_по_городам.csv",
+        "rows": 62
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/объекты_по_городам.csv",
+        "rows": 34
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/объекты_по_городам.csv",
+        "rows": 1
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/объекты_по_городам.csv",
+        "rows": 37
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/объекты_по_городам.csv",
+        "rows": 52
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/объекты_по_городам.csv",
+        "rows": 29
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/объекты_по_городам.csv",
+        "rows": 29
+      }
+    }
+  },
+  "товары_сводка.csv": {
+    "category": "goods",
+    "source_catalog_id": "analiz.summary",
+    "fields": [
+      "показатель",
+      "значение",
+      "единица",
+      "источник"
+    ],
+    "key_within_region": [
+      "показатель"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/товары_сводка.csv",
+        "rows": 12
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/товары_сводка.csv",
+        "rows": 12
+      }
+    }
+  },
+  "торговля_и_услуги_динамика.csv": {
+    "category": "goods",
+    "source_catalog_id": "rosstat.market",
+    "fields": [
+      "indicator",
+      "period",
+      "period_kind",
+      "value",
+      "unit",
+      "source"
+    ],
+    "key_within_region": [
+      "indicator",
+      "period",
+      "period_kind"
+    ],
+    "regions": {
+      "buryatiya": {
+        "path": "data/buryatiya/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "moskovskaya": {
+        "path": "data/moskovskaya/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "moskva": {
+        "path": "data/moskva/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "nizhegorodskaya": {
+        "path": "data/nizhegorodskaya/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "samarskaya": {
+        "path": "data/samarskaya/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "sankt-peterburg": {
+        "path": "data/sankt-peterburg/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "saratovskaya": {
+        "path": "data/saratovskaya/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "tatarstan": {
+        "path": "data/tatarstan/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "ulyanovskaya": {
+        "path": "data/ulyanovskaya/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      },
+      "vladimirskaya": {
+        "path": "data/vladimirskaya/analiz/торговля_и_услуги_динамика.csv",
+        "rows": 488
+      }
+    }
+  }
+}

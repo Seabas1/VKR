@@ -1,0 +1,51 @@
+{
+ "id": "rosstat.market",
+ "schema": 1,
+ "title": "Оперативные ряды розничной торговли и платных услуг",
+ "unit": "региональный показатель за месяц или с начала года",
+ "source": {
+  "name": "Росстат, мониторинг (НЦСЭД)",
+  "url": "https://repository.nsedc.ru",
+  "date": "2026-05"
+ },
+ "rows": 363,
+ "size_mb": 0.1,
+ "fields": [
+  "indicator",
+  "period",
+  "period_kind",
+  "value",
+  "unit",
+  "source"
+ ],
+ "uses": [
+  "goods.py",
+  "make_region_card.py"
+ ],
+ "limitations": [
+  "Рублёвый оборот в текущих ценах отделён от индекса в сопоставимых ценах. Выпуски могут уточняться."
+ ],
+ "built": "2026-12-18",
+ "availability": {
+  "status": "ready",
+  "checked_at": "2026-12-09T23:03:46.843085+00:00",
+  "url": "https://repository.nsedc.ru",
+  "reason": null,
+  "snapshot": {
+   "status": "ready",
+   "collected_at": "2026-12-09T23:03:46.843085+00:00",
+   "url": "https://repository.nsedc.ru",
+   "rows": 363,
+   "size_bytes": 103783,
+   "as_of": "2026-05",
+   "resources": [
+    "https://repository.nsedc.ru/dataset/ece69f12-0250-4bda-a970-d0488e85ebfb/resource/c9033bcc-a7bb-4500-ad5d-79941b12b9f9/download/rsdocs_1421000210037_long_monitoring_info-stat-05-2026.csv.gz",
+    "https://repository.nsedc.ru/dataset/a835f266-8e11-4597-9de2-54b59fc91b16/resource/c6f39dc0-ef6c-4c92-b208-4efc50f48c14/download/rsdocs_1421000210039_long_monitoring_info-stat-05-2026.csv.gz",
+    "https://repository.nsedc.ru/dataset/03cdd0ed-07d6-4819-8f12-40378c7eab6d/resource/5d36bd00-6cdd-4930-b7ea-621b4a949c86/download/rsdocs_1421000210055_long_monitoring_info-stat-05-2026.csv.gz"
+   ]
+  },
+  "has_data": true
+ },
+ "status_file": "regions/moskovskaya/data/rosstat/market_status.json",
+ "file": "regions/moskovskaya/data/rosstat/market.csv"
+}

@@ -1,0 +1,109 @@
+{
+ "id": "osm.objects",
+ "schema": 1,
+ "title": "Объекты экономики из OpenStreetMap",
+ "source": {
+  "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+  "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
+  "license": "ODbL (OpenStreetMap contributors)",
+  "date": "2026-12-18"
+ },
+ "file": "regions/samarskaya/data/osm/objects.csv",
+ "with_city_file": "regions/samarskaya/data/osm/objects_by_city.csv",
+ "unit": "один объект: банк, банкомат, магазин, салон услуг или производство",
+ "rows": 4981,
+ "availability": {
+  "status": "ready"
+ },
+ "size_mb": 0.48,
+ "why": "физическое размещение объектов — то, чего нет в статистике; позволяет считать географию и конкуренцию в городах",
+ "how": [
+  "download_osm_pbf.py — выгрузка округа (сотни МБ)",
+  "parse_osm_objects.py — обход PBF, отбор по тегам, фильтр по контуру области, сборка городов place=city|town",
+  "assign_cities.py — привязка к ближайшему городу (до 30 км)"
+ ],
+ "fields": [
+  {
+   "name": "osm_type",
+   "type": "str"
+  },
+  {
+   "name": "osm_id",
+   "type": "str"
+  },
+  {
+   "name": "category",
+   "type": "str"
+  },
+  {
+   "name": "name",
+   "type": "str"
+  },
+  {
+   "name": "lon",
+   "type": "str"
+  },
+  {
+   "name": "lat",
+   "type": "str"
+  },
+  {
+   "name": "city",
+   "type": "str"
+  },
+  {
+   "name": "street",
+   "type": "str"
+  },
+  {
+   "name": "housenumber",
+   "type": "str"
+  },
+  {
+   "name": "operator",
+   "type": "str"
+  },
+  {
+   "name": "brand",
+   "type": "str"
+  },
+  {
+   "name": "shop",
+   "type": "str"
+  },
+  {
+   "name": "industrial",
+   "type": "str"
+  },
+  {
+   "name": "amenity",
+   "type": "str"
+  }
+ ],
+ "coverage": {
+  "by_category": {
+   "shop": 3551,
+   "service": 586,
+   "atm": 392,
+   "bank": 388,
+   "industry": 64
+  }
+ },
+ "quality": {
+  "with_coords": 1.0,
+  "assigned_to_city_within_30km": 0.98,
+  "street_share": 0.254
+ },
+ "limitations": [
+  "разбираются только точки и линии: заводы-мультиполигоны (отношения) теряются",
+  "состав тегов взят из образца (amenity=bank|atm, shop=supermarket|convenience|general, industrial=*, салоны услуг), поэтому охвачены не все виды деятельности",
+  "OSM заполнен неравномерно: в крупных городах объектов больше, в сёлах — почти нет",
+  "адрес улицы указан у меньшинства объектов"
+ ],
+ "uses": [
+  "finance.py",
+  "goods.py",
+  "make_region_card.py"
+ ],
+ "built": "2026-12-18"
+}

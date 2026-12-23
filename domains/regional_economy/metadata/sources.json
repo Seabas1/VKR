@@ -1,0 +1,2112 @@
+[
+  {
+    "region": "buryatiya",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/buryatiya/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "buryatiya",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-18"
+    },
+    "passport": "data/buryatiya/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-18",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 2
+  },
+  {
+    "region": "buryatiya",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/buryatiya/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "buryatiya",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=03&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/buryatiya/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "buryatiya",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/buryatiya/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975520006741fe54903343740d5005\"}",
+    "reported_rows": null
+  },
+  {
+    "region": "buryatiya",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/buryatiya/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "buryatiya",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_2.csv",
+      "license": "открытые данные",
+      "date": "2026-12-16"
+    },
+    "passport": "data/buryatiya/catalog/labor.vacancies.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-16",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 3906
+  },
+  {
+    "region": "buryatiya",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/buryatiya/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 17
+  },
+  {
+    "region": "buryatiya",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/buryatiya/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "buryatiya",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/siberian-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/buryatiya/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 703
+  },
+  {
+    "region": "buryatiya",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/buryatiya/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "buryatiya",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/buryatiya/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 474
+  },
+  {
+    "region": "moskovskaya",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/moskovskaya/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "moskovskaya",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-10"
+    },
+    "passport": "data/moskovskaya/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 10
+  },
+  {
+    "region": "moskovskaya",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/moskovskaya/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "moskovskaya",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=50&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/moskovskaya/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "moskovskaya",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/moskovskaya/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797552800312067d8ffef1f5c07d005\"}",
+    "reported_rows": null
+  },
+  {
+    "region": "moskovskaya",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/moskovskaya/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "moskovskaya",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_9.csv",
+      "license": "открытые данные",
+      "date": "2026-12-16"
+    },
+    "passport": "data/moskovskaya/catalog/labor.vacancies.json",
+    "status": "partial",
+    "snapshot_status": "partial",
+    "as_of": "2026-12-16",
+    "has_data": true,
+    "reason": "повреждённых строк региона: 12",
+    "reported_rows": 13608
+  },
+  {
+    "region": "moskovskaya",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.nsedc.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/moskovskaya/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 60
+  },
+  {
+    "region": "moskovskaya",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/moskovskaya/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "moskovskaya",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/central-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/moskovskaya/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 17212
+  },
+  {
+    "region": "moskovskaya",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/moskovskaya/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "moskovskaya",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/moskovskaya/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 485
+  },
+  {
+    "region": "moskva",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/moskva/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "moskva",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-18"
+    },
+    "passport": "data/moskva/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-18",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 314
+  },
+  {
+    "region": "moskva",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/moskva/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "moskva",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=77&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/moskva/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "moskva",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/moskva/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "справочник регионов HH недоступен или регион не найден: регион не найден в справочнике HH",
+    "reported_rows": null
+  },
+  {
+    "region": "moskva",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/moskva/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "moskva",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_9.csv",
+      "license": "открытые данные",
+      "date": "2026-12-16"
+    },
+    "passport": "data/moskva/catalog/labor.vacancies.json",
+    "status": "partial",
+    "snapshot_status": "partial",
+    "as_of": "2026-12-16",
+    "has_data": true,
+    "reason": "повреждённых строк региона: 12",
+    "reported_rows": 17952
+  },
+  {
+    "region": "moskva",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/moskva/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 159
+  },
+  {
+    "region": "moskva",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/moskva/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "moskva",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/central-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/moskva/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 18402
+  },
+  {
+    "region": "moskva",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/moskva/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "moskva",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/moskva/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 476
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/nizhegorodskaya/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-18"
+    },
+    "passport": "data/nizhegorodskaya/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-18",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 8
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/nizhegorodskaya/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=52&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/nizhegorodskaya/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/nizhegorodskaya/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975526361041c00cb4120a81925007\"}",
+    "reported_rows": null
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/nizhegorodskaya/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+      "license": "открытые данные",
+      "date": "2026-12-16"
+    },
+    "passport": "data/nizhegorodskaya/catalog/labor.vacancies.json",
+    "status": "partial",
+    "snapshot_status": "partial",
+    "as_of": "2026-12-16",
+    "has_data": true,
+    "reason": "повреждённых строк региона: 2",
+    "reported_rows": 10140
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/nizhegorodskaya/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 52
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/nizhegorodskaya/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/nizhegorodskaya/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 5252
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/nizhegorodskaya/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "nizhegorodskaya",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/nizhegorodskaya/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 477
+  },
+  {
+    "region": "samarskaya",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/samarskaya/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "samarskaya",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-18"
+    },
+    "passport": "data/samarskaya/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-18",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 13
+  },
+  {
+    "region": "samarskaya",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/samarskaya/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "samarskaya",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=63&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/samarskaya/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "samarskaya",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/samarskaya/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975526248856b373089e918c201007\"}",
+    "reported_rows": null
+  },
+  {
+    "region": "samarskaya",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/samarskaya/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "samarskaya",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+      "license": "открытые данные",
+      "date": "2026-12-16"
+    },
+    "passport": "data/samarskaya/catalog/labor.vacancies.json",
+    "status": "partial",
+    "snapshot_status": "partial",
+    "as_of": "2026-12-16",
+    "has_data": true,
+    "reason": "повреждённых строк региона: 2",
+    "reported_rows": 11626
+  },
+  {
+    "region": "samarskaya",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/samarskaya/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 38
+  },
+  {
+    "region": "samarskaya",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/samarskaya/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "samarskaya",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/samarskaya/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 4981
+  },
+  {
+    "region": "samarskaya",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/samarskaya/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "samarskaya",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/samarskaya/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 480
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/sankt-peterburg/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-13"
+    },
+    "passport": "data/sankt-peterburg/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-13",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 28
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/sankt-peterburg/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=78&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/sankt-peterburg/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/sankt-peterburg/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "справочник регионов HH недоступен или регион не найден: регион не найден в справочнике HH",
+    "reported_rows": null
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/sankt-peterburg/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_5.csv",
+      "license": "открытые данные",
+      "date": "2026-12-12"
+    },
+    "passport": "data/sankt-peterburg/catalog/labor.vacancies.json",
+    "status": "partial",
+    "snapshot_status": "partial",
+    "as_of": "2026-12-12",
+    "has_data": true,
+    "reason": "повреждённых строк региона: 3",
+    "reported_rows": 12167
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/sankt-peterburg/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 130
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/sankt-peterburg/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/northwestern-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/sankt-peterburg/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 9936
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/sankt-peterburg/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "sankt-peterburg",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/sankt-peterburg/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 422
+  },
+  {
+    "region": "saratovskaya",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/saratovskaya/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "saratovskaya",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-18"
+    },
+    "passport": "data/saratovskaya/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-18",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 10
+  },
+  {
+    "region": "saratovskaya",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/saratovskaya/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "saratovskaya",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=64&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/saratovskaya/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "saratovskaya",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/saratovskaya/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975524981811cfbf5f29c8cbf72002\"}",
+    "reported_rows": null
+  },
+  {
+    "region": "saratovskaya",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/saratovskaya/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "saratovskaya",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+      "license": "открытые данные",
+      "date": "2026-12-16"
+    },
+    "passport": "data/saratovskaya/catalog/labor.vacancies.json",
+    "status": "partial",
+    "snapshot_status": "partial",
+    "as_of": "2026-12-16",
+    "has_data": true,
+    "reason": "повреждённых строк региона: 2",
+    "reported_rows": 7223
+  },
+  {
+    "region": "saratovskaya",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/saratovskaya/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 42
+  },
+  {
+    "region": "saratovskaya",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/saratovskaya/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "saratovskaya",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/saratovskaya/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 2438
+  },
+  {
+    "region": "saratovskaya",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/saratovskaya/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "saratovskaya",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/saratovskaya/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 476
+  },
+  {
+    "region": "tatarstan",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/tatarstan/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "tatarstan",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-18"
+    },
+    "passport": "data/tatarstan/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-18",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 25
+  },
+  {
+    "region": "tatarstan",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/tatarstan/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "tatarstan",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=16&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/tatarstan/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "tatarstan",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/tatarstan/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797552616212f3fdf3184ff6703d001\"}",
+    "reported_rows": null
+  },
+  {
+    "region": "tatarstan",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/tatarstan/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "tatarstan",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+      "license": "открытые данные",
+      "date": "2026-12-16"
+    },
+    "passport": "data/tatarstan/catalog/labor.vacancies.json",
+    "status": "partial",
+    "snapshot_status": "partial",
+    "as_of": "2026-12-16",
+    "has_data": true,
+    "reason": "повреждённых строк региона: 2",
+    "reported_rows": 10097
+  },
+  {
+    "region": "tatarstan",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/tatarstan/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 46
+  },
+  {
+    "region": "tatarstan",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/tatarstan/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "tatarstan",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/tatarstan/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 8390
+  },
+  {
+    "region": "tatarstan",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/tatarstan/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "tatarstan",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/tatarstan/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 482
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/ulyanovskaya/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-18"
+    },
+    "passport": "data/ulyanovskaya/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-18",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 5
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/ulyanovskaya/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=73&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/ulyanovskaya/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/ulyanovskaya/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797552843351aaac0fea4e64e32f006\"}",
+    "reported_rows": null
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/ulyanovskaya/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+      "license": "открытые данные",
+      "date": "2026-12-16"
+    },
+    "passport": "data/ulyanovskaya/catalog/labor.vacancies.json",
+    "status": "partial",
+    "snapshot_status": "partial",
+    "as_of": "2026-12-16",
+    "has_data": true,
+    "reason": "повреждённых строк региона: 2",
+    "reported_rows": 4628
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.dataera.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/ulyanovskaya/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 25
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/ulyanovskaya/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/volga-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/ulyanovskaya/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 1822
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/ulyanovskaya/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "ulyanovskaya",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/ulyanovskaya/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 484
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "analiz.summary",
+    "title": "Сводные таблицы аналитики",
+    "source": {
+      "name": "расчёт по данным выше",
+      "url": null,
+      "license": null,
+      "date": "2026-12-18"
+    },
+    "passport": "data/vladimirskaya/catalog/analiz.summary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "cbr.credit_orgs",
+    "title": "Кредитные организации региона (справочник БИК Банка России)",
+    "source": {
+      "name": "Банк России, справочник БИК",
+      "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+      "license": "открытые данные",
+      "date": "2026-12-13"
+    },
+    "passport": "data/vladimirskaya/catalog/cbr.credit_orgs.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-13",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 2
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "cbr.series",
+    "title": "Вклады физлиц и задолженность юрлиц и ИП",
+    "source": {
+      "name": "Банк России, привлечённые и размещённые средства",
+      "url": "https://www.cbr.ru/statistics/bank_sector/sors/",
+      "date": "2026-11-01"
+    },
+    "passport": "data/vladimirskaya/catalog/cbr.series.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 277
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "fns.sme",
+    "title": "Малое и среднее предпринимательство",
+    "source": {
+      "name": "ФНС, реестр МСП",
+      "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=33&statDate=",
+      "date": "2026-12-10"
+    },
+    "passport": "data/vladimirskaya/catalog/fns.sme.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-10",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 4
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "labor.hh",
+    "title": "Вакансии HH.ru — второй источник спроса на труд",
+    "source": {
+      "name": "HH.ru (api.hh.ru)",
+      "url": "https://api.hh.ru/vacancies",
+      "license": "по условиям API HH",
+      "date": null
+    },
+    "passport": "data/vladimirskaya/catalog/labor.hh.json",
+    "status": "unavailable",
+    "snapshot_status": null,
+    "as_of": null,
+    "has_data": false,
+    "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975481114679ca2c2d2c7f8aa93001\"}",
+    "reported_rows": null
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "labor.hh_stats",
+    "title": "Помесячная статистика рынка труда HH",
+    "source": {
+      "name": "hh Статистика",
+      "url": "https://stats.hh.ru/api/v1/data/RU",
+      "date": "2026-11"
+    },
+    "passport": "data/vladimirskaya/catalog/labor.hh_stats.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-11",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 115
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "labor.vacancies",
+    "title": "Вакансии региона с портала «Работа в России»",
+    "source": {
+      "name": "Портал «Работа в России» (trudvsem), открытые данные",
+      "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/3300000000000",
+      "license": "открытые данные",
+      "date": "2026-12-13"
+    },
+    "passport": "data/vladimirskaya/catalog/labor.vacancies.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-12-13",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 5390
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "municipal.pmo",
+    "title": "Численность населения по муниципалитетам",
+    "source": {
+      "name": "Росстат, бюллетень по МО (НЦСЭД)",
+      "url": "https://repository.nsedc.ru/dataset/e7b1d341-b790-4409-91fb-99a735112116/resource/8743a6a9-9a35-4e2b-9f30-01a4fa9e5c3a/download/rsdocs_1081001400029_long_2024.csv.gz",
+      "date": "2024-01-01"
+    },
+    "passport": "data/vladimirskaya/catalog/municipal.pmo.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2024-01-01",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 22
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "osm.boundary",
+    "title": "Контур границы региона",
+    "source": {
+      "name": "Nominatim (OpenStreetMap)",
+      "url": "https://nominatim.openstreetmap.org",
+      "license": "ODbL",
+      "date": "2026-12-18"
+    },
+    "passport": "data/vladimirskaya/catalog/osm.boundary.json",
+    "status": null,
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": null
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "osm.objects",
+    "title": "Объекты экономики из OpenStreetMap",
+    "source": {
+      "name": "OpenStreetMap, выгрузка Geofabrik по федеральному округу",
+      "url": "https://download.geofabrik.de/russia/central-fed-district-latest.osm.pbf",
+      "license": "ODbL (OpenStreetMap contributors)",
+      "date": "2026-12-18"
+    },
+    "passport": "data/vladimirskaya/catalog/osm.objects.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2026-12-18",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 3418
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "rosstat.market",
+    "title": "Оперативные ряды розничной торговли и платных услуг",
+    "source": {
+      "name": "Росстат, мониторинг (НЦСЭД)",
+      "url": "https://repository.nsedc.ru",
+      "date": "2026-05"
+    },
+    "passport": "data/vladimirskaya/catalog/rosstat.market.json",
+    "status": "ready",
+    "snapshot_status": "ready",
+    "as_of": "2026-05",
+    "has_data": true,
+    "reason": null,
+    "reported_rows": 363
+  },
+  {
+    "region": "vladimirskaya",
+    "id": "rosstat.tables",
+    "title": "Сборник Росстата: таблицы, где есть строка региона",
+    "source": {
+      "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+      "url": "https://rosstat.gov.ru/folder/210/document/13204",
+      "license": "открытые данные",
+      "date": "2025"
+    },
+    "passport": "data/vladimirskaya/catalog/rosstat.tables.json",
+    "status": "ready",
+    "snapshot_status": null,
+    "as_of": "2025",
+    "has_data": null,
+    "reason": null,
+    "reported_rows": 451
+  }
+]

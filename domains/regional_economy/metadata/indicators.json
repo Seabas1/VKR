@@ -1,0 +1,1026 @@
+{
+  "description": "Словарь значений аналитических CSV. Поля карточек и паспорта используются для проверки, определения периода и доступности. Временные значения и единицы сверяются с исходной таблицей. Неполные значения сохраняются как отсутствующие.",
+  "indicators": {
+    "hh_active_resumes": {
+      "name": "Среднедневное число активных резюме HH",
+      "category": "labor",
+      "table": "рынок_труда_HH_динамика.csv",
+      "selector": {
+        "показатель": "Среднедневное число активных резюме HH"
+      },
+      "unit": "резюме",
+      "period": {
+        "field": "месяц"
+      },
+      "value_field": "значение",
+      "source": "labor.hh_stats",
+      "aggregation": "Среднее за день по месяцу"
+    },
+    "hh_active_vacancies": {
+      "name": "Среднедневное число активных вакансий HH",
+      "category": "labor",
+      "table": "рынок_труда_HH_динамика.csv",
+      "selector": {
+        "показатель": "Среднедневное число активных вакансий HH"
+      },
+      "unit": "вакансий",
+      "period": {
+        "field": "месяц"
+      },
+      "value_field": "значение",
+      "source": "labor.hh_stats",
+      "aggregation": "Среднее за день по месяцу"
+    },
+    "hh_expected_salary_median": {
+      "name": "Медианная ожидаемая зарплата HH",
+      "category": "labor",
+      "table": "рынок_труда_HH_динамика.csv",
+      "selector": {
+        "показатель": "Медианная ожидаемая зарплата HH"
+      },
+      "unit": "₽/мес.",
+      "period": {
+        "field": "месяц"
+      },
+      "value_field": "значение",
+      "source": "labor.hh_stats",
+      "aggregation": "Опубликованная медиана площадки"
+    },
+    "hh_offered_salary_median": {
+      "name": "Медианная предлагаемая зарплата HH",
+      "category": "labor",
+      "table": "рынок_труда_HH_динамика.csv",
+      "selector": {
+        "показатель": "Медианная предлагаемая зарплата HH"
+      },
+      "unit": "₽/мес.",
+      "period": {
+        "field": "месяц"
+      },
+      "value_field": "значение",
+      "source": "labor.hh_stats",
+      "aggregation": "Опубликованная медиана площадки"
+    },
+    "hh_index": {
+      "name": "hh.индекс",
+      "category": "labor",
+      "table": "рынок_труда_HH_динамика.csv",
+      "selector": {
+        "показатель": "hh.индекс"
+      },
+      "unit": "резюме/вакансия",
+      "period": {
+        "field": "месяц"
+      },
+      "value_field": "значение",
+      "source": "labor.hh_stats",
+      "aggregation": "Опубликованное отношение"
+    },
+    "vacancy_count": {
+      "name": "Число объявлений в сохранённой выборке «Работа в России»",
+      "category": "labor",
+      "table": "вакансии_источники.csv",
+      "selector": {
+        "источник": "Работа России"
+      },
+      "unit": "объявлений",
+      "period": {
+        "field": "дата среза",
+        "kind": "snapshot"
+      },
+      "value_field": "объявлений",
+      "source": "labor.vacancies",
+      "quality_fields": [
+        "статус получения",
+        "статус среза"
+      ]
+    },
+    "vacancy_salary_count": {
+      "name": "Число объявлений с учтённой зарплатой",
+      "category": "labor",
+      "table": "вакансии_источники.csv",
+      "selector": {
+        "источник": "Работа России"
+      },
+      "unit": "объявлений",
+      "period": {
+        "field": "дата среза",
+        "kind": "snapshot"
+      },
+      "value_field": "с зарплатой «от» в ₽",
+      "source": "labor.vacancies",
+      "quality_fields": [
+        "статус получения",
+        "статус среза"
+      ]
+    },
+    "vacancy_salary_median": {
+      "name": "Медиана положительной нижней границы зарплаты в выборке «Работа в России»",
+      "category": "labor",
+      "table": "вакансии_источники.csv",
+      "selector": {
+        "источник": "Работа России"
+      },
+      "unit": "₽",
+      "period": {
+        "field": "дата среза",
+        "kind": "snapshot"
+      },
+      "value_field": "медиана зарплаты «от», ₽",
+      "source": "labor.vacancies",
+      "quality_fields": [
+        "статус получения",
+        "статус среза"
+      ]
+    },
+    "wage_rub": {
+      "name": "Среднемесячная номинальная начисленная заработная плата работников организаций",
+      "category": "labor",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "средняя зарплата"
+      },
+      "unit": "₽/мес.",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "employed_ths": {
+      "name": "Численность занятых",
+      "category": "labor",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "занятые"
+      },
+      "unit": "тыс. чел.",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "area_ths_km2": {
+      "name": "Площадь территории",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "площадь"
+      },
+      "unit": "тыс. км²",
+      "period": {
+        "field": "источник",
+        "kind": "read_date_if_present"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "population_ths": {
+      "name": "Численность населения на начало 2024 года",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "население на 01.01.2024"
+      },
+      "unit": "тыс. чел.",
+      "period": {
+        "fixed": "2024-01-01"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "population_2010_ths": {
+      "name": "Численность населения 2010",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "население 2010"
+      },
+      "unit": "тыс. чел.",
+      "period": {
+        "fixed": "2010"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "urban_share_pct": {
+      "name": "Доля городского населения",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "городское население 2023"
+      },
+      "unit": "%",
+      "period": {
+        "fixed": "2023"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "income_rub_month": {
+      "name": "Среднедушевые денежные доходы",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "среднедушевые доходы"
+      },
+      "unit": "₽/мес.",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "grp_bln_rub": {
+      "name": "Валовой региональный продукт в текущих ценах",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "ВРП 2023"
+      },
+      "unit": "млрд ₽",
+      "period": {
+        "fixed": "2023"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "grp_per_capita_rub": {
+      "name": "ВРП в расчёте на одного жителя",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "ВРП на душу"
+      },
+      "unit": "₽",
+      "period": {
+        "fixed": "2023"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "investment_bln_rub": {
+      "name": "Инвестиции в основной капитал",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "инвестиции"
+      },
+      "unit": "млрд ₽",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "municipalities": {
+      "name": "Муниципальные образования по сборнику Росстата",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "муниципальные образования"
+      },
+      "unit": "шт.",
+      "period": {
+        "fixed": "2025"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "municipalities_in_snapshot": {
+      "name": "Число муниципальных территорий в сохранённой выгрузке",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "муниципалитеты в выгрузке населения"
+      },
+      "unit": "шт.",
+      "period": {
+        "field": "источник",
+        "kind": "read_date_if_present"
+      },
+      "value_field": "значение",
+      "source": "municipal.pmo"
+    },
+    "largest_municipality_population": {
+      "name": "Население крупнейшего муниципалитета выборки",
+      "category": "overview",
+      "table": "обзор_показатели.csv",
+      "selector": {
+        "показатель": "население крупнейшего муниципалитета"
+      },
+      "unit": "чел.",
+      "period": {
+        "field": "источник",
+        "kind": "read_date_if_present"
+      },
+      "value_field": "значение",
+      "source": "municipal.pmo"
+    },
+    "business_credit_debt": {
+      "name": "Задолженность по кредитам юридических лиц и ИП",
+      "category": "finance",
+      "table": "финансы_Банк_России.csv",
+      "selector": {
+        "indicator": "business_credit_debt"
+      },
+      "unit": "млн руб.",
+      "period": {
+        "field": "period",
+        "kind": "stock_date"
+      },
+      "value_field": "value",
+      "source": "cbr.series"
+    },
+    "business_overdue_debt": {
+      "name": "Просроченная задолженность по кредитам юридических лиц и ИП",
+      "category": "finance",
+      "table": "финансы_Банк_России.csv",
+      "selector": {
+        "indicator": "business_overdue_debt"
+      },
+      "unit": "млн руб.",
+      "period": {
+        "field": "period",
+        "kind": "stock_date"
+      },
+      "value_field": "value",
+      "source": "cbr.series"
+    },
+    "business_overdue_share": {
+      "name": "Доля просроченной задолженности юридических лиц и ИП",
+      "category": "finance",
+      "table": "финансы_Банк_России.csv",
+      "selector": {
+        "indicator": "business_overdue_share"
+      },
+      "unit": "%",
+      "period": {
+        "field": "period",
+        "kind": "stock_date"
+      },
+      "value_field": "value",
+      "source": "cbr.series"
+    },
+    "household_deposits_excl_escrow": {
+      "name": "Вклады и другие средства физлиц без эскроу",
+      "category": "finance",
+      "table": "финансы_Банк_России.csv",
+      "selector": {
+        "indicator": "household_deposits_excl_escrow"
+      },
+      "unit": "млн руб.",
+      "period": {
+        "field": "period",
+        "kind": "stock_date"
+      },
+      "value_field": "value",
+      "source": "cbr.series"
+    },
+    "retail_turnover_month": {
+      "name": "Оборот розницы за месяц в текущих ценах",
+      "category": "goods",
+      "table": "торговля_и_услуги_динамика.csv",
+      "selector": {
+        "indicator": "retail_turnover_month"
+      },
+      "unit": "млн руб.",
+      "period": {
+        "field": "period",
+        "kind": "calendar_month"
+      },
+      "value_field": "value",
+      "source": "rosstat.market",
+      "aggregation_field": "period_kind"
+    },
+    "retail_turnover_ytd": {
+      "name": "Оборот розницы с начала года в текущих ценах",
+      "category": "goods",
+      "table": "торговля_и_услуги_динамика.csv",
+      "selector": {
+        "indicator": "retail_turnover_ytd"
+      },
+      "unit": "млн руб.",
+      "period": {
+        "field": "period",
+        "kind": "calendar_month"
+      },
+      "value_field": "value",
+      "source": "rosstat.market",
+      "aggregation_field": "period_kind"
+    },
+    "retail_volume_index": {
+      "name": "Индекс физического объёма розничной торговли",
+      "category": "goods",
+      "table": "торговля_и_услуги_динамика.csv",
+      "selector": {
+        "indicator": "retail_volume_index"
+      },
+      "unit": "% к тому же месяцу прошлого года",
+      "period": {
+        "field": "period",
+        "kind": "calendar_month"
+      },
+      "value_field": "value",
+      "source": "rosstat.market",
+      "aggregation_field": "period_kind"
+    },
+    "services_volume_index": {
+      "name": "Индекс физического объёма платных услуг населению",
+      "category": "goods",
+      "table": "торговля_и_услуги_динамика.csv",
+      "selector": {
+        "indicator": "services_volume_index"
+      },
+      "unit": "% к тому же месяцу прошлого года",
+      "period": {
+        "field": "period",
+        "kind": "calendar_month"
+      },
+      "value_field": "value",
+      "source": "rosstat.market",
+      "aggregation_field": "period_kind"
+    },
+    "historical_credit_organizations": {
+      "name": "кредитные организации",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "кредитные организации"
+      },
+      "unit": "шт.",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "count",
+      "source_field": "источник"
+    },
+    "historical_branches": {
+      "name": "филиалы",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "филиалы"
+      },
+      "unit": "шт.",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "count",
+      "source_field": "источник"
+    },
+    "historical_all_deposits": {
+      "name": "вклады всего, млн ₽",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "вклады всего, млн ₽"
+      },
+      "unit": "млн ₽",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "stock",
+      "source_field": "источник"
+    },
+    "historical_household_deposits": {
+      "name": "вклады населения, млн ₽",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "вклады населения, млн ₽"
+      },
+      "unit": "млн ₽",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "stock",
+      "source_field": "источник"
+    },
+    "historical_business_deposits": {
+      "name": "вклады юрлиц, млн ₽",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "вклады юрлиц, млн ₽"
+      },
+      "unit": "млн ₽",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "stock",
+      "source_field": "источник"
+    },
+    "historical_business_loans": {
+      "name": "кредиты юрлицам, млн ₽",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "кредиты юрлицам, млн ₽"
+      },
+      "unit": "млн ₽",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "stock",
+      "source_field": "источник"
+    },
+    "historical_sberbank_ruble_deposits": {
+      "name": "Сбербанк, рублёвые вклады, млн ₽",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "Сбербанк, рублёвые вклады, млн ₽"
+      },
+      "unit": "млн ₽",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "stock",
+      "source_field": "источник"
+    },
+    "historical_sberbank_currency_deposits": {
+      "name": "Сбербанк, валютные вклады, млн ₽",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "Сбербанк, валютные вклады, млн ₽"
+      },
+      "unit": "млн ₽",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "stock",
+      "source_field": "источник"
+    },
+    "historical_all_deposits_per_resident": {
+      "name": "вклады всего на жителя, ₽",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "вклады всего на жителя, ₽"
+      },
+      "unit": "₽",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "per_capita",
+      "source_field": "источник"
+    },
+    "historical_household_deposits_per_resident": {
+      "name": "вклады физлиц на жителя, ₽",
+      "category": "finance",
+      "table": "финансы_ряды.csv",
+      "selector": {
+        "показатель": "вклады физлиц на жителя, ₽"
+      },
+      "unit": "₽",
+      "period": {
+        "value_columns": {
+          "2011": "2011-01-01",
+          "2025": "2025-01-01"
+        }
+      },
+      "source": "rosstat.tables",
+      "aggregation": "per_capita",
+      "source_field": "источник"
+    },
+    "osm_shops": {
+      "name": "магазины",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "магазины"
+      },
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "value_field": "значение",
+      "source": "osm.objects"
+    },
+    "osm_services": {
+      "name": "услуги",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "услуги"
+      },
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "value_field": "значение",
+      "source": "osm.objects"
+    },
+    "osm_industries": {
+      "name": "производства",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "производства"
+      },
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "value_field": "значение",
+      "source": "osm.objects"
+    },
+    "industrial_output": {
+      "name": "промышленность всего",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "промышленность всего"
+      },
+      "unit": "млрд ₽",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "manufacturing_output": {
+      "name": "обрабатывающие производства",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "обрабатывающие производства"
+      },
+      "unit": "млрд ₽",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "agricultural_output": {
+      "name": "продукция сельского хозяйства",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "продукция сельского хозяйства"
+      },
+      "unit": "млрд ₽",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "retail_turnover": {
+      "name": "оборот розничной торговли",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "оборот розничной торговли"
+      },
+      "unit": "млрд ₽",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "значение",
+      "source": "rosstat.tables"
+    },
+    "sme_total": {
+      "name": "субъекты МСП",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "субъекты МСП"
+      },
+      "unit": "шт.",
+      "period": {
+        "field": "источник",
+        "kind": "read_register_date"
+      },
+      "value_field": "значение",
+      "source": "fns.sme"
+    },
+    "sme_individual_entrepreneurs": {
+      "name": "ИП в реестре МСП",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "ИП в реестре МСП"
+      },
+      "unit": "шт.",
+      "period": {
+        "field": "источник",
+        "kind": "read_register_date"
+      },
+      "value_field": "значение",
+      "source": "fns.sme"
+    },
+    "sme_legal_entities": {
+      "name": "юрлица в реестре МСП",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "юрлица в реестре МСП"
+      },
+      "unit": "шт.",
+      "period": {
+        "field": "источник",
+        "kind": "read_register_date"
+      },
+      "value_field": "значение",
+      "source": "fns.sme"
+    },
+    "sme_micro_share": {
+      "name": "доля микропредприятий в МСП",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "доля микропредприятий в МСП"
+      },
+      "unit": "%",
+      "period": {
+        "field": "источник",
+        "kind": "read_register_date"
+      },
+      "value_field": "значение",
+      "source": "fns.sme"
+    },
+    "sme_per_10000": {
+      "name": "субъекты МСП на 10 000 жителей",
+      "category": "goods",
+      "table": "товары_сводка.csv",
+      "selector": {
+        "показатель": "субъекты МСП на 10 000 жителей"
+      },
+      "unit": "шт.",
+      "period": {
+        "field": "источник",
+        "kind": "read_register_date"
+      },
+      "value_field": "значение",
+      "source": "fns.sme"
+    },
+    "vacancies_by_sphere_count": {
+      "name": "Вакансии по сферам",
+      "category": "labor",
+      "table": "вакансии_по_сферам.csv",
+      "selector": {},
+      "unit": "объявлений",
+      "period": {
+        "passport": "labor.vacancies",
+        "kind": "snapshot"
+      },
+      "dimension": "сфера деятельности",
+      "value_field": "вакансий",
+      "source": "labor.vacancies"
+    },
+    "vacancies_by_sphere_salary": {
+      "name": "Медиана зарплаты по сферам",
+      "category": "labor",
+      "table": "вакансии_по_сферам.csv",
+      "selector": {},
+      "unit": "₽",
+      "period": {
+        "passport": "labor.vacancies",
+        "kind": "snapshot"
+      },
+      "dimension": "сфера деятельности",
+      "value_field": "медиана зарплаты, ₽",
+      "source": "labor.vacancies"
+    },
+    "vacancies_by_profession": {
+      "name": "Объявления по профессиям",
+      "category": "labor",
+      "table": "вакансии_топ_профессий.csv",
+      "selector": {},
+      "unit": "объявлений",
+      "period": {
+        "passport": "labor.vacancies",
+        "kind": "snapshot"
+      },
+      "dimension": "профессия",
+      "value_field": "вакансий",
+      "source": "labor.vacancies"
+    },
+    "bank_brand_objects": {
+      "name": "Объекты банковского бренда в OSM",
+      "category": "finance",
+      "table": "финансы_бренды.csv",
+      "selector": {},
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "dimension": "бренд",
+      "value_field": "объектов",
+      "source": "osm.objects"
+    },
+    "city_osm_banks": {
+      "name": "Объекты по населённым пунктам — банки",
+      "category": "goods",
+      "table": "объекты_по_городам.csv",
+      "selector": {},
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "dimension": "населённый пункт",
+      "value_field": "банки",
+      "source": "osm.objects"
+    },
+    "city_osm_atms": {
+      "name": "Объекты по населённым пунктам — банкоматы",
+      "category": "goods",
+      "table": "объекты_по_городам.csv",
+      "selector": {},
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "dimension": "населённый пункт",
+      "value_field": "банкоматы",
+      "source": "osm.objects"
+    },
+    "city_osm_industries": {
+      "name": "Объекты по населённым пунктам — производства",
+      "category": "goods",
+      "table": "объекты_по_городам.csv",
+      "selector": {},
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "dimension": "населённый пункт",
+      "value_field": "производства",
+      "source": "osm.objects"
+    },
+    "city_osm_shops": {
+      "name": "Объекты по населённым пунктам — магазины",
+      "category": "goods",
+      "table": "объекты_по_городам.csv",
+      "selector": {},
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "dimension": "населённый пункт",
+      "value_field": "магазины",
+      "source": "osm.objects"
+    },
+    "city_osm_services": {
+      "name": "Объекты по населённым пунктам — услуги",
+      "category": "goods",
+      "table": "объекты_по_городам.csv",
+      "selector": {},
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "dimension": "населённый пункт",
+      "value_field": "услуги",
+      "source": "osm.objects"
+    },
+    "city_osm_total": {
+      "name": "Объекты по населённым пунктам — всего",
+      "category": "goods",
+      "table": "объекты_по_городам.csv",
+      "selector": {},
+      "unit": "объектов",
+      "period": {
+        "passport": "osm.objects",
+        "kind": "snapshot"
+      },
+      "dimension": "населённый пункт",
+      "value_field": "всего",
+      "source": "osm.objects"
+    },
+    "grp_sector_primary": {
+      "name": "ВРП, % — первичный сектор",
+      "category": "overview",
+      "table": "обзор_секторы.csv",
+      "selector": {
+        "разрез": "ВРП, %"
+      },
+      "unit": "%",
+      "period": {
+        "fixed": "2023"
+      },
+      "value_field": "первичный",
+      "source": "rosstat.tables"
+    },
+    "grp_sector_secondary": {
+      "name": "ВРП, % — вторичный сектор",
+      "category": "overview",
+      "table": "обзор_секторы.csv",
+      "selector": {
+        "разрез": "ВРП, %"
+      },
+      "unit": "%",
+      "period": {
+        "fixed": "2023"
+      },
+      "value_field": "вторичный",
+      "source": "rosstat.tables"
+    },
+    "grp_sector_tertiary": {
+      "name": "ВРП, % — третичный сектор",
+      "category": "overview",
+      "table": "обзор_секторы.csv",
+      "selector": {
+        "разрез": "ВРП, %"
+      },
+      "unit": "%",
+      "period": {
+        "fixed": "2023"
+      },
+      "value_field": "третичный",
+      "source": "rosstat.tables"
+    },
+    "employment_sector_primary": {
+      "name": "занятость, % — первичный сектор",
+      "category": "overview",
+      "table": "обзор_секторы.csv",
+      "selector": {
+        "разрез": "занятость, %"
+      },
+      "unit": "%",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "первичный",
+      "source": "rosstat.tables"
+    },
+    "employment_sector_secondary": {
+      "name": "занятость, % — вторичный сектор",
+      "category": "overview",
+      "table": "обзор_секторы.csv",
+      "selector": {
+        "разрез": "занятость, %"
+      },
+      "unit": "%",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "вторичный",
+      "source": "rosstat.tables"
+    },
+    "employment_sector_tertiary": {
+      "name": "занятость, % — третичный сектор",
+      "category": "overview",
+      "table": "обзор_секторы.csv",
+      "selector": {
+        "разрез": "занятость, %"
+      },
+      "unit": "%",
+      "period": {
+        "fixed": "2024"
+      },
+      "value_field": "третичный",
+      "source": "rosstat.tables"
+    }
+  }
+}

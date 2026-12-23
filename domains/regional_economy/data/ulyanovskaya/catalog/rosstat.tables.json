@@ -1,0 +1,84 @@
+{
+ "id": "rosstat.tables",
+ "schema": 1,
+ "title": "Сборник Росстата: таблицы, где есть строка региона",
+ "source": {
+  "name": "Росстат, «Регионы России. Социально-экономические показатели — 2025»",
+  "url": "https://rosstat.gov.ru/folder/210/document/13204",
+  "license": "открытые данные",
+  "date": "2025"
+ },
+ "file": "regions/ulyanovskaya/data/rosstat/tables.json",
+ "human_file": "regions/ulyanovskaya/data/rosstat/tables.txt",
+ "unit": "одна таблица сборника, в которой нашлась строка региона",
+ "rows": 484,
+ "availability": {
+  "status": "ready"
+ },
+ "size_mb": 0.63,
+ "why": "официальная статистика по региону: ВРП, население, труд, инвестиции, организации, банковский сектор — основа всех расчётов",
+ "how": [
+  "download_rosstat.py — загружает закреплённый архив выпуска 2025 года",
+  "unpack_rosstat.py — распаковывает DOCX",
+  "rosstat_docx_to_text.py — переводит docx в текст, сохраняя таблицы",
+  "rosstat_extract_region.py — отбирает блоки со строкой региона"
+ ],
+ "fields": [
+  {
+   "name": "file",
+   "type": "str",
+   "desc": "раздел сборника (R_01 … R_22)"
+  },
+  {
+   "name": "chapter",
+   "type": "str",
+   "desc": "номер главы"
+  },
+  {
+   "name": "table_no",
+   "type": "str",
+   "desc": "номер таблицы, например 20.10; наследуется от подписи"
+  },
+  {
+   "name": "title",
+   "type": "str",
+   "desc": "подпись таблицы"
+  },
+  {
+   "name": "head",
+   "type": "list[str]",
+   "desc": "первые 4 строки шапки: годы и подписи столбцов"
+  },
+  {
+   "name": "saratov",
+   "type": "list[str]",
+   "desc": "строки региона; ключ оставлен для совместимости"
+  }
+ ],
+ "coverage": {
+  "chapters": 23,
+  "tables_with_number": 484,
+  "tables_without_number": 0,
+  "years_in_headers": [
+   2005,
+   2025
+  ]
+ },
+ "quality": {
+  "share_with_number": 1.0,
+  "note": "номер таблицы наследуется от подписи: «продолжения» идут отдельными блоками"
+ },
+ "limitations": [
+  "регион присутствует не во всех таблицах сборника — отбираются только те, где он есть",
+  "части одной таблицы идут отдельными блоками без подписи; номер наследуется, это может ошибаться",
+  "показатели в текущих ценах: ряды 2010–2025 не сопоставимы без дефлятора"
+ ],
+ "uses": [
+  "overview.py",
+  "finance.py",
+  "labor.py",
+  "goods.py",
+  "make_region_card.py"
+ ],
+ "built": "2026-12-18"
+}

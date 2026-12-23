@@ -1,0 +1,50 @@
+{
+ "id": "labor.hh_stats",
+ "schema": 1,
+ "title": "Помесячная статистика рынка труда HH",
+ "unit": "один показатель выбранного субъекта за календарный месяц",
+ "source": {
+  "name": "hh Статистика",
+  "url": "https://stats.hh.ru/api/v1/data/RU",
+  "date": "2026-11"
+ },
+ "rows": 115,
+ "size_mb": 0.01,
+ "fields": [
+  "indicator",
+  "period",
+  "value",
+  "unit",
+  "source"
+ ],
+ "uses": [
+  "labor.py",
+  "make_region_card.py"
+ ],
+ "limitations": [
+  "Показатели относятся к площадке HH и рассчитаны по всем её профобластям.",
+  "Вакансии и резюме представлены среднедневными количествами по месяцу.",
+  "Медианы зарплат опубликованы HH по его методике; пропуски не заполняются."
+ ],
+ "built": "2026-12-18",
+ "availability": {
+  "status": "ready",
+  "checked_at": "2026-12-18T00:33:21.929631+00:00",
+  "url": "https://stats.hh.ru/api/v1/data/RU",
+  "reason": null,
+  "snapshot": {
+   "status": "ready",
+   "collected_at": "2026-12-18T00:33:21.929631+00:00",
+   "url": "https://stats.hh.ru/api/v1/data/RU",
+   "rows": 115,
+   "size_bytes": 10199,
+   "area_id": "1118",
+   "region": "Республика Бурятия",
+   "period_from": "2025-01",
+   "as_of": "2026-11"
+  },
+  "has_data": true
+ },
+ "status_file": "regions/buryatiya/data/labor/hh_stats_status.json",
+ "file": "regions/buryatiya/data/labor/hh_stats.csv"
+}

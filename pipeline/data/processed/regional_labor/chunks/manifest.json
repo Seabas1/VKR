@@ -1,0 +1,20 @@
+{
+  "corpus_manifest_sha256": "51e0a6f8eedde6632f513573ace49c4fbf2e1ed247ef3fdbdd4a8b9b9308d657",
+  "config_sha256": "3a8e53ee5797205e5885cf02adcfae7feea048f661f4a76568dab331f5144842",
+  "tokenizer_sha256": {
+    "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+    "tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b",
+    "special_tokens_map.json": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+  },
+  "chunk_size": 384,
+  "overlap": 128,
+  "embedding_token_limit": 512,
+  "documents": 3938,
+  "chunks": 4109,
+  "fact_coverage": 1.0,
+  "covered_facts": 35170,
+  "uncovered_facts": [],
+  "max_embedding_tokens": 400,
+  "chunks_sha256": "b07f0467622c13cb8896e2bd56e30b9e02fab6cd9905f27e7a8de8897534b9cd"
+}

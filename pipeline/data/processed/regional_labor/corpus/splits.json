@@ -1,0 +1,18 @@
+{
+  "train": [
+    "saratovskaya",
+    "moskovskaya",
+    "ulyanovskaya",
+    "moskva",
+    "tatarstan",
+    "vladimirskaya"
+  ],
+  "validation": [
+    "sankt-peterburg",
+    "buryatiya"
+  ],
+  "test": [
+    "samarskaya",
+    "nizhegorodskaya"
+  ]
+}

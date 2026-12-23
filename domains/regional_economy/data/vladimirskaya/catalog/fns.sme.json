@@ -1,0 +1,45 @@
+{
+ "id": "fns.sme",
+ "schema": 1,
+ "title": "Малое и среднее предпринимательство",
+ "unit": "категория МСП в регионе на дату среза",
+ "source": {
+  "name": "ФНС, реестр МСП",
+  "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=33&statDate=",
+  "date": "2026-12-10"
+ },
+ "rows": 4,
+ "size_mb": 0.0,
+ "fields": [
+  "as_of",
+  "category",
+  "enterprises",
+  "legal_entities",
+  "entrepreneurs"
+ ],
+ "uses": [
+  "goods.py",
+  "make_region_card.py"
+ ],
+ "limitations": [
+  "Учёт по месту регистрации субъекта МСП; торговые точки и основной ОКВЭД в этой сводке не выделяются."
+ ],
+ "built": "2026-12-18",
+ "availability": {
+  "status": "ready",
+  "checked_at": "2026-12-13T10:18:06.477461+00:00",
+  "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=33&statDate=",
+  "reason": null,
+  "snapshot": {
+   "status": "ready",
+   "collected_at": "2026-12-13T10:18:06.477461+00:00",
+   "url": "https://rmsp.nalog.ru/statistics.html?fo=&level=0&ssrf=33&statDate=",
+   "rows": 4,
+   "size_bytes": 193,
+   "as_of": "2026-12-10"
+  },
+  "has_data": true
+ },
+ "status_file": "regions/vladimirskaya/data/fns/sme_status.json",
+ "file": "regions/vladimirskaya/data/fns/sme.csv"
+}

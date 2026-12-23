@@ -1,0 +1,45 @@
+schema_version: 1
+domain:
+  id: regional_economy
+  name: Социально-экономические показатели регионов России
+  language: ru
+  version: "2026-12-18"
+  upstream: https://github.com/Seabas1/The-regions-economy
+  authors_of_source: [Егор Князев, Алексей Косоруков]
+paths:
+  data: data/
+  documents: documents/
+  regions: metadata/regions.json
+  indicators: metadata/indicators.json
+  datasets: metadata/datasets.json
+  sources: metadata/sources.json
+  coverage: metadata/coverage.json
+  source_manifest: metadata/source_manifest.json
+  provenance: provenance/
+formats:
+  tables:
+    format: csv
+    delimiter: ";"
+    encoding: utf-8-sig
+  cards: json
+  methodology: markdown
+categories:
+  - overview
+  - labor
+  - finance
+  - goods
+initial_pipeline_categories: [labor]
+targets:
+  - fact
+  - comparison
+  - calculation
+  - interpretation
+  - unanswerable
+split:
+  group_by: region
+  shared_methodology: documents/
+question_generation:
+  comparable_by: [indicator, observation_period, unit, source, aggregation]
+  numerical_answer: compute_from_source
+  textual_answer: extract_and_validate_against_source
+  unanswerable: verify_absence_in_allowed_corpus

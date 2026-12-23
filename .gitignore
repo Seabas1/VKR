@@ -1,0 +1,17 @@
+# Локальные настройки, веса и промежуточные файлы
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.gguf
+*.safetensors
+*.part
+*.incomplete
+*.log
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

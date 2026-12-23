@@ -1,0 +1,33 @@
+{
+  "source_project": "https://github.com/Seabas1/The-regions-economy",
+  "source_snapshot": "Сохранённые локальные файлы; точные версии заданы SHA-256.",
+  "regions": [
+    "saratovskaya",
+    "moskovskaya",
+    "ulyanovskaya"
+  ],
+  "documents": 8,
+  "test_questions": 12,
+  "by_kind": {
+    "fact": 6,
+    "comparison": 3,
+    "absent": 3
+  },
+  "source_sha256": {
+    "ОПИСАНИЕ_РАБОТЫ.md": "e1b1759556e8ed188235b58bcf627638f498dfe4053504adbc2d51c0b41b8c92",
+    "regions/saratovskaya/region_card.json": "7c58375f1a75f613ea21ea8730e1e72421739a12194a3ea58385026973b98bfa",
+    "regions/saratovskaya/catalog/index.md": "50e16fde706fce9c50ce822fa75bfcf4f9463e309890cb04cb8ba8e65009e2ad",
+    "regions/saratovskaya/catalog/labor.vacancies.json": "da51d6fc2e1a0a705dd322084771d5338ead58a7d9613d523a43ed6fea035aba",
+    "regions/saratovskaya/catalog/labor.hh_stats.json": "3b8b7c78496cf0cc1364b3b3e23032e1a24212195b6a0993b6da809d188faa59",
+    "regions/moskovskaya/region_card.json": "e9203fbd4835c47d6c80a1ccf73a85ecf76165b8d128a120f1ac8e7a299775bd",
+    "regions/moskovskaya/catalog/index.md": "38659c4655c1d282512b25d78fe1110ec5dda36835846144ebb5efa4e9185618",
+    "regions/moskovskaya/catalog/labor.hh_stats.json": "fb43c330ef4e9ba5185d12ab827004701286ae9adc3f072c14a6d8205e5f6982",
+    "regions/ulyanovskaya/region_card.json": "38b275e38f9235c175239bdc78493c08b95daa70f078b3f1882ab1577987e995",
+    "regions/ulyanovskaya/catalog/index.md": "0d60d72b01de277fa5c42063b3b92b9e693b98d0c25b75efdcb52166316cbdaa",
+    "regions/ulyanovskaya/catalog/labor.vacancies.json": "db12a12977b35c7b754a8190b954d7fb1e7cfc8ae470368314d6473b65317b28"
+  },
+  "output_sha256": {
+    "documents.jsonl": "a54886f2f6ae9ee52d56bbc04e58a489606bd71c3a3db3a3c43ef6783c13953d",
+    "test.jsonl": "6467e3ea7245439129288869109264e799f9ee8e19dc5a0902191d55453f9693"
+  }
+}

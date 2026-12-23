@@ -1,0 +1,152 @@
+{
+ "id": "analiz.summary",
+ "schema": 1,
+ "title": "Сводные таблицы аналитики",
+ "source": {
+  "name": "расчёт по данным выше",
+  "url": null,
+  "license": null,
+  "date": "2026-12-18"
+ },
+ "dir": "regions/moskovskaya/analiz",
+ "unit": "показатель (строка сводной таблицы)",
+ "files": [
+  {
+   "file": "regions/moskovskaya/analiz/вакансии_источники.csv",
+   "rows": 2,
+   "fields": [
+    "источник",
+    "статус получения",
+    "статус среза",
+    "дата среза",
+    "объявлений",
+    "с зарплатой «от» в ₽",
+    "медиана зарплаты «от», ₽"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/вакансии_по_сферам.csv",
+   "rows": 35,
+   "fields": [
+    "сфера деятельности",
+    "вакансий",
+    "медиана зарплаты, ₽"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/вакансии_топ_профессий.csv",
+   "rows": 4058,
+   "fields": [
+    "профессия",
+    "вакансий"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/обзор_показатели.csv",
+   "rows": 13,
+   "fields": [
+    "показатель",
+    "значение",
+    "единица",
+    "источник"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/обзор_секторы.csv",
+   "rows": 2,
+   "fields": [
+    "разрез",
+    "первичный",
+    "вторичный",
+    "третичный"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/объекты_по_городам.csv",
+   "rows": 149,
+   "fields": [
+    "населённый пункт",
+    "банки",
+    "банкоматы",
+    "производства",
+    "магазины",
+    "услуги",
+    "всего"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/рынок_труда_HH_динамика.csv",
+   "rows": 115,
+   "fields": [
+    "месяц",
+    "показатель",
+    "значение",
+    "единица",
+    "источник"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/товары_сводка.csv",
+   "rows": 12,
+   "fields": [
+    "показатель",
+    "значение",
+    "единица",
+    "источник"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/торговля_и_услуги_динамика.csv",
+   "rows": 488,
+   "fields": [
+    "indicator",
+    "period",
+    "period_kind",
+    "value",
+    "unit",
+    "source"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/финансы_Банк_России.csv",
+   "rows": 371,
+   "fields": [
+    "indicator",
+    "period",
+    "value",
+    "unit",
+    "source"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/финансы_бренды.csv",
+   "rows": 99,
+   "fields": [
+    "бренд",
+    "объектов"
+   ]
+  },
+  {
+   "file": "regions/moskovskaya/analiz/финансы_ряды.csv",
+   "rows": 10,
+   "fields": [
+    "показатель",
+    "2011",
+    "2025",
+    "кратность",
+    "источник"
+   ]
+  }
+ ],
+ "why": "готовые показатели для экономического описания и карточки региона",
+ "how": [
+  "overview.py — общие показатели и секторы",
+  "finance.py — банки, вклады, кредиты, размещение",
+  "labor.py — зарплаты, сферы, профессии, работодатели",
+  "goods.py — магазины, услуги, производства, территории"
+ ],
+ "limitations": [
+  "каждая таблица — результат одного скрипта; при изменении источника её нужно пересобрать (python scripts/run.py --only <этап> --force)"
+ ],
+ "built": "2026-12-18"
+}

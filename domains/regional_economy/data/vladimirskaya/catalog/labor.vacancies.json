@@ -1,0 +1,131 @@
+{
+ "id": "labor.vacancies",
+ "schema": 1,
+ "title": "Вакансии региона с портала «Работа в России»",
+ "source": {
+  "name": "Портал «Работа в России» (trudvsem), открытые данные",
+  "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/3300000000000",
+  "license": "открытые данные",
+  "date": "2026-12-13"
+ },
+ "file": "regions/vladimirskaya/data/labor/vacancies.csv",
+ "raw_file": null,
+ "unit": "одна вакансия (одна публикация работодателя)",
+ "rows": 5390,
+ "size_mb": 2.93,
+ "why": "показывает заявленный спрос на труд: профессии, предлагаемые зарплаты, работодателей, географию — то, чего нет в статистике занятости",
+ "how": [
+  "parse_vacancies_trudvsem.py — страницы регионального API или фильтр официального CSV по коду субъекта, дедупликация по id"
+ ],
+ "fields": [
+  {
+   "name": "id",
+   "type": "str",
+   "desc": "идентификатор вакансии"
+  },
+  {
+   "name": "job_name",
+   "type": "str",
+   "desc": "название профессии"
+  },
+  {
+   "name": "salary_min",
+   "type": "str",
+   "desc": "зарплата от"
+  },
+  {
+   "name": "salary_max",
+   "type": "str",
+   "desc": "зарплата до"
+  },
+  {
+   "name": "company",
+   "type": "str",
+   "desc": "работодатель"
+  },
+  {
+   "name": "inn",
+   "type": "str",
+   "desc": "ИНН"
+  },
+  {
+   "name": "city",
+   "type": "str",
+   "desc": "город из адреса"
+  },
+  {
+   "name": "lat",
+   "type": "str",
+   "desc": "широта"
+  },
+  {
+   "name": "lng",
+   "type": "str",
+   "desc": "долгота"
+  },
+  {
+   "name": "creation_date",
+   "type": "str",
+   "desc": "дата публикации"
+  },
+  {
+   "name": "category",
+   "type": "str",
+   "desc": "сфера деятельности"
+  },
+  {
+   "name": "experience",
+   "type": "str",
+   "desc": "требуемый опыт"
+  },
+  {
+   "name": "education",
+   "type": "str",
+   "desc": "образование"
+  },
+  {
+   "name": "employment",
+   "type": "str",
+   "desc": "занятость"
+  },
+  {
+   "name": "schedule",
+   "type": "str",
+   "desc": "график"
+  }
+ ],
+ "coverage": {
+  "with_salary": 0.999,
+  "with_coords": 0.937
+ },
+ "quality": {
+  "rows_checked": 5390
+ },
+ "limitations": [
+  "готовность API-среза проверяется числом уникальных id и meta.total, список может меняться при сборе",
+  "вакансии — объявления портала; зарплатная метрика использует положительную нижнюю границу",
+  "часть объявлений — от кадровых агентств, а не от самих работодателей"
+ ],
+ "uses": [
+  "labor.py"
+ ],
+ "built": "2026-12-18",
+ "availability": {
+  "status": "ready",
+  "checked_at": "2026-12-13T10:17:55.472238+00:00",
+  "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/3300000000000",
+  "reason": null,
+  "snapshot": {
+   "status": "ready",
+   "collected_at": "2026-12-13T10:17:55.472238+00:00",
+   "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/3300000000000",
+   "rows": 5390,
+   "size_bytes": 2925881,
+   "expected": 5390,
+   "method": "regional_api",
+   "as_of": "2026-12-13"
+  },
+  "has_data": true
+ },
+ "status_file": "regions/vladimirskaya/data/labor/vacancies_status.json"
+}

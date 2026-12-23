@@ -1,0 +1,53 @@
+{
+ "id": "labor.hh",
+ "schema": 1,
+ "title": "Вакансии HH.ru — второй источник спроса на труд",
+ "source": {
+  "name": "HH.ru (api.hh.ru)",
+  "url": "https://api.hh.ru/vacancies",
+  "license": "по условиям API HH",
+  "date": null
+ },
+ "file": null,
+ "status_file": "regions/buryatiya/data/labor/hh_status.json",
+ "unit": "одна вакансия (объявление работодателя)",
+ "rows": null,
+ "why": "отдельный срез объявлений коммерческой площадки",
+ "how": [
+  "parse_vacancies_hh.py — определяет регион в справочнике /areas, листает /vacancies по 100 записей на страницу"
+ ],
+ "coverage": {
+  "available": false,
+  "http": 403,
+  "found_on_site": null,
+  "collected": 0
+ },
+ "quality": {},
+ "limitations": [
+  "публичный API HH отдаёт 403 без зарегистрированного User-Agent и токена: нужны HH_USER_AGENT и HH_TOKEN",
+  "скрипт не роняет пайплайн: при отказе он пишет статус, а не пустой файл",
+  "даже при доступе читается не больше 20 страниц по 100 вакансий",
+  "Последняя попытка: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975520006741fe54903343740d5005\"}"
+ ],
+ "uses": [
+  "labor.py"
+ ],
+ "built": "2026-12-18",
+ "availability": {
+  "status": "unavailable",
+  "checked_at": "2026-12-17T23:59:56.924704+00:00",
+  "url": "https://api.hh.ru/vacancies",
+  "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975520006741fe54903343740d5005\"}",
+  "snapshot": null,
+  "source": "HH.ru (api.hh.ru)",
+  "region": "Республика Бурятия",
+  "token_env": false,
+  "available": false,
+  "http": 403,
+  "area_id": "1118",
+  "found": null,
+  "collected": 0,
+  "pages_read": 0,
+  "has_data": false
+ }
+}

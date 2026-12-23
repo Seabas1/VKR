@@ -1,0 +1,30 @@
+{
+  "chunks_manifest_sha256": "b73d298791ca28fca09c09cd3179f48e592f2c6cc7c49c34f4bd572b337588a9",
+  "corpus_manifest_sha256": "51e0a6f8eedde6632f513573ace49c4fbf2e1ed247ef3fdbdd4a8b9b9308d657",
+  "config_sha256": "3a8e53ee5797205e5885cf02adcfae7feea048f661f4a76568dab331f5144842",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "model_sha256": {
+    "config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+    "model.safetensors": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+    "revision.txt": "da6a4438e473a77daf192360e83e7694c191a1c29fed9491afd35dcda5884dde"
+  },
+  "tokenizer_sha256": {
+    "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+    "tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b",
+    "special_tokens_map.json": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+  },
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "dimension": 384,
+  "vectors": 4109,
+  "dense_index": "IndexFlatIP",
+  "lexical_index": "rank_bm25.BM25Okapi",
+  "device": "cuda",
+  "inference_dtype": "torch.float16",
+  "embedding_seconds": 13.99749109998811,
+  "output_sha256": {
+    "dense.faiss": "a595d658d4f8eec5f8f9746f817120aa5ae8a1670ad2f97d9e3511abfa669b89",
+    "chunks.jsonl": "b07f0467622c13cb8896e2bd56e30b9e02fab6cd9905f27e7a8de8897534b9cd",
+    "lexical.jsonl": "5c07643942e9902d8e8eb5453ad64b666168b8cd8753d70a1c5731481ccdc2b2"
+  }
+}

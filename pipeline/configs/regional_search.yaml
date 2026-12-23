@@ -1,0 +1,24 @@
+# Параметры поискового эксперимента на региональном корпусе
+chunking:
+  chunk_size: 384
+  overlap: 128
+  tokenizer_name: intfloat/multilingual-e5-small
+  max_model_tokens: 512
+  prefix_tokens: 8
+  include_tail: true
+embedding:
+  model_name: intfloat/multilingual-e5-small
+  dim: 384
+  query_prefix: "query: "
+  passage_prefix: "passage: "
+  normalize: true
+  batch_size: 32
+retrieval:
+  top_k: 20
+  top_k_rerank: 3
+  rrf_kappa: 60
+  use_dense: true
+  use_bm25: true
+  reranker_enabled: false
+  min_relevance: 0.35
+

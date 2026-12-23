@@ -1,0 +1,132 @@
+{
+  "method": "BM25 over documents",
+  "k": 3,
+  "evaluated_questions": 9,
+  "excluded_no_answer": 3,
+  "mean_recall": 0.8333333333333334,
+  "questions_with_all_sources": 7,
+  "documents_sha256": "a54886f2f6ae9ee52d56bbc04e58a489606bd71c3a3db3a3c43ef6783c13953d",
+  "test_sha256": "6467e3ea7245439129288869109264e799f9ee8e19dc5a0902191d55453f9693",
+  "questions": [
+    {
+      "question_id": "labor-q01",
+      "expected_sources": [
+        "saratovskaya-vacancies"
+      ],
+      "retrieved_sources": [
+        "ulyanovskaya-vacancies",
+        "labor-method",
+        "saratovskaya-vacancies"
+      ],
+      "recall": 1.0,
+      "all_sources_found": true
+    },
+    {
+      "question_id": "labor-q02",
+      "expected_sources": [
+        "ulyanovskaya-vacancies"
+      ],
+      "retrieved_sources": [
+        "saratovskaya-vacancies",
+        "ulyanovskaya-vacancies",
+        "labor-method"
+      ],
+      "recall": 1.0,
+      "all_sources_found": true
+    },
+    {
+      "question_id": "labor-q03",
+      "expected_sources": [
+        "moskovskaya-hh"
+      ],
+      "retrieved_sources": [
+        "moskovskaya-hh",
+        "saratovskaya-hh",
+        "labor-method"
+      ],
+      "recall": 1.0,
+      "all_sources_found": true
+    },
+    {
+      "question_id": "labor-q04",
+      "expected_sources": [
+        "saratovskaya-rosstat"
+      ],
+      "retrieved_sources": [
+        "labor-method",
+        "moskovskaya-rosstat",
+        "saratovskaya-rosstat"
+      ],
+      "recall": 1.0,
+      "all_sources_found": true
+    },
+    {
+      "question_id": "labor-q05",
+      "expected_sources": [
+        "moskovskaya-rosstat"
+      ],
+      "retrieved_sources": [
+        "labor-method",
+        "moskovskaya-rosstat",
+        "saratovskaya-rosstat"
+      ],
+      "recall": 1.0,
+      "all_sources_found": true
+    },
+    {
+      "question_id": "labor-q06",
+      "expected_sources": [
+        "ulyanovskaya-rosstat"
+      ],
+      "retrieved_sources": [
+        "labor-method",
+        "moskovskaya-rosstat",
+        "saratovskaya-rosstat"
+      ],
+      "recall": 0.0,
+      "all_sources_found": false
+    },
+    {
+      "question_id": "labor-q07",
+      "expected_sources": [
+        "moskovskaya-hh",
+        "saratovskaya-hh"
+      ],
+      "retrieved_sources": [
+        "moskovskaya-hh",
+        "saratovskaya-hh",
+        "labor-method"
+      ],
+      "recall": 1.0,
+      "all_sources_found": true
+    },
+    {
+      "question_id": "labor-q08",
+      "expected_sources": [
+        "saratovskaya-rosstat",
+        "saratovskaya-vacancies"
+      ],
+      "retrieved_sources": [
+        "ulyanovskaya-vacancies",
+        "labor-method",
+        "saratovskaya-vacancies"
+      ],
+      "recall": 0.5,
+      "all_sources_found": false
+    },
+    {
+      "question_id": "labor-q09",
+      "expected_sources": [
+        "saratovskaya-vacancies",
+        "ulyanovskaya-vacancies"
+      ],
+      "retrieved_sources": [
+        "saratovskaya-vacancies",
+        "ulyanovskaya-vacancies",
+        "labor-method"
+      ],
+      "recall": 1.0,
+      "all_sources_found": true
+    }
+  ]
+}

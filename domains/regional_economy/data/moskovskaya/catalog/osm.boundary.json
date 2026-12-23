@@ -1,0 +1,27 @@
+{
+ "id": "osm.boundary",
+ "schema": 1,
+ "title": "Контур границы региона",
+ "source": {
+  "name": "Nominatim (OpenStreetMap)",
+  "url": "https://nominatim.openstreetmap.org",
+  "license": "ODbL",
+  "date": "2026-12-18"
+ },
+ "file": "regions/moskovskaya/data/osm/region_boundary.geojson",
+ "unit": "полигон административной границы",
+ "geometry": "Polygon",
+ "points": 20221,
+ "size_mb": 0.61,
+ "why": "фильтр объектов по реальной территории вместо прямоугольника: bbox области захватывает соседние регионы и Казахстан",
+ "how": [
+  "get_region_boundary.py — запрос полигона в Nominatim"
+ ],
+ "limitations": [
+  "граница упрощена по сравнению с официальной; приграничные объекты могут попасть или не попасть в выборку"
+ ],
+ "uses": [
+  "parse_osm_objects.py"
+ ],
+ "built": "2026-12-18"
+}

@@ -1,0 +1,582 @@
+[
+  {
+    "region": "buryatiya",
+    "name": "Республика Бурятия",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 3906,
+    "vacancy_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-16",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 3906
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975520006741fe54903343740d5005\"}",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "moskovskaya",
+    "name": "Московская область",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 13608,
+    "vacancy_source": {
+      "status": "partial",
+      "snapshot_status": "partial",
+      "as_of": "2026-12-16",
+      "has_data": true,
+      "reason": "повреждённых строк региона: 12",
+      "reported_rows": 13608
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797552800312067d8ffef1f5c07d005\"}",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "moskva",
+    "name": "Город Москва",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 17952,
+    "vacancy_source": {
+      "status": "partial",
+      "snapshot_status": "partial",
+      "as_of": "2026-12-16",
+      "has_data": true,
+      "reason": "повреждённых строк региона: 12",
+      "reported_rows": 17952
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "справочник регионов HH недоступен или регион не найден: регион не найден в справочнике HH",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "nizhegorodskaya",
+    "name": "Нижегородская область",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 10140,
+    "vacancy_source": {
+      "status": "partial",
+      "snapshot_status": "partial",
+      "as_of": "2026-12-16",
+      "has_data": true,
+      "reason": "повреждённых строк региона: 2",
+      "reported_rows": 10140
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975526361041c00cb4120a81925007\"}",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "samarskaya",
+    "name": "Самарская область",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 11626,
+    "vacancy_source": {
+      "status": "partial",
+      "snapshot_status": "partial",
+      "as_of": "2026-12-16",
+      "has_data": true,
+      "reason": "повреждённых строк региона: 2",
+      "reported_rows": 11626
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975526248856b373089e918c201007\"}",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "sankt-peterburg",
+    "name": "Город Санкт-Петербург",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 12167,
+    "vacancy_source": {
+      "status": "partial",
+      "snapshot_status": "partial",
+      "as_of": "2026-12-12",
+      "has_data": true,
+      "reason": "повреждённых строк региона: 3",
+      "reported_rows": 12167
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "справочник регионов HH недоступен или регион не найден: регион не найден в справочнике HH",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "saratovskaya",
+    "name": "Саратовская область",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 7223,
+    "vacancy_source": {
+      "status": "partial",
+      "snapshot_status": "partial",
+      "as_of": "2026-12-16",
+      "has_data": true,
+      "reason": "повреждённых строк региона: 2",
+      "reported_rows": 7223
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975524981811cfbf5f29c8cbf72002\"}",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "tatarstan",
+    "name": "Республика Татарстан",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 10097,
+    "vacancy_source": {
+      "status": "partial",
+      "snapshot_status": "partial",
+      "as_of": "2026-12-16",
+      "has_data": true,
+      "reason": "повреждённых строк региона: 2",
+      "reported_rows": 10097
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797552616212f3fdf3184ff6703d001\"}",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "ulyanovskaya",
+    "name": "Ульяновская область",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 4628,
+    "vacancy_source": {
+      "status": "partial",
+      "snapshot_status": "partial",
+      "as_of": "2026-12-16",
+      "has_data": true,
+      "reason": "повреждённых строк региона: 2",
+      "reported_rows": 4628
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797552843351aaac0fea4e64e32f006\"}",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  },
+  {
+    "region": "vladimirskaya",
+    "name": "Владимирская область",
+    "hh_from": "2025-01",
+    "hh_to": "2026-11",
+    "hh_months": 23,
+    "hh_rows": 115,
+    "hh_missing_combinations": 0,
+    "vacancies": 5390,
+    "vacancy_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-13",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 5390
+    },
+    "hh_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 115
+    },
+    "hh_listings_source": {
+      "status": "unavailable",
+      "snapshot_status": null,
+      "as_of": null,
+      "has_data": false,
+      "reason": "{\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17975481114679ca2c2d2c7f8aa93001\"}",
+      "reported_rows": null
+    },
+    "bank_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-11-01",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 277
+    },
+    "market_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-05",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 363
+    },
+    "sme_source": {
+      "status": "ready",
+      "snapshot_status": "ready",
+      "as_of": "2026-12-10",
+      "has_data": true,
+      "reason": null,
+      "reported_rows": 4
+    }
+  }
+]

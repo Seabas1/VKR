@@ -1,0 +1,80 @@
+{
+ "id": "cbr.credit_orgs",
+ "schema": 1,
+ "title": "Кредитные организации региона (справочник БИК Банка России)",
+ "source": {
+  "name": "Банк России, справочник БИК",
+  "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+  "license": "открытые данные",
+  "date": "2026-12-18"
+ },
+ "file": "regions/moskva/data/cbr/credit_orgs.csv",
+ "unit": "одна кредитная организация (запись справочника БИК)",
+ "rows": 314,
+ "size_mb": 0.02,
+ "why": "актуальный список банков региона с БИК и ИНН: проверка статистики Росстата и ключ к сопоставлению банковских объектов OSM с организациями",
+ "how": [
+  "fetch_cbr.py — скачивает XML_bic.asp (cp1251), берёт ИНН с кодом региона, определяет код ОКАТО по префиксу БИК и отделяет головные офисы"
+ ],
+ "fields": [
+  {
+   "name": "bic",
+   "type": "str",
+   "desc": "БИК"
+  },
+  {
+   "name": "name",
+   "type": "str",
+   "desc": "название банка"
+  },
+  {
+   "name": "inn",
+   "type": "str",
+   "desc": "ИНН"
+  },
+  {
+   "name": "registered",
+   "type": "str",
+   "desc": "дата постановки на учёт"
+  },
+  {
+   "name": "head_office",
+   "type": "str",
+   "desc": "1 — головной офис в регионе, 0 — зарегистрирован здесь, офис в другом регионе"
+  }
+ ],
+ "coverage": {
+  "total_rf": 703,
+  "registered_in_region": 314,
+  "head_office_in_region": 299,
+  "okato_detected": "45"
+ },
+ "quality": {
+  "fields_complete": true
+ },
+ "limitations": [
+  "справочник БИК — текущие записи, статистика Росстата — срез на начало года: числа расходятся законно",
+  "у банков, переехавших в Москву, ИНН остаётся региональным — поэтому «всего по ИНН» больше, чем «головных офисов здесь»",
+  "в справочнике нет адресов и филиальной сети — только БИК, название и ИНН"
+ ],
+ "uses": [
+  "make_region_card.py"
+ ],
+ "built": "2026-12-18",
+ "availability": {
+  "status": "ready",
+  "checked_at": "2026-12-18T00:12:14.696982+00:00",
+  "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+  "reason": null,
+  "snapshot": {
+   "status": "ready",
+   "collected_at": "2026-12-18T00:12:14.696982+00:00",
+   "url": "https://www.cbr.ru/scripts/XML_bic.asp",
+   "rows": 314,
+   "size_bytes": 22906,
+   "as_of": "2026-12-18"
+  },
+  "has_data": true
+ },
+ "status_file": "regions/moskva/data/cbr/registry_status.json"
+}

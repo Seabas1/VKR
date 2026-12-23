@@ -1,0 +1,37 @@
+{
+  "qa_manifest_sha256": "a59b49eb0e9888f9c3d5a8d6fc6e63b8d19066dc16a01365f0b3a70958a349d8",
+  "config_sha256": "b9dcdf229789c76b0152f1ce5d15a6a269cbe03a7c9468edd945fb0a8177c5da",
+  "tokenizer_files": {
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+  },
+  "training_max_tokens": 1536,
+  "counts": {
+    "train": 500,
+    "validation": 50
+  },
+  "lengths": {
+    "train": {
+      "max": 1151,
+      "min": 426,
+      "mean": 596.612,
+      "max_completion": 86
+    },
+    "validation": {
+      "max": 1151,
+      "min": 432,
+      "mean": 629.64,
+      "max_completion": 78
+    }
+  },
+  "supervised_tokens": {
+    "train": 22356,
+    "validation": 2156
+  },
+  "test_examples_exported": 0,
+  "output_sha256": {
+    "train.jsonl": "d8ab19a35e756557d7bae71a7a7047a176400f68f4bca703cd1627baaa272a95",
+    "validation.jsonl": "0402af03013515bd1208e3cb0b6c5023382654efa2359210ba5ad27a9841a4ec"
+  }
+}

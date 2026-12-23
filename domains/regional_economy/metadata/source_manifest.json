@@ -1,0 +1,1599 @@
+{
+  "upstream": "https://github.com/Seabas1/The-regions-economy",
+  "snapshot_kind": "local_saved_results",
+  "regions": 10,
+  "tables": 120,
+  "rows_in_csv_tables": 44870,
+  "files": [
+    {
+      "path": "data/buryatiya/region_card.json",
+      "upstream_path": "regions/buryatiya/region_card.json",
+      "sha256": "808046ef698e972ed0ade4d88178b03d2a86877890805361957468370597a2aa",
+      "bytes": 16252
+    },
+    {
+      "path": "data/buryatiya/catalog/analiz.summary.json",
+      "upstream_path": "regions/buryatiya/catalog/analiz.summary.json",
+      "sha256": "6c676f46a2d5df7c54e37e11c34d852d1ffd6958344e72541ea7614ae72fe3a4",
+      "bytes": 3863
+    },
+    {
+      "path": "data/buryatiya/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/buryatiya/catalog/cbr.credit_orgs.json",
+      "sha256": "2c86ed15b4a39fa698c0727fdd0531af72038673946e3693a114eecaf6808dae",
+      "bytes": 2876
+    },
+    {
+      "path": "data/buryatiya/catalog/cbr.series.json",
+      "upstream_path": "regions/buryatiya/catalog/cbr.series.json",
+      "sha256": "2f803b926c4dd8a030d7fb11e01042bed2325fe1a0e0aedf06571a6b150810e5",
+      "bytes": 1306
+    },
+    {
+      "path": "data/buryatiya/catalog/fns.sme.json",
+      "upstream_path": "regions/buryatiya/catalog/fns.sme.json",
+      "sha256": "f6eed14302cf863d26f5ed70d6755992c89e82c0be81778ff78740920654aa10",
+      "bytes": 1333
+    },
+    {
+      "path": "data/buryatiya/catalog/labor.hh.json",
+      "upstream_path": "regions/buryatiya/catalog/labor.hh.json",
+      "sha256": "3eea530acf6edc5c94205499ed5d988f389407120fc8e647e39aed8bab00a2b9",
+      "bytes": 1980
+    },
+    {
+      "path": "data/buryatiya/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/buryatiya/catalog/labor.hh_stats.json",
+      "sha256": "4e5135ec24534075b3393d9df09e38381f755ee16c09f2656d8fbefc6bf4dab4",
+      "bytes": 1594
+    },
+    {
+      "path": "data/buryatiya/catalog/labor.vacancies.json",
+      "upstream_path": "regions/buryatiya/catalog/labor.vacancies.json",
+      "sha256": "a6f70742ccfdf60f46c10f89ebc7d2fe6dfd823b06603ab9bf1ab715b3069192",
+      "bytes": 3702
+    },
+    {
+      "path": "data/buryatiya/catalog/municipal.pmo.json",
+      "upstream_path": "regions/buryatiya/catalog/municipal.pmo.json",
+      "sha256": "049db781b36ecd2fffd577fdf1901e16efe78690a923ea3861d25090a0a46961",
+      "bytes": 1737
+    },
+    {
+      "path": "data/buryatiya/catalog/osm.boundary.json",
+      "upstream_path": "regions/buryatiya/catalog/osm.boundary.json",
+      "sha256": "9d88d1fdb7253be2bed6bd84e9c645baed452ec539d8ed14335053d2a3d36285",
+      "bytes": 1038
+    },
+    {
+      "path": "data/buryatiya/catalog/osm.objects.json",
+      "upstream_path": "regions/buryatiya/catalog/osm.objects.json",
+      "sha256": "d1467966599afcf158c3d15bd4e4cff18ae6a620d276233998312100b457ee7d",
+      "bytes": 2912
+    },
+    {
+      "path": "data/buryatiya/catalog/rosstat.market.json",
+      "upstream_path": "regions/buryatiya/catalog/rosstat.market.json",
+      "sha256": "548541a6c5d3d984f6f51a495f8eb5c5555f1206defbea2dbff09958db7ff79e",
+      "bytes": 1921
+    },
+    {
+      "path": "data/buryatiya/catalog/rosstat.tables.json",
+      "upstream_path": "regions/buryatiya/catalog/rosstat.tables.json",
+      "sha256": "ea3ce97a69886d0a1951ae2e4d6701a0e42fca481188fb686fd737bcb04437ed",
+      "bytes": 3074
+    },
+    {
+      "path": "data/buryatiya/catalog/index.md",
+      "upstream_path": "regions/buryatiya/catalog/index.md",
+      "sha256": "3b7208c10ff3571695add5f2628b4210facaffb9a81d57ff8b8213bbafacd9ef",
+      "bytes": 8618
+    },
+    {
+      "path": "data/buryatiya/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/buryatiya/analiz/обзор_показатели.csv",
+      "sha256": "2964e3fb04b57d0a9afdb23de3cca22319fa31787256d4d6ee89bff14ecce6de",
+      "bytes": 1073
+    },
+    {
+      "path": "data/buryatiya/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/buryatiya/analiz/обзор_секторы.csv",
+      "sha256": "95e34a97adabf03a15e3302f53445c41a12f8bb92180be8ffb877371da5acf81",
+      "bytes": 137
+    },
+    {
+      "path": "data/buryatiya/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/buryatiya/analiz/вакансии_источники.csv",
+      "sha256": "332870b61d0a4230cd36be87f299f9f896f22ce12d6a806aa8c87bd2dda096a0",
+      "bytes": 292
+    },
+    {
+      "path": "data/buryatiya/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/buryatiya/analiz/вакансии_по_сферам.csv",
+      "sha256": "cdc5d6fb0fc6d692d18a12be7da483fe517beb5a703654b2df80c821f36b1edd",
+      "bytes": 2418
+    },
+    {
+      "path": "data/buryatiya/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/buryatiya/analiz/вакансии_топ_профессий.csv",
+      "sha256": "a8e9ad977475933cbc87fb91fa60c187a6fdb506e9a353ed571baa730b476997",
+      "bytes": 187862
+    },
+    {
+      "path": "data/buryatiya/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/buryatiya/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "c656f9ee86e18bd839ff664fe36161235bcd6c12b8994ae4a81c131122a1a074",
+      "bytes": 14523
+    },
+    {
+      "path": "data/buryatiya/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/buryatiya/analiz/финансы_ряды.csv",
+      "sha256": "c19b4545d7c3a2b93a721d05499d969e389349a45d65c109f36adc28448fc054",
+      "bytes": 919
+    },
+    {
+      "path": "data/buryatiya/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/buryatiya/analiz/финансы_Банк_России.csv",
+      "sha256": "0206333b8f27f0ef09e1a41fc57afaa472199bc3b87bdc294ad07efc85841653",
+      "bytes": 54129
+    },
+    {
+      "path": "data/buryatiya/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/buryatiya/analiz/финансы_бренды.csv",
+      "sha256": "c0eb04512c795b3590dcd0779d55bfb4481c5259517f7746db8e04c48e6bcf9f",
+      "bytes": 585
+    },
+    {
+      "path": "data/buryatiya/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/buryatiya/analiz/объекты_по_городам.csv",
+      "sha256": "924c3a79e86cca9a14a4740cbf005913cbb8bdd9ca17a98280ba6d924934d827",
+      "bytes": 1151
+    },
+    {
+      "path": "data/buryatiya/analiz/товары_сводка.csv",
+      "upstream_path": "regions/buryatiya/analiz/товары_сводка.csv",
+      "sha256": "bc4df9eb85ec654500bf42f4ab6cb6e93be2b2e828c867b27e87de9ad5612a50",
+      "bytes": 1072
+    },
+    {
+      "path": "data/buryatiya/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/buryatiya/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "627b39813f2befe0e586e36ac9223f770dd5aaaf147a6fc43b9fa6833432fcc7",
+      "bytes": 135976
+    },
+    {
+      "path": "data/moskovskaya/region_card.json",
+      "upstream_path": "regions/moskovskaya/region_card.json",
+      "sha256": "b1918c86fa874d7446ecbd85e36bf5e1cd31cedbe5a7e9955e9686c112c0ae51",
+      "bytes": 16430
+    },
+    {
+      "path": "data/moskovskaya/catalog/analiz.summary.json",
+      "upstream_path": "regions/moskovskaya/catalog/analiz.summary.json",
+      "sha256": "20aa1871ce03e5f2071334455d357d8e48edb4b001f372b536d8dcbe521bfcc8",
+      "bytes": 3890
+    },
+    {
+      "path": "data/moskovskaya/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/moskovskaya/catalog/cbr.credit_orgs.json",
+      "sha256": "650d9e30994ab64eec61652e96dfa69c48bd4f8418a2bd07eabab300281c6ab8",
+      "bytes": 2883
+    },
+    {
+      "path": "data/moskovskaya/catalog/cbr.series.json",
+      "upstream_path": "regions/moskovskaya/catalog/cbr.series.json",
+      "sha256": "ac5b897036f4083ad30f716917f6d1cf7f36419ed2030e49919e94101c4adb7f",
+      "bytes": 1310
+    },
+    {
+      "path": "data/moskovskaya/catalog/fns.sme.json",
+      "upstream_path": "regions/moskovskaya/catalog/fns.sme.json",
+      "sha256": "d72e41753afc19708a1e61f1ceeb1fc4f94077c95ed56c8dc1ca1b75327a81ed",
+      "bytes": 1337
+    },
+    {
+      "path": "data/moskovskaya/catalog/labor.hh.json",
+      "upstream_path": "regions/moskovskaya/catalog/labor.hh.json",
+      "sha256": "3494abc3fbb612f825e7ba8f22989c92d7d02185ccd4a25966b328fa59dfd080",
+      "bytes": 1982
+    },
+    {
+      "path": "data/moskovskaya/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/moskovskaya/catalog/labor.hh_stats.json",
+      "sha256": "a73a2eb44c5530aa3e0b6821f69dbbd4be6794caa8515332882f00fad7392b5d",
+      "bytes": 1598
+    },
+    {
+      "path": "data/moskovskaya/catalog/labor.vacancies.json",
+      "upstream_path": "regions/moskovskaya/catalog/labor.vacancies.json",
+      "sha256": "036009c1b17870272bb5b8dc89c3324a5f8ce6fe9166e9cb5e148be7def3d6d5",
+      "bytes": 3861
+    },
+    {
+      "path": "data/moskovskaya/catalog/municipal.pmo.json",
+      "upstream_path": "regions/moskovskaya/catalog/municipal.pmo.json",
+      "sha256": "ab6d9a76c25b021aecd11386a7e0ac363b365fe6fd7a26efde43dbc1f86738df",
+      "bytes": 1737
+    },
+    {
+      "path": "data/moskovskaya/catalog/osm.boundary.json",
+      "upstream_path": "regions/moskovskaya/catalog/osm.boundary.json",
+      "sha256": "7a8ffdf3ef7468d462e2aae71ce1f9075956f93aa7de9628ba65eb786f2e70f3",
+      "bytes": 1040
+    },
+    {
+      "path": "data/moskovskaya/catalog/osm.objects.json",
+      "upstream_path": "regions/moskovskaya/catalog/osm.objects.json",
+      "sha256": "f9e438555d2e7ce8e09d6ea5864539bd8d4bc0b6a833c71966046bc290e73210",
+      "bytes": 2925
+    },
+    {
+      "path": "data/moskovskaya/catalog/rosstat.market.json",
+      "upstream_path": "regions/moskovskaya/catalog/rosstat.market.json",
+      "sha256": "3ac1fcdd856dec57f0269fb25dba97d591d00afbb980efc5c8a1350105a1fead",
+      "bytes": 1923
+    },
+    {
+      "path": "data/moskovskaya/catalog/rosstat.tables.json",
+      "upstream_path": "regions/moskovskaya/catalog/rosstat.tables.json",
+      "sha256": "a81070f0e5e30688300f2734402a8649ee0808ed7ddc7ae412bca841c3293327",
+      "bytes": 3078
+    },
+    {
+      "path": "data/moskovskaya/catalog/index.md",
+      "upstream_path": "regions/moskovskaya/catalog/index.md",
+      "sha256": "de7f597822d373eb95226adebacdf07ee93bb0f293261a7e8dddded143c73593",
+      "bytes": 8734
+    },
+    {
+      "path": "data/moskovskaya/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/moskovskaya/analiz/обзор_показатели.csv",
+      "sha256": "503ea741a2f8c48fe34351ee4b3b0ed6552b01eef2d19368f381a5fd00cb41da",
+      "bytes": 1070
+    },
+    {
+      "path": "data/moskovskaya/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/moskovskaya/analiz/обзор_секторы.csv",
+      "sha256": "194fb6bae3abd70e527bb0fed1296f3640326f4a1e0f5e990012011269fcb771",
+      "bytes": 136
+    },
+    {
+      "path": "data/moskovskaya/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/moskovskaya/analiz/вакансии_источники.csv",
+      "sha256": "9aaa76edc9850ee8f2507396eb6a9987f6407dc92013daecfefbacc1d11d0250",
+      "bytes": 298
+    },
+    {
+      "path": "data/moskovskaya/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/moskovskaya/analiz/вакансии_по_сферам.csv",
+      "sha256": "f888539b2ac50ccc9a64ac3cc108818e81d1b14d1d74056cb8e1e857da9b5492",
+      "bytes": 2643
+    },
+    {
+      "path": "data/moskovskaya/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/moskovskaya/analiz/вакансии_топ_профессий.csv",
+      "sha256": "f69854bf5e4be3c1e8a0787a9a377cbc630b87bc4d991cfaf10b185e1a69be7c",
+      "bytes": 318985
+    },
+    {
+      "path": "data/moskovskaya/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/moskovskaya/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "e6e4c970b0d0130d6ab46be4804089c2ea2c3d47507645dacc1f816485a391d0",
+      "bytes": 14573
+    },
+    {
+      "path": "data/moskovskaya/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/moskovskaya/analiz/финансы_ряды.csv",
+      "sha256": "9df1573d7015bc812f70e7a544b331b35ba6dc551dde74c322499e3eca74e4a2",
+      "bytes": 935
+    },
+    {
+      "path": "data/moskovskaya/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/moskovskaya/analiz/финансы_Банк_России.csv",
+      "sha256": "eee59c64a55bddad4e0c069d7dc5375c45c84a19107481b0a07cb3f6391614f1",
+      "bytes": 54602
+    },
+    {
+      "path": "data/moskovskaya/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/moskovskaya/analiz/финансы_бренды.csv",
+      "sha256": "b85303067fa8b2e9be9cacbd49705bc73536ba94e96c1803080162ef624b54fe",
+      "bytes": 3341
+    },
+    {
+      "path": "data/moskovskaya/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/moskovskaya/analiz/объекты_по_городам.csv",
+      "sha256": "f13bdc309c8f996bb66dad87a6a6238146a3bdb6c40be6ef6db9b488e5110d28",
+      "bytes": 5485
+    },
+    {
+      "path": "data/moskovskaya/analiz/товары_сводка.csv",
+      "upstream_path": "regions/moskovskaya/analiz/товары_сводка.csv",
+      "sha256": "7b6ca073b9321b5830ac52ddfaa66785ae161567b9dc6547ea25b4a1f907e31b",
+      "bytes": 1086
+    },
+    {
+      "path": "data/moskovskaya/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/moskovskaya/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "2d8e3bfc96606389fc63aa7328bccbbde136b3bcd31a0eea804ba545e0df3e01",
+      "bytes": 135783
+    },
+    {
+      "path": "data/moskva/region_card.json",
+      "upstream_path": "regions/moskva/region_card.json",
+      "sha256": "15c5d4b608071bdc0e666475a6f0840844f1cb8ea57d31bacd042d6150b18991",
+      "bytes": 28884
+    },
+    {
+      "path": "data/moskva/catalog/analiz.summary.json",
+      "upstream_path": "regions/moskva/catalog/analiz.summary.json",
+      "sha256": "d40f1400e2362f4daed407fba088c464d2028e2190de35243e43440570473bf4",
+      "bytes": 3825
+    },
+    {
+      "path": "data/moskva/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/moskva/catalog/cbr.credit_orgs.json",
+      "sha256": "2c6ce80844887595faba3dcfbc85b70c3badad0c3dfe95a80e665b2535a34a1f",
+      "bytes": 2881
+    },
+    {
+      "path": "data/moskva/catalog/cbr.series.json",
+      "upstream_path": "regions/moskva/catalog/cbr.series.json",
+      "sha256": "58e60c41663d8dd9a3a8acbfacbd85fdfdbe5506920d3f18347886a189cad5fa",
+      "bytes": 1300
+    },
+    {
+      "path": "data/moskva/catalog/fns.sme.json",
+      "upstream_path": "regions/moskva/catalog/fns.sme.json",
+      "sha256": "c22f6179a6d4940fbd23269b6991e5ac2a380ff7993c8496d367b03c2b474474",
+      "bytes": 1327
+    },
+    {
+      "path": "data/moskva/catalog/labor.hh.json",
+      "upstream_path": "regions/moskva/catalog/labor.hh.json",
+      "sha256": "7f5cb1222715a8dcf501e56c198c8ba24dd5a8059a04983ac9ea381d10158618",
+      "bytes": 2082
+    },
+    {
+      "path": "data/moskva/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/moskva/catalog/labor.hh_stats.json",
+      "sha256": "b747b6cfd308ac888f7ee5dfb6ced837fbfed75ee49b96f7ded2190591bd18e6",
+      "bytes": 1573
+    },
+    {
+      "path": "data/moskva/catalog/labor.vacancies.json",
+      "upstream_path": "regions/moskva/catalog/labor.vacancies.json",
+      "sha256": "93cc652e16b6285eb8a01c2602bcf1c39343ace0e9f3f19bd80f619bd844986b",
+      "bytes": 3851
+    },
+    {
+      "path": "data/moskva/catalog/municipal.pmo.json",
+      "upstream_path": "regions/moskva/catalog/municipal.pmo.json",
+      "sha256": "abf1f0c1bff71d8982233d7e52fb854399c11ef62dba168d07ba2fb6106a1841",
+      "bytes": 1735
+    },
+    {
+      "path": "data/moskva/catalog/osm.boundary.json",
+      "upstream_path": "regions/moskva/catalog/osm.boundary.json",
+      "sha256": "72b0d5f4d97fde139585b5bfc5e5b756d9143578a5c58805dd5e8db2dff402fe",
+      "bytes": 1040
+    },
+    {
+      "path": "data/moskva/catalog/osm.objects.json",
+      "upstream_path": "regions/moskva/catalog/osm.objects.json",
+      "sha256": "34ed2dca804c3bcbd375a188c7da36178fec42559e8ed5a1d73cef88ff067699",
+      "bytes": 2911
+    },
+    {
+      "path": "data/moskva/catalog/rosstat.market.json",
+      "upstream_path": "regions/moskva/catalog/rosstat.market.json",
+      "sha256": "ce9a279043dd4f3244e8789a47c8bbad8420bb06f45284bb3ae61af65e719343",
+      "bytes": 1915
+    },
+    {
+      "path": "data/moskva/catalog/rosstat.tables.json",
+      "upstream_path": "regions/moskva/catalog/rosstat.tables.json",
+      "sha256": "b906bf27a766eef2e405e2bf04fc8c374a57905634fb25ac4a1adcb7457e79ed",
+      "bytes": 3068
+    },
+    {
+      "path": "data/moskva/catalog/index.md",
+      "upstream_path": "regions/moskva/catalog/index.md",
+      "sha256": "b655e0e3f435ddcfa9af891fbab4b2c7e3389c767f5a67a6e120861d836c49aa",
+      "bytes": 8738
+    },
+    {
+      "path": "data/moskva/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/moskva/analiz/обзор_показатели.csv",
+      "sha256": "027bf86346e8a0a87f58d7b6b0c1eb8b427a83f2c82e838a57793a33e1d2dcaf",
+      "bytes": 1055
+    },
+    {
+      "path": "data/moskva/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/moskva/analiz/обзор_секторы.csv",
+      "sha256": "1b83fa9172ab835014f5d483c3d3e3096a10b4342eb7d28bda7926b2189e4ab3",
+      "bytes": 136
+    },
+    {
+      "path": "data/moskva/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/moskva/analiz/вакансии_источники.csv",
+      "sha256": "f457bf47dc415d71b248c46779eff42f290ebbbf7d17a76ab85b283cd96d33eb",
+      "bytes": 298
+    },
+    {
+      "path": "data/moskva/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/moskva/analiz/вакансии_по_сферам.csv",
+      "sha256": "aaa4ceeb5f528eb573604db8a14dfe20bf82f1cebff657c4a19cf35efa5fac17",
+      "bytes": 2652
+    },
+    {
+      "path": "data/moskva/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/moskva/analiz/вакансии_топ_профессий.csv",
+      "sha256": "fb24809ef096b38d5e784572560ae4072d797b2393b731834e9f24e8eab03983",
+      "bytes": 410553
+    },
+    {
+      "path": "data/moskva/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/moskva/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "adc4e9ff6690d8db38211e9a310a464cc2f4b72e69b486eebbad731b262cbe92",
+      "bytes": 14611
+    },
+    {
+      "path": "data/moskva/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/moskva/analiz/финансы_ряды.csv",
+      "sha256": "0c9e1c7b3b5871e17abf75846dd2fca9addcb6f4d2bcdc42d27d9f079d8e08f8",
+      "bytes": 957
+    },
+    {
+      "path": "data/moskva/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/moskva/analiz/финансы_Банк_России.csv",
+      "sha256": "748a4476b38c6bb85eae97351011fca8a1bbe100a6aa90a3e88a4967f399458c",
+      "bytes": 54858
+    },
+    {
+      "path": "data/moskva/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/moskva/analiz/финансы_бренды.csv",
+      "sha256": "c5c96a1e78e9c7de077c64fa263d93600f1d5c3cf887e493a941973fa619c8a1",
+      "bytes": 5192
+    },
+    {
+      "path": "data/moskva/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/moskva/analiz/объекты_по_городам.csv",
+      "sha256": "3dbfed6a5e0289614020254560e44ecd556e13fd2b0cdf53ebb16d98f2d397f4",
+      "bytes": 638
+    },
+    {
+      "path": "data/moskva/analiz/товары_сводка.csv",
+      "upstream_path": "regions/moskva/analiz/товары_сводка.csv",
+      "sha256": "27f4773e803ef0f5b4e654af27af55031a837ef5ac522373d3796aa0ac7d36f7",
+      "bytes": 1085
+    },
+    {
+      "path": "data/moskva/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/moskva/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "4057a629407cdfaedf9bce4cb08d148b493b8b2606a7c2720df6dca17ffb4f0d",
+      "bytes": 136296
+    },
+    {
+      "path": "data/nizhegorodskaya/region_card.json",
+      "upstream_path": "regions/nizhegorodskaya/region_card.json",
+      "sha256": "ce4df1cd682afbe11b28de88ca2e2a24b77d1539d4cd3968ba0a11cf3f030a10",
+      "bytes": 16413
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/analiz.summary.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/analiz.summary.json",
+      "sha256": "737a1f49ea4c0ed0e0dd3801a93842dc7d8b4f995695458147f8a8cbedfee0a2",
+      "bytes": 3941
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/cbr.credit_orgs.json",
+      "sha256": "7fcde0cfd76219af72ae0ce185501c739e688397423425fa4254478dac071fc2",
+      "bytes": 2888
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/cbr.series.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/cbr.series.json",
+      "sha256": "3f46b7df49df2501e15c68fc7ec16f542d2760396279dd7da7faf2b881c7294e",
+      "bytes": 1318
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/fns.sme.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/fns.sme.json",
+      "sha256": "b9177393f3146c5cd4e35f2b0d7e976284cadbe0ad642b7397d61f0169a19330",
+      "bytes": 1345
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/labor.hh.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/labor.hh.json",
+      "sha256": "986fae0dd57be205e2c11ad14a837a6193397b33b367c19c21fdb453d5f370b6",
+      "bytes": 1992
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/labor.hh_stats.json",
+      "sha256": "99aec218f9b88a9042b03b459166dfb385a9da0b3a1b2ec84d6c35cab33b05ce",
+      "bytes": 1612
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/labor.vacancies.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/labor.vacancies.json",
+      "sha256": "1dfc93359b541f37aed2bd93d58df68fe59617484b0c4e1a3a6286f62b60e6f4",
+      "bytes": 3867
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/municipal.pmo.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/municipal.pmo.json",
+      "sha256": "d0f0cf584f51da2ee9021d1e6cbdde2c55af0c17acd9f9e5c0ed2ac4cadc53b4",
+      "bytes": 1751
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/osm.boundary.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/osm.boundary.json",
+      "sha256": "4a637ad4de3b3328f90e1786522c299cba0f069554a23d253ff4c6b7cd12cb19",
+      "bytes": 1044
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/osm.objects.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/osm.objects.json",
+      "sha256": "e1dad0bca46adcf4526fcddda72e7d4adcbda0a1e600e804ea85c2fdddb7bb4e",
+      "bytes": 2925
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/rosstat.market.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/rosstat.market.json",
+      "sha256": "9931791e4c20edd6af0a4031f86e0cb4d9df37384ba69018c6d0846b2f5bfcdc",
+      "bytes": 1933
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/rosstat.tables.json",
+      "upstream_path": "regions/nizhegorodskaya/catalog/rosstat.tables.json",
+      "sha256": "0af072490edf96ee2c4cf2c03da50ad479bd13c91a61d4b7d8829bc5ae5f65c8",
+      "bytes": 3086
+    },
+    {
+      "path": "data/nizhegorodskaya/catalog/index.md",
+      "upstream_path": "regions/nizhegorodskaya/catalog/index.md",
+      "sha256": "db4b0801245780ae52810f5b1638253376b368e6fea08193179d76502e681748",
+      "bytes": 8789
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/обзор_показатели.csv",
+      "sha256": "60e8952caa418ad2c76f3040684e4f82f563960f71a961b8962a0fb9a3a1062c",
+      "bytes": 1087
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/обзор_секторы.csv",
+      "sha256": "e1dc7e30d53819e3309ab9b8e5f7afde080c287491cd022d6d54d16f2f3ddda7",
+      "bytes": 136
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/вакансии_источники.csv",
+      "sha256": "4c7881ad3f45dc119081fec6f9c121c3f2e82eff46c76bc75bd4e8e447b7547c",
+      "bytes": 298
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/вакансии_по_сферам.csv",
+      "sha256": "42f91baf2cf7d4175b3448a3a46de7730df75560c35f90a7cfbf8cf48268a755",
+      "bytes": 2641
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/вакансии_топ_профессий.csv",
+      "sha256": "e08d8348b6e44f625128bfa425a2bf68fe59782024c4b45eb67bdff8d6a92d37",
+      "bytes": 245919
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "11486ac978c0b4cf54929738cce3287de2a9bb278b482865902e12fa747bc41a",
+      "bytes": 14537
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/финансы_ряды.csv",
+      "sha256": "07df871ac79dc61d8876a1f554be770745f7341e904970674edbead27dd018f4",
+      "bytes": 932
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/финансы_Банк_России.csv",
+      "sha256": "1beb893855f27dfb2349a9fc24e2481e5b212d6405f96a806395433326abf9d4",
+      "bytes": 54317
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/финансы_бренды.csv",
+      "sha256": "c11b2b0de29cb69c1f58635ea65ce4249b832d87b277c32f3d402cefcbb2d69e",
+      "bytes": 1251
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/объекты_по_городам.csv",
+      "sha256": "20f371d8510568ecf1af597c6dababeb1da9245da73a8681cc587b62f7e8e86b",
+      "bytes": 2223
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/товары_сводка.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/товары_сводка.csv",
+      "sha256": "0add6681c8708f4d9a678543b8b0e78c8fd8e69875f602191212e124a0c6a68c",
+      "bytes": 1082
+    },
+    {
+      "path": "data/nizhegorodskaya/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/nizhegorodskaya/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "f65ea640411a114994ea8e14ff2be4a52ed01ab4e52f886926c22f2d82c6b0a5",
+      "bytes": 136093
+    },
+    {
+      "path": "data/samarskaya/region_card.json",
+      "upstream_path": "regions/samarskaya/region_card.json",
+      "sha256": "be5756736da397600d5d784549a461f33e50cba385b21ccde236131b119d4b41",
+      "bytes": 16373
+    },
+    {
+      "path": "data/samarskaya/catalog/analiz.summary.json",
+      "upstream_path": "regions/samarskaya/catalog/analiz.summary.json",
+      "sha256": "bf618f3371888b0c6f1b09739fe9fd6026305c1ebbde9fba8d88ab223943c362",
+      "bytes": 3876
+    },
+    {
+      "path": "data/samarskaya/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/samarskaya/catalog/cbr.credit_orgs.json",
+      "sha256": "cd92829e0a0bdbab6e54a72b72c706ddcac16412adc187588844e44f30bced2e",
+      "bytes": 2881
+    },
+    {
+      "path": "data/samarskaya/catalog/cbr.series.json",
+      "upstream_path": "regions/samarskaya/catalog/cbr.series.json",
+      "sha256": "0f55392f54013f33f0a63c4a748e77522c1c784d596a187dbf0d0ef3acd618bd",
+      "bytes": 1308
+    },
+    {
+      "path": "data/samarskaya/catalog/fns.sme.json",
+      "upstream_path": "regions/samarskaya/catalog/fns.sme.json",
+      "sha256": "1cf9abe339aed8e061935d7b3470c2a286eb9438440a487e5ebdffbbbd091386",
+      "bytes": 1335
+    },
+    {
+      "path": "data/samarskaya/catalog/labor.hh.json",
+      "upstream_path": "regions/samarskaya/catalog/labor.hh.json",
+      "sha256": "b1b02ae578f0415a49c8235145d9bbf393060b22dd32b941a99a7ef2d787d4ae",
+      "bytes": 1979
+    },
+    {
+      "path": "data/samarskaya/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/samarskaya/catalog/labor.hh_stats.json",
+      "sha256": "440ed68806320822b54403afae0367f77215cc149741bc8eafbe7989ec10a34b",
+      "bytes": 1594
+    },
+    {
+      "path": "data/samarskaya/catalog/labor.vacancies.json",
+      "upstream_path": "regions/samarskaya/catalog/labor.vacancies.json",
+      "sha256": "29cf3580314be2d0512aef4f4391c7a80ff65d60039f9263998db7d8f9ac3f2f",
+      "bytes": 3857
+    },
+    {
+      "path": "data/samarskaya/catalog/municipal.pmo.json",
+      "upstream_path": "regions/samarskaya/catalog/municipal.pmo.json",
+      "sha256": "217e0f04bf88ae82240d1179725ede0536c5291a5918e7e046a783af1f120a61",
+      "bytes": 1741
+    },
+    {
+      "path": "data/samarskaya/catalog/osm.boundary.json",
+      "upstream_path": "regions/samarskaya/catalog/osm.boundary.json",
+      "sha256": "d8a9eb8adc28aedbe27fd99419626b7e2455723d1185627fe182e9057d39c45f",
+      "bytes": 1043
+    },
+    {
+      "path": "data/samarskaya/catalog/osm.objects.json",
+      "upstream_path": "regions/samarskaya/catalog/osm.objects.json",
+      "sha256": "8536f7538a3538835911664ae6587dc0b59629186f7c15119393b84d1a16c72d",
+      "bytes": 2914
+    },
+    {
+      "path": "data/samarskaya/catalog/rosstat.market.json",
+      "upstream_path": "regions/samarskaya/catalog/rosstat.market.json",
+      "sha256": "ca1a2fcb3de1d3de646c8353517162f995043987424bd92d887f441fb0eed330",
+      "bytes": 1923
+    },
+    {
+      "path": "data/samarskaya/catalog/rosstat.tables.json",
+      "upstream_path": "regions/samarskaya/catalog/rosstat.tables.json",
+      "sha256": "b25318a0d508ef14083fbd8c5fcfa4753491a5db0c889935828da9dcb285eff9",
+      "bytes": 3076
+    },
+    {
+      "path": "data/samarskaya/catalog/index.md",
+      "upstream_path": "regions/samarskaya/catalog/index.md",
+      "sha256": "351348cdb25a5fd056c58c8173fad559054484d02f99d5d6c0e6040b5ca272df",
+      "bytes": 8717
+    },
+    {
+      "path": "data/samarskaya/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/samarskaya/analiz/обзор_показатели.csv",
+      "sha256": "59f964cb8decd1b6409fbe9db0c3fbda86b64f4e320cbf8179cd69cf0e9d1d43",
+      "bytes": 1070
+    },
+    {
+      "path": "data/samarskaya/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/samarskaya/analiz/обзор_секторы.csv",
+      "sha256": "92d0dc248b83d3ca887f24df1b1e38e76c1974453631cd190783ac92e3221bcb",
+      "bytes": 137
+    },
+    {
+      "path": "data/samarskaya/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/samarskaya/analiz/вакансии_источники.csv",
+      "sha256": "8d7023d45fec23a793b29c6b42cfb57c0e8697c51bf09c553f455e604a8bb2d0",
+      "bytes": 298
+    },
+    {
+      "path": "data/samarskaya/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/samarskaya/analiz/вакансии_по_сферам.csv",
+      "sha256": "16d6ab4eaecba6dc0530858ec369bab26f3f6ae3ee8b0b5fa95b710d68f646df",
+      "bytes": 2644
+    },
+    {
+      "path": "data/samarskaya/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/samarskaya/analiz/вакансии_топ_профессий.csv",
+      "sha256": "2233478e2c4d21dd8a395a7c2f662ac7f90e7edcf740ebc33af86cc791aff82a",
+      "bytes": 301670
+    },
+    {
+      "path": "data/samarskaya/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/samarskaya/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "19361b29291f43ee44e800c4837c3133af3963c74615689c75e94359d3d9dce4",
+      "bytes": 14561
+    },
+    {
+      "path": "data/samarskaya/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/samarskaya/analiz/финансы_ряды.csv",
+      "sha256": "029dff7f598be22d19598d2b3737a05f41c4dbdce619bd4638b6eb20f130573d",
+      "bytes": 932
+    },
+    {
+      "path": "data/samarskaya/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/samarskaya/analiz/финансы_Банк_России.csv",
+      "sha256": "306cbf8b428aaeb5befbc3bc27c5960b5ffb4d4fe7c362d2e9ebf2c61d5272b0",
+      "bytes": 54370
+    },
+    {
+      "path": "data/samarskaya/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/samarskaya/analiz/финансы_бренды.csv",
+      "sha256": "e797e68542c6b648a61d43737ed2c2fbeb5c58f65923e0738213e6cc79378520",
+      "bytes": 1354
+    },
+    {
+      "path": "data/samarskaya/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/samarskaya/analiz/объекты_по_городам.csv",
+      "sha256": "fff5175dc97e29023392cf23dfc3db8a9c68cc861e503a038606b14e334a4751",
+      "bytes": 1388
+    },
+    {
+      "path": "data/samarskaya/analiz/товары_сводка.csv",
+      "upstream_path": "regions/samarskaya/analiz/товары_сводка.csv",
+      "sha256": "6be3ca2b376cff15749cb033e72314c031133cdebd0eafa5094f19902f0cd384",
+      "bytes": 1081
+    },
+    {
+      "path": "data/samarskaya/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/samarskaya/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "96d6cfa91b5beb5ef7a46655d27d86c139edfe73b84a78b468ee00829d4d2e3d",
+      "bytes": 136059
+    },
+    {
+      "path": "data/sankt-peterburg/region_card.json",
+      "upstream_path": "regions/sankt-peterburg/region_card.json",
+      "sha256": "8c9840c3bb616e9900603190f803d7fce7aa6e6f3d7842f482bcf07d6c377f11",
+      "bytes": 16959
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/analiz.summary.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/analiz.summary.json",
+      "sha256": "4ec208f6ecfe95b6f51763e0666584721eda6b46b6438fc60ee33998d90c7dad",
+      "bytes": 3941
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/cbr.credit_orgs.json",
+      "sha256": "2b1b8417716630ebe1accbf02d669a06748974b10ad81cefad40a6e7e68be7b2",
+      "bytes": 2893
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/cbr.series.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/cbr.series.json",
+      "sha256": "191105255f0a12dcc6e412f87bfb6444e58440c3f7f2550ec6a15541cc851e64",
+      "bytes": 1318
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/fns.sme.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/fns.sme.json",
+      "sha256": "d2d7b1a9f840ec99f72cf8b9d211b2ba5d4791a53da73cba11af091420d61432",
+      "bytes": 1345
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/labor.hh.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/labor.hh.json",
+      "sha256": "a8f3367ec4e4ce1b9a04ad7dee7f7d13ebc04ad9b4d988d5d2d61947deb2eb0b",
+      "bytes": 2108
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/labor.hh_stats.json",
+      "sha256": "0d03ed62160fb95ca869a6bcb85e4129148652b6c87dab5731f967e8010e0547",
+      "bytes": 1608
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/labor.vacancies.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/labor.vacancies.json",
+      "sha256": "85e7e55fab44e27435f212510ea7fcbc20724e9879fe17babcc3f660d9fe6141",
+      "bytes": 3865
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/municipal.pmo.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/municipal.pmo.json",
+      "sha256": "44d373f43cf0fd039eb4a6fdfec4ba9b98c0ce0e9baf717a7a9e80bda66ae734",
+      "bytes": 1753
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/osm.boundary.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/osm.boundary.json",
+      "sha256": "e3813cd1fff3d7ed4ce9cba552b32234852a1db9bf6b3612c25e7a3064818c7e",
+      "bytes": 1043
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/osm.objects.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/osm.objects.json",
+      "sha256": "1106042ba897213376d2dd23db63d778d5ef7f1ea434dd5ac6b45ffc155b42ae",
+      "bytes": 2932
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/rosstat.market.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/rosstat.market.json",
+      "sha256": "095a4dac62f87be8392a7f43083730ebccccf1cfb26db441a2f54775a0946fbc",
+      "bytes": 1931
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/rosstat.tables.json",
+      "upstream_path": "regions/sankt-peterburg/catalog/rosstat.tables.json",
+      "sha256": "4cb8f8a383b057e5ed622178bcbae244e3f29b22f48477b5fa5496e124861b01",
+      "bytes": 3086
+    },
+    {
+      "path": "data/sankt-peterburg/catalog/index.md",
+      "upstream_path": "regions/sankt-peterburg/catalog/index.md",
+      "sha256": "0d299d17ef2d2404b0422d8f64d8e3b35fc13322f11e3b689b37857b70aaaaa7",
+      "bytes": 8876
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/обзор_показатели.csv",
+      "sha256": "726655b6d2696ced0bf775c53d81a3f92a32f96e3fd8e17ffb427f9b6d9b21f2",
+      "bytes": 1059
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/обзор_секторы.csv",
+      "sha256": "65b4d4c222c7491f71fe1d19db934525085f4cad692b97c8d9bfadfff0c603a9",
+      "bytes": 136
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/вакансии_источники.csv",
+      "sha256": "7895e920d26f0316472b6e68e31b8cb7eaa72d0eb98ecd81e39d794a6dd6f86b",
+      "bytes": 298
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/вакансии_по_сферам.csv",
+      "sha256": "2bdd3929330468051c639bc2b72c8ab7c2b05a646087524c41484088878b6af4",
+      "bytes": 2643
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/вакансии_топ_профессий.csv",
+      "sha256": "02997c449979f82b806c370ccac9968620caf57c4946895e6b668c4d2e253b8a",
+      "bytes": 378505
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "0fb4ab4fc584b0c0565570f4a291ea65ad0f71f5a48432e70d56ac5b86945cb4",
+      "bytes": 14552
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/финансы_ряды.csv",
+      "sha256": "8348938549768f0e0ff3e30c08ffdbe858f71690a63c957a56901e7bb2cce0b4",
+      "bytes": 943
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/финансы_Банк_России.csv",
+      "sha256": "bbb948aab19cfa4af121841be0aff96938133279494752315374250446f77388",
+      "bytes": 54600
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/финансы_бренды.csv",
+      "sha256": "ee583855a3aba2ffd8e519d7e6ee1850b7d80433fcbc0641e174e115d752616c",
+      "bytes": 3727
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/объекты_по_городам.csv",
+      "sha256": "e9b2d696d28588e9ae82930f63a20fb3f599d4482037a1259662b560682130b7",
+      "bytes": 191
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/товары_сводка.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/товары_сводка.csv",
+      "sha256": "5ce9c76fa922cdb6c9315046d8bc04c09145215f6409fd1f3925b5ae50a4705a",
+      "bytes": 1079
+    },
+    {
+      "path": "data/sankt-peterburg/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/sankt-peterburg/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "16518c2ee14a872c55939046b57cbee7fe9f751dd58076f4a8c5ebe2a67b8409",
+      "bytes": 135755
+    },
+    {
+      "path": "data/saratovskaya/region_card.json",
+      "upstream_path": "regions/saratovskaya/region_card.json",
+      "sha256": "319d336ce676e56350c665d98d7a414540f71a185afa29f560b418d1e6721001",
+      "bytes": 16313
+    },
+    {
+      "path": "data/saratovskaya/catalog/analiz.summary.json",
+      "upstream_path": "regions/saratovskaya/catalog/analiz.summary.json",
+      "sha256": "f4ebbe0091436fc81d9624e40619c21c3da73555fbb82db571fd881e602034e3",
+      "bytes": 3902
+    },
+    {
+      "path": "data/saratovskaya/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/saratovskaya/catalog/cbr.credit_orgs.json",
+      "sha256": "b72b7e96d081d9286c276c33fada04bfdc19fe9b809a9b746cc7595ddfba1a46",
+      "bytes": 2885
+    },
+    {
+      "path": "data/saratovskaya/catalog/cbr.series.json",
+      "upstream_path": "regions/saratovskaya/catalog/cbr.series.json",
+      "sha256": "590cad04479445c94bd263f4683f9e089ed4baccbbd13b97ac2d18c40f7087bb",
+      "bytes": 1312
+    },
+    {
+      "path": "data/saratovskaya/catalog/fns.sme.json",
+      "upstream_path": "regions/saratovskaya/catalog/fns.sme.json",
+      "sha256": "e2a72feea146862b088b8f6f098bfe3d4cb816c5590a4c2ee5f81f203914ae19",
+      "bytes": 1339
+    },
+    {
+      "path": "data/saratovskaya/catalog/labor.hh.json",
+      "upstream_path": "regions/saratovskaya/catalog/labor.hh.json",
+      "sha256": "253533954d5998dc3f9cc843f6c5ba37a3b5aa78e0679ae4399dd99ffc281345",
+      "bytes": 1985
+    },
+    {
+      "path": "data/saratovskaya/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/saratovskaya/catalog/labor.hh_stats.json",
+      "sha256": "815d7d66bea4a78ebce45b23f8eb5f5e2d5007a43987d5f3ed22ddb2446b815d",
+      "bytes": 1602
+    },
+    {
+      "path": "data/saratovskaya/catalog/labor.vacancies.json",
+      "upstream_path": "regions/saratovskaya/catalog/labor.vacancies.json",
+      "sha256": "c3b7d025618f182e74d1287169edcf7a80cdb18751ad22e96723880230cd96f4",
+      "bytes": 3906
+    },
+    {
+      "path": "data/saratovskaya/catalog/municipal.pmo.json",
+      "upstream_path": "regions/saratovskaya/catalog/municipal.pmo.json",
+      "sha256": "ae6d828a086503f4cf18a8a31cc0128481805893a102d02b3864eb35238a0dfd",
+      "bytes": 1745
+    },
+    {
+      "path": "data/saratovskaya/catalog/osm.boundary.json",
+      "upstream_path": "regions/saratovskaya/catalog/osm.boundary.json",
+      "sha256": "ea4589ec474bc2e90a333d117aac33f8d2f4cd94e9eb22277171bac1151d1273",
+      "bytes": 1040
+    },
+    {
+      "path": "data/saratovskaya/catalog/osm.objects.json",
+      "upstream_path": "regions/saratovskaya/catalog/osm.objects.json",
+      "sha256": "e86be293afa60cd88572723b5cc4b3d6bee1f226a0be017a171a5719c5aa619e",
+      "bytes": 2919
+    },
+    {
+      "path": "data/saratovskaya/catalog/rosstat.market.json",
+      "upstream_path": "regions/saratovskaya/catalog/rosstat.market.json",
+      "sha256": "325fe8b148fb826ec3d3b918fd17fa9367632d603033cb8decd57e918750bd83",
+      "bytes": 1927
+    },
+    {
+      "path": "data/saratovskaya/catalog/rosstat.tables.json",
+      "upstream_path": "regions/saratovskaya/catalog/rosstat.tables.json",
+      "sha256": "28b73991f8a898f6f20cf89fb1e342c05d2dee2400d1d81516997768c44ac47d",
+      "bytes": 3080
+    },
+    {
+      "path": "data/saratovskaya/catalog/index.md",
+      "upstream_path": "regions/saratovskaya/catalog/index.md",
+      "sha256": "8fd3007120e66ed38151ce775bc312ebe7d1e2feb982ecea790bb08a651ce61d",
+      "bytes": 8746
+    },
+    {
+      "path": "data/saratovskaya/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/saratovskaya/analiz/обзор_показатели.csv",
+      "sha256": "13d292b06432419e4c7b1f12a8fa8dd2d37b730bf6332fdc895037d31121554b",
+      "bytes": 1081
+    },
+    {
+      "path": "data/saratovskaya/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/saratovskaya/analiz/обзор_секторы.csv",
+      "sha256": "1cda7c23838c42c184b14bbe7379102bb75acdb72c31cc7c4297d8ab31896dc0",
+      "bytes": 137
+    },
+    {
+      "path": "data/saratovskaya/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/saratovskaya/analiz/вакансии_источники.csv",
+      "sha256": "15c828e1dbf59a0e747bc4b60a5fc9f03c3ddcddf546a96de6445e0f807e0c70",
+      "bytes": 296
+    },
+    {
+      "path": "data/saratovskaya/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/saratovskaya/analiz/вакансии_по_сферам.csv",
+      "sha256": "9ecb9a515f94d8c60995eacb63d3530b85a4eb29f81532786e79f08d463b25bb",
+      "bytes": 2635
+    },
+    {
+      "path": "data/saratovskaya/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/saratovskaya/analiz/вакансии_топ_профессий.csv",
+      "sha256": "1bdc5933e0c5578ac2dc90db9ff7e0c0764ee081017301cbdce0f2e68b28abed",
+      "bytes": 214867
+    },
+    {
+      "path": "data/saratovskaya/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/saratovskaya/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "9fbd2202284011b720b3c9143d9330f9089b8720ba3287865e06cd5ac5d866c7",
+      "bytes": 14541
+    },
+    {
+      "path": "data/saratovskaya/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/saratovskaya/analiz/финансы_ряды.csv",
+      "sha256": "addf5b808f5c2624e5214cd3361dc8eb72fa420ee83689f4a0d59f8bd1be9f7a",
+      "bytes": 923
+    },
+    {
+      "path": "data/saratovskaya/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/saratovskaya/analiz/финансы_Банк_России.csv",
+      "sha256": "2c2a159c26d84c73d8a547ec32fd039970ff538f5d7aee0f76bc60315df971ec",
+      "bytes": 54350
+    },
+    {
+      "path": "data/saratovskaya/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/saratovskaya/analiz/финансы_бренды.csv",
+      "sha256": "84199087400f0889329a6dadc33141e50c2fb1c44411e245159965f3e2719efe",
+      "bytes": 1474
+    },
+    {
+      "path": "data/saratovskaya/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/saratovskaya/analiz/объекты_по_городам.csv",
+      "sha256": "d7404bacde6bbf4dffb4e730ee95857cf507b25044099225cb3772bd948eb407",
+      "bytes": 1356
+    },
+    {
+      "path": "data/saratovskaya/analiz/товары_сводка.csv",
+      "upstream_path": "regions/saratovskaya/analiz/товары_сводка.csv",
+      "sha256": "66f4729c97d4e1888bf404064bb6ecc7d6dc306bd05148e0602a662dd7f39a79",
+      "bytes": 1077
+    },
+    {
+      "path": "data/saratovskaya/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/saratovskaya/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "3cb91b9ca38489b40492dae49933c0e343f1d43d84dc0560d807cab3a1ef8839",
+      "bytes": 136034
+    },
+    {
+      "path": "data/tatarstan/region_card.json",
+      "upstream_path": "regions/tatarstan/region_card.json",
+      "sha256": "2f8fc14bf7b64c5b04677cb12ae6388b1e2b8ba6c21d808754839d61d2e8491a",
+      "bytes": 16900
+    },
+    {
+      "path": "data/tatarstan/catalog/analiz.summary.json",
+      "upstream_path": "regions/tatarstan/catalog/analiz.summary.json",
+      "sha256": "0fa447dd47c14cd57c5221ea56e3521eb378d00306c6b260bfdc3f36ec24a69d",
+      "bytes": 3863
+    },
+    {
+      "path": "data/tatarstan/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/tatarstan/catalog/cbr.credit_orgs.json",
+      "sha256": "88ce252240e31648f6a4a88ddfe75fdf0a6d5ab4b4653add97ed8590c4aa3052",
+      "bytes": 2881
+    },
+    {
+      "path": "data/tatarstan/catalog/cbr.series.json",
+      "upstream_path": "regions/tatarstan/catalog/cbr.series.json",
+      "sha256": "64649064fcb1a68c681337a541a9cce1385c1272b294b3f071af5db3f74ca9b5",
+      "bytes": 1306
+    },
+    {
+      "path": "data/tatarstan/catalog/fns.sme.json",
+      "upstream_path": "regions/tatarstan/catalog/fns.sme.json",
+      "sha256": "7933ec74704d979051cd96f0869c73f6f5508257177f56ff219897b7d30c00c2",
+      "bytes": 1333
+    },
+    {
+      "path": "data/tatarstan/catalog/labor.hh.json",
+      "upstream_path": "regions/tatarstan/catalog/labor.hh.json",
+      "sha256": "0d20c4f3fc788951439f1ba7439202b9f5c96426e2b38981413a27b0d8cf7273",
+      "bytes": 1984
+    },
+    {
+      "path": "data/tatarstan/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/tatarstan/catalog/labor.hh_stats.json",
+      "sha256": "957aa1daca252a238070144722ac91e8a503e2b1d5ce7689e8d08bbda959e32c",
+      "bytes": 1598
+    },
+    {
+      "path": "data/tatarstan/catalog/labor.vacancies.json",
+      "upstream_path": "regions/tatarstan/catalog/labor.vacancies.json",
+      "sha256": "fd1ae4ce637b4573049be5c9d90bd23fe7a06bae6855b1ee27c5806cee3b3ebe",
+      "bytes": 3855
+    },
+    {
+      "path": "data/tatarstan/catalog/municipal.pmo.json",
+      "upstream_path": "regions/tatarstan/catalog/municipal.pmo.json",
+      "sha256": "1784b9347e7dc64161be4ac5839e601d58b966e694e64c3d735170e1451834ba",
+      "bytes": 1739
+    },
+    {
+      "path": "data/tatarstan/catalog/osm.boundary.json",
+      "upstream_path": "regions/tatarstan/catalog/osm.boundary.json",
+      "sha256": "72e3ddd42f5b3db1db493963364ab0ee1d1618d55fe85bf45d9841c98f051c87",
+      "bytes": 1043
+    },
+    {
+      "path": "data/tatarstan/catalog/osm.objects.json",
+      "upstream_path": "regions/tatarstan/catalog/osm.objects.json",
+      "sha256": "9960550567cba76025144414beec00ff7aebe4dca76daff630e8cd5e074240bb",
+      "bytes": 2916
+    },
+    {
+      "path": "data/tatarstan/catalog/rosstat.market.json",
+      "upstream_path": "regions/tatarstan/catalog/rosstat.market.json",
+      "sha256": "6418727f621f9dd0ea420a0ac1b01d466d90d8566c388a99de7e09b30153c47a",
+      "bytes": 1921
+    },
+    {
+      "path": "data/tatarstan/catalog/rosstat.tables.json",
+      "upstream_path": "regions/tatarstan/catalog/rosstat.tables.json",
+      "sha256": "71cb2f2b7ec960c83296bc795335c1dadb6a35eb9a6af1506c6878e41f5fe3fc",
+      "bytes": 3074
+    },
+    {
+      "path": "data/tatarstan/catalog/index.md",
+      "upstream_path": "regions/tatarstan/catalog/index.md",
+      "sha256": "101f0e5d5a2ba321b1cdc249b80ddbc71521a8ae1895f76d6e7a1767cfd5f93d",
+      "bytes": 8710
+    },
+    {
+      "path": "data/tatarstan/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/tatarstan/analiz/обзор_показатели.csv",
+      "sha256": "ce2d3916987b673fa357b344ba07cd640df1eed57822882378147e709530695a",
+      "bytes": 1083
+    },
+    {
+      "path": "data/tatarstan/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/tatarstan/analiz/обзор_секторы.csv",
+      "sha256": "3360849f2490cb5bc09724715c7e66895669475d481ee19348935ccaf0aa5c70",
+      "bytes": 137
+    },
+    {
+      "path": "data/tatarstan/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/tatarstan/analiz/вакансии_источники.csv",
+      "sha256": "1c434038e15e6fe294dab349737acea69823a9e8d069b4453c6f527084e91b91",
+      "bytes": 298
+    },
+    {
+      "path": "data/tatarstan/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/tatarstan/analiz/вакансии_по_сферам.csv",
+      "sha256": "23942d510bd82951a44460cb7ee0c3f45103de6665a912f20046b4868a3c58bf",
+      "bytes": 2640
+    },
+    {
+      "path": "data/tatarstan/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/tatarstan/analiz/вакансии_топ_профессий.csv",
+      "sha256": "c0e26dedbb437be4d260c2d33f387fe04ba60ba91eeef2bb2f86ee55064dc9f6",
+      "bytes": 240257
+    },
+    {
+      "path": "data/tatarstan/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/tatarstan/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "0fe42f76c2123e108fb3ddd790e10f0baded46701cdc1ad3d0595d724c024da1",
+      "bytes": 14567
+    },
+    {
+      "path": "data/tatarstan/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/tatarstan/analiz/финансы_ряды.csv",
+      "sha256": "01f6176f206714ab9c568910eefd623fa851b0023e78d9efb606a269279fd186",
+      "bytes": 933
+    },
+    {
+      "path": "data/tatarstan/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/tatarstan/analiz/финансы_Банк_России.csv",
+      "sha256": "d85a6db71a901505b55773764eb4be29c67aefa4e1997c78e4b149c627fdce3b",
+      "bytes": 54390
+    },
+    {
+      "path": "data/tatarstan/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/tatarstan/analiz/финансы_бренды.csv",
+      "sha256": "3c5ca5b290278648d76dbd6a45347b4613c1fc810de02cf5a5e68a4f76e99d41",
+      "bytes": 2680
+    },
+    {
+      "path": "data/tatarstan/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/tatarstan/analiz/объекты_по_городам.csv",
+      "sha256": "9c1538ae623163379b9c1346a350f25ca6815134172bbe42050b9c7b8161b3a4",
+      "bytes": 2033
+    },
+    {
+      "path": "data/tatarstan/analiz/товары_сводка.csv",
+      "upstream_path": "regions/tatarstan/analiz/товары_сводка.csv",
+      "sha256": "0a5406096c8a2599da42d9dd673d2408fd4241e2bf5539861cac710ba6cad790",
+      "bytes": 1084
+    },
+    {
+      "path": "data/tatarstan/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/tatarstan/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "e61011478de0d90974e62a3d5d09ae5860255d5b74995f46b1227b3d6fc5e7e8",
+      "bytes": 136103
+    },
+    {
+      "path": "data/ulyanovskaya/region_card.json",
+      "upstream_path": "regions/ulyanovskaya/region_card.json",
+      "sha256": "0900d08303b6dc7796a9c6398773ae300f32932c4d87ba91bec2bd79830da1dd",
+      "bytes": 16291
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/analiz.summary.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/analiz.summary.json",
+      "sha256": "a49bb87e5ce965e590b4ab5ec46acd938e230a9293b1dc7bf1118bdb72444cc4",
+      "bytes": 3902
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/cbr.credit_orgs.json",
+      "sha256": "664fb48097630dec6095773ba4504a1ffd6962b0831ddcda2527830e493520a5",
+      "bytes": 2882
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/cbr.series.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/cbr.series.json",
+      "sha256": "c4b5acab16a6ae3b44078a9a84a44fda06710107de18532831afca1e22d8c963",
+      "bytes": 1312
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/fns.sme.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/fns.sme.json",
+      "sha256": "ad378944c6814045b571c7caf058281cc448c763d67f905860dd2e1db8bfc698",
+      "bytes": 1339
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/labor.hh.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/labor.hh.json",
+      "sha256": "98e55f06ac3092e520e158341f0a662f9f734382f75e5809b7aae3ccb3a5e824",
+      "bytes": 1985
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/labor.hh_stats.json",
+      "sha256": "0e0741c97a6b55be32f7381eca74abe8691f97531ef83ca579beb9e4948bf8fd",
+      "bytes": 1602
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/labor.vacancies.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/labor.vacancies.json",
+      "sha256": "ce8619497a78c5d5907824f242638cca16bde5c8f5a277e4fb736c067d64f9d2",
+      "bytes": 3906
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/municipal.pmo.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/municipal.pmo.json",
+      "sha256": "773635c0fe2711752825e8744d267bcc09b37f4558a0fc3cf255e5349b6529f3",
+      "bytes": 1744
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/osm.boundary.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/osm.boundary.json",
+      "sha256": "837bae9969c394c9db6d34b063fe9d68f9a82e7ccd5e3b3f020e88bd978aff4f",
+      "bytes": 1045
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/osm.objects.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/osm.objects.json",
+      "sha256": "e0b1a36b8c27a913606a02010fbd7841848e29a603290b1356ac660cdf4607aa",
+      "bytes": 2919
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/rosstat.market.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/rosstat.market.json",
+      "sha256": "38dfbe2087f25fc98bd6da4f7a56e83b34845cf8a56c98bc23c48599e9ed16f5",
+      "bytes": 1927
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/rosstat.tables.json",
+      "upstream_path": "regions/ulyanovskaya/catalog/rosstat.tables.json",
+      "sha256": "7b47f9cd22db9fe4e9354719b6e8d7443efa5b7670d9ea8adaa95f4a1b3118ec",
+      "bytes": 3080
+    },
+    {
+      "path": "data/ulyanovskaya/catalog/index.md",
+      "upstream_path": "regions/ulyanovskaya/catalog/index.md",
+      "sha256": "6cec8b79a253a3f2a8a442154fdef5790a1db32cf45abd3ea95737c937a0b154",
+      "bytes": 8745
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/обзор_показатели.csv",
+      "sha256": "75f378729812a3893cf763778643418833605667f2c9a082bceca60373c7019d",
+      "bytes": 1074
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/обзор_секторы.csv",
+      "sha256": "9c948554972447abbfe9578c2a6745c88212adad36b0c060e115a355e257e78b",
+      "bytes": 136
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/вакансии_источники.csv",
+      "sha256": "d13ef81bd0c8a045e3f19c30074aea21b5a76eeb145d19a54db47d5f5419cde6",
+      "bytes": 296
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/вакансии_по_сферам.csv",
+      "sha256": "d4605b1a974d977723a42d1e366bf59d019fda253c74d992e04785cbc68e4e17",
+      "bytes": 2564
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/вакансии_топ_профессий.csv",
+      "sha256": "500c6a68aa28afa65bf9d37fd2c15a522863111675e4d4abf634626d708dea97",
+      "bytes": 123866
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "c3ca3067274236c2bce39ab3fe8bb711134e4504626ef9a2230d1974c04c59b2",
+      "bytes": 14500
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/финансы_ряды.csv",
+      "sha256": "1841f66542eb8bf80d632953ce1a5a2581f16fb3a84f9a0e215121154fd7feb9",
+      "bytes": 921
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/финансы_Банк_России.csv",
+      "sha256": "47076790d85391b1126b0c188bb93b5ac8d2117cb83062a81e3ed11118b30f10",
+      "bytes": 54138
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/финансы_бренды.csv",
+      "sha256": "fdf885b563e94f878e1004e1a315296718f14ea1a7f3ca76bff50e30a8c80268",
+      "bytes": 853
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/объекты_по_городам.csv",
+      "sha256": "0138c4be7c93c5f0451d67c4fcbb9e80413e911df26ab9868815929af36012aa",
+      "bytes": 1161
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/товары_сводка.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/товары_сводка.csv",
+      "sha256": "ac59f81643ec1f1ac593803dd9075ed98f2549a41984b639517b84eb5786ac3d",
+      "bytes": 1076
+    },
+    {
+      "path": "data/ulyanovskaya/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/ulyanovskaya/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "2024db08574bbd53c0908893613537898ad323f4398675b53d7cc7733522734a",
+      "bytes": 135984
+    },
+    {
+      "path": "data/vladimirskaya/region_card.json",
+      "upstream_path": "regions/vladimirskaya/region_card.json",
+      "sha256": "a2afb624462a5ce2d7430c6d984df1107da8afb3a32267e5b50521c6434f10cb",
+      "bytes": 15953
+    },
+    {
+      "path": "data/vladimirskaya/catalog/analiz.summary.json",
+      "upstream_path": "regions/vladimirskaya/catalog/analiz.summary.json",
+      "sha256": "42fe7238f9322561df48618e1d43790b34527f46e0ba7e5b49cebc304139002a",
+      "bytes": 3915
+    },
+    {
+      "path": "data/vladimirskaya/catalog/cbr.credit_orgs.json",
+      "upstream_path": "regions/vladimirskaya/catalog/cbr.credit_orgs.json",
+      "sha256": "b866354930ee306c6bc9a52f3a31d4c4a7cba346c262850f25fedaeb63e9b99a",
+      "bytes": 2884
+    },
+    {
+      "path": "data/vladimirskaya/catalog/cbr.series.json",
+      "upstream_path": "regions/vladimirskaya/catalog/cbr.series.json",
+      "sha256": "d7937316d3926f4072a00316dba6ddf52fb9a6528b289a1821b82e031533e51b",
+      "bytes": 1314
+    },
+    {
+      "path": "data/vladimirskaya/catalog/fns.sme.json",
+      "upstream_path": "regions/vladimirskaya/catalog/fns.sme.json",
+      "sha256": "b13d7edd14f5059acdeb716fff36ed817e535b5db234d5f631860389c58dffbd",
+      "bytes": 1341
+    },
+    {
+      "path": "data/vladimirskaya/catalog/labor.hh.json",
+      "upstream_path": "regions/vladimirskaya/catalog/labor.hh.json",
+      "sha256": "dbe6ab1c06ed415f4cf4bd48b37af2e26458af00a1d81b03f9a3e960571dd3ad",
+      "bytes": 1988
+    },
+    {
+      "path": "data/vladimirskaya/catalog/labor.hh_stats.json",
+      "upstream_path": "regions/vladimirskaya/catalog/labor.hh_stats.json",
+      "sha256": "1c9c43567cd3e58c2aa01990c9e2c6308577b6edea5091a9bbc03ed409e26a41",
+      "bytes": 1606
+    },
+    {
+      "path": "data/vladimirskaya/catalog/labor.vacancies.json",
+      "upstream_path": "regions/vladimirskaya/catalog/labor.vacancies.json",
+      "sha256": "18b9da3b497d7ca7a7248526983ea96bb3fa4b88b6922d0aae1a1f26ef93af99",
+      "bytes": 3636
+    },
+    {
+      "path": "data/vladimirskaya/catalog/municipal.pmo.json",
+      "upstream_path": "regions/vladimirskaya/catalog/municipal.pmo.json",
+      "sha256": "8fe70bdc0a02ffaa1d369ae8629a92b492e6f28fa0234fa10d350b7bd61a4a1f",
+      "bytes": 1740
+    },
+    {
+      "path": "data/vladimirskaya/catalog/osm.boundary.json",
+      "upstream_path": "regions/vladimirskaya/catalog/osm.boundary.json",
+      "sha256": "4f6e14bc098650784a14a50967291e157d6d28a41ce6b7a3edfeea35fbd0c268",
+      "bytes": 1041
+    },
+    {
+      "path": "data/vladimirskaya/catalog/osm.objects.json",
+      "upstream_path": "regions/vladimirskaya/catalog/osm.objects.json",
+      "sha256": "6aa62123ea81afd7e390b783ba2434d32db8fa608a38134a8310aed7c60393e8",
+      "bytes": 2922
+    },
+    {
+      "path": "data/vladimirskaya/catalog/rosstat.market.json",
+      "upstream_path": "regions/vladimirskaya/catalog/rosstat.market.json",
+      "sha256": "85f67a2860b48982784b57c5e38f0f708764e87f73fc6fb540784986a5cb882f",
+      "bytes": 1927
+    },
+    {
+      "path": "data/vladimirskaya/catalog/rosstat.tables.json",
+      "upstream_path": "regions/vladimirskaya/catalog/rosstat.tables.json",
+      "sha256": "c1d7541291ba98122654f67376f416cdd7ff3c2a609d7954f5ddd63e9b8d45c0",
+      "bytes": 3082
+    },
+    {
+      "path": "data/vladimirskaya/catalog/index.md",
+      "upstream_path": "regions/vladimirskaya/catalog/index.md",
+      "sha256": "b15d097272d8b24142b7d880c941258ff3432ac4aa764f2d98037d5b25e737f5",
+      "bytes": 8667
+    },
+    {
+      "path": "data/vladimirskaya/analiz/обзор_показатели.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/обзор_показатели.csv",
+      "sha256": "edada4690426fcdc8603f1372f7fe94bb2b19eba275090f6c3a53d7b89248cb8",
+      "bytes": 1082
+    },
+    {
+      "path": "data/vladimirskaya/analiz/обзор_секторы.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/обзор_секторы.csv",
+      "sha256": "eef672bb3dbe9a9479eb1788478e0f89f2adbe1a865c90608e3dee4a4fce76a2",
+      "bytes": 136
+    },
+    {
+      "path": "data/vladimirskaya/analiz/вакансии_источники.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/вакансии_источники.csv",
+      "sha256": "04c73b692570a50ab2f108365fc1cea571f5e43b297b4ebb717c0da3bbdc738c",
+      "bytes": 292
+    },
+    {
+      "path": "data/vladimirskaya/analiz/вакансии_по_сферам.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/вакансии_по_сферам.csv",
+      "sha256": "4980280771df727c0946a54bbf3626522862352f262d0a44dd30adf5bf68c20c",
+      "bytes": 2566
+    },
+    {
+      "path": "data/vladimirskaya/analiz/вакансии_топ_профессий.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/вакансии_топ_профессий.csv",
+      "sha256": "579e340b9f886b02639d972c52b45667cff32a820bdac78fe924c03f2fb44fe3",
+      "bytes": 133070
+    },
+    {
+      "path": "data/vladimirskaya/analiz/рынок_труда_HH_динамика.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/рынок_труда_HH_динамика.csv",
+      "sha256": "72cf1268b9d5d354c3ab0ee9775f04b8c8c3460ce23f1773156e4ebf9b505643",
+      "bytes": 14504
+    },
+    {
+      "path": "data/vladimirskaya/analiz/финансы_ряды.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/финансы_ряды.csv",
+      "sha256": "b17532db26e5d383c890ea19a3bc6769f1049d33a13cf176c8185f39cf08e571",
+      "bytes": 922
+    },
+    {
+      "path": "data/vladimirskaya/analiz/финансы_Банк_России.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/финансы_Банк_России.csv",
+      "sha256": "c0a16102cf2236d7c4762474c960a5fcf4a5d75cd77659ed6e3dd13bb87fa450",
+      "bytes": 54321
+    },
+    {
+      "path": "data/vladimirskaya/analiz/финансы_бренды.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/финансы_бренды.csv",
+      "sha256": "c89e7e497ac7a1bfb9ced1725b90775f8ca548815419d9a2d0277f76394a8033",
+      "bytes": 1187
+    },
+    {
+      "path": "data/vladimirskaya/analiz/объекты_по_городам.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/объекты_по_городам.csv",
+      "sha256": "9e600d442f454de717126a057da2069912bd6ceff1b8e50c3e4f53ee0ed1dbf7",
+      "bytes": 1157
+    },
+    {
+      "path": "data/vladimirskaya/analiz/товары_сводка.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/товары_сводка.csv",
+      "sha256": "447cf472fe5711ff2656ae9e16299ea46cc4d7f5400216b479b20e48a651cbef",
+      "bytes": 1077
+    },
+    {
+      "path": "data/vladimirskaya/analiz/торговля_и_услуги_динамика.csv",
+      "upstream_path": "regions/vladimirskaya/analiz/торговля_и_услуги_динамика.csv",
+      "sha256": "b23d8f2aed76a7f956333bc09817d5146dbbc9e7875425b85202f298f873c513",
+      "bytes": 135469
+    },
+    {
+      "path": "provenance/README.md",
+      "upstream_path": "README.md",
+      "sha256": "04ac4a8a511e5ca2c79b0e5d96db9c00d3664a536c3fc35c4e1b841e4930260b",
+      "bytes": 18154
+    },
+    {
+      "path": "provenance/ОПИСАНИЕ_РАБОТЫ.md",
+      "upstream_path": "ОПИСАНИЕ_РАБОТЫ.md",
+      "sha256": "ae30e943a3bb8f598bd81273a843766bbcc13bb8031ca241d058dac285007bdc",
+      "bytes": 68585
+    },
+    {
+      "path": "provenance/Обзор_скриптов.md",
+      "upstream_path": "Обзор_скриптов.md",
+      "sha256": "9008603a0997a495e3bbe855d2ab5f71ecbb5de4c8015b8588f3002cb4ee18ab",
+      "bytes": 41059
+    },
+    {
+      "path": "provenance/scripts/metrics.py",
+      "upstream_path": "scripts/metrics.py",
+      "sha256": "8273c1a1bf61a1ae82fc75a41467c849695025049a65a4081bf266d94115e109",
+      "bytes": 7792
+    },
+    {
+      "path": "provenance/config/regions.json",
+      "upstream_path": "config/regions.json",
+      "sha256": "2e2598ac6e8f15359eab97d3a05873b4e8514eeaec147038a331081816ebacc1",
+      "bytes": 23247
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "labor.vacancies",
+ "schema": 1,
+ "title": "Вакансии региона с портала «Работа в России»",
+ "source": {
+  "name": "Портал «Работа в России» (trudvsem), открытые данные",
+  "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+  "license": "открытые данные",
+  "date": "2026-12-16"
+ },
+ "file": "regions/nizhegorodskaya/data/labor/vacancies.csv",
+ "raw_file": null,
+ "unit": "одна вакансия (одна публикация работодателя)",
+ "rows": 10140,
+ "size_mb": 5.97,
+ "why": "показывает заявленный спрос на труд: профессии, предлагаемые зарплаты, работодателей, географию — то, чего нет в статистике занятости",
+ "how": [
+  "parse_vacancies_trudvsem.py — страницы регионального API или фильтр официального CSV по коду субъекта, дедупликация по id"
+ ],
+ "fields": [
+  {
+   "name": "id",
+   "type": "str",
+   "desc": "идентификатор вакансии"
+  },
+  {
+   "name": "job_name",
+   "type": "str",
+   "desc": "название профессии"
+  },
+  {
+   "name": "salary_min",
+   "type": "str",
+   "desc": "зарплата от"
+  },
+  {
+   "name": "salary_max",
+   "type": "str",
+   "desc": "зарплата до"
+  },
+  {
+   "name": "company",
+   "type": "str",
+   "desc": "работодатель"
+  },
+  {
+   "name": "inn",
+   "type": "str",
+   "desc": "ИНН"
+  },
+  {
+   "name": "city",
+   "type": "str",
+   "desc": "город из адреса"
+  },
+  {
+   "name": "lat",
+   "type": "str",
+   "desc": "широта"
+  },
+  {
+   "name": "lng",
+   "type": "str",
+   "desc": "долгота"
+  },
+  {
+   "name": "creation_date",
+   "type": "str",
+   "desc": "дата публикации"
+  },
+  {
+   "name": "category",
+   "type": "str",
+   "desc": "сфера деятельности"
+  },
+  {
+   "name": "experience",
+   "type": "str",
+   "desc": "требуемый опыт"
+  },
+  {
+   "name": "education",
+   "type": "str",
+   "desc": "образование"
+  },
+  {
+   "name": "employment",
+   "type": "str",
+   "desc": "занятость"
+  },
+  {
+   "name": "schedule",
+   "type": "str",
+   "desc": "график"
+  }
+ ],
+ "coverage": {
+  "with_salary": 0.999,
+  "with_coords": 0.959
+ },
+ "quality": {
+  "rows_checked": 10140
+ },
+ "limitations": [
+  "готовность API-среза проверяется числом уникальных id и meta.total, список может меняться при сборе",
+  "вакансии — объявления портала; зарплатная метрика использует положительную нижнюю границу",
+  "часть объявлений — от кадровых агентств, а не от самих работодателей",
+  "Последняя попытка: повреждённых строк региона: 2"
+ ],
+ "uses": [
+  "labor.py"
+ ],
+ "built": "2026-12-18",
+ "availability": {
+  "status": "partial",
+  "checked_at": "2026-12-18T00:09:50.449163+00:00",
+  "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+  "reason": "повреждённых строк региона: 2",
+  "snapshot": {
+   "status": "partial",
+   "collected_at": "2026-12-18T00:09:50.449163+00:00",
+   "url": "https://opendata.trudvsem.ru/csv/vacancy_4.csv",
+   "rows": 10140,
+   "size_bytes": 5974981,
+   "expected": null,
+   "method": "official_csv",
+   "input_file": "D:\\экономика регионов\\shared\\trudvsem\\vacancy_4.csv",
+   "input_mtime_ns": 1797552476000000000,
+   "as_of": "2026-12-16"
+  },
+  "has_data": true
+ },
+ "status_file": "regions/nizhegorodskaya/data/labor/vacancies_status.json"
+}

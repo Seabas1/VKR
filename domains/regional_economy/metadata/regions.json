@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "buryatiya",
+    "name": "Республика Бурятия",
+    "district": "far-eastern-fed-district",
+    "district_title": "Дальневосточный",
+    "code2": 3,
+    "trudvsem_code": "0300000000000",
+    "rosstat_match": "Республика Бурятия",
+    "card_built": "2026-12-18",
+    "card": "data/buryatiya/region_card.json"
+  },
+  {
+    "slug": "moskovskaya",
+    "name": "Московская область",
+    "district": "central-fed-district",
+    "district_title": "Центральный",
+    "code2": 50,
+    "trudvsem_code": "5000000000000",
+    "rosstat_match": "Московская область",
+    "card_built": "2026-12-18",
+    "card": "data/moskovskaya/region_card.json"
+  },
+  {
+    "slug": "moskva",
+    "name": "Город Москва",
+    "district": "central-fed-district",
+    "district_title": "Центральный",
+    "code2": 77,
+    "trudvsem_code": "7700000000000",
+    "rosstat_match": "Москва",
+    "card_built": "2026-12-18",
+    "card": "data/moskva/region_card.json"
+  },
+  {
+    "slug": "nizhegorodskaya",
+    "name": "Нижегородская область",
+    "district": "volga-fed-district",
+    "district_title": "Приволжский",
+    "code2": 52,
+    "trudvsem_code": "5200000000000",
+    "rosstat_match": "Нижегородская область",
+    "card_built": "2026-12-18",
+    "card": "data/nizhegorodskaya/region_card.json"
+  },
+  {
+    "slug": "samarskaya",
+    "name": "Самарская область",
+    "district": "volga-fed-district",
+    "district_title": "Приволжский",
+    "code2": 63,
+    "trudvsem_code": "6300000000000",
+    "rosstat_match": "Самарская область",
+    "card_built": "2026-12-18",
+    "card": "data/samarskaya/region_card.json"
+  },
+  {
+    "slug": "sankt-peterburg",
+    "name": "Город Санкт-Петербург",
+    "district": "northwestern-fed-district",
+    "district_title": "Северо-Западный",
+    "code2": 78,
+    "trudvsem_code": "7800000000000",
+    "rosstat_match": "Санкт-Петербург",
+    "card_built": "2026-12-18",
+    "card": "data/sankt-peterburg/region_card.json"
+  },
+  {
+    "slug": "saratovskaya",
+    "name": "Саратовская область",
+    "district": "volga-fed-district",
+    "district_title": "Приволжский",
+    "code2": 64,
+    "trudvsem_code": "6400000000000",
+    "rosstat_match": "Саратовская область",
+    "card_built": "2026-12-18",
+    "card": "data/saratovskaya/region_card.json"
+  },
+  {
+    "slug": "tatarstan",
+    "name": "Республика Татарстан",
+    "district": "volga-fed-district",
+    "district_title": "Приволжский",
+    "code2": 16,
+    "trudvsem_code": "1600000000000",
+    "rosstat_match": "Республика Татарстан",
+    "card_built": "2026-12-18",
+    "card": "data/tatarstan/region_card.json"
+  },
+  {
+    "slug": "ulyanovskaya",
+    "name": "Ульяновская область",
+    "district": "volga-fed-district",
+    "district_title": "Приволжский",
+    "code2": 73,
+    "trudvsem_code": "7300000000000",
+    "rosstat_match": "Ульяновская область",
+    "card_built": "2026-12-18",
+    "card": "data/ulyanovskaya/region_card.json"
+  },
+  {
+    "slug": "vladimirskaya",
+    "name": "Владимирская область",
+    "district": "central-fed-district",
+    "district_title": "Центральный",
+    "code2": 33,
+    "trudvsem_code": "3300000000000",
+    "rosstat_match": "Владимирская область",
+    "card_built": "2026-12-18",
+    "card": "data/vladimirskaya/region_card.json"
+  }
+]

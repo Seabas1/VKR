@@ -1,0 +1,49 @@
+{
+  "domain": {
+    "id": "regional_economy",
+    "name": "Социально-экономические показатели регионов России",
+    "language": "ru",
+    "version": "2026-12-18",
+    "upstream": "https://github.com/Seabas1/The-regions-economy",
+    "authors_of_source": [
+      "Егор Князев",
+      "Алексей Косоруков"
+    ]
+  },
+  "categories": [
+    "labor"
+  ],
+  "input_sha256": {
+    "regions": "588230150dc4faa621b604b5095da36b294d3aaac18afc8ace0a06ed02b3d3e7",
+    "indicators": "538043453a7c9cc8813b192da6d27bc9d49d9c3cce70060f5fa0fcb8af325ea2",
+    "datasets": "3bcb48636179453a3207a285837bf788d9b4d27aabf5c9106a325965b520f192",
+    "sources": "9ae21ce9aefc2b1f14a300aceda8f68e56685f13b99c618019d6fe05e6bf2e8e",
+    "coverage": "59d81e07931e77c6dac1f62625216cfed894b650183e9629e4bc60e1cd448655",
+    "source_manifest": "34cd5957fd81b2c8ea96c2fb32483d88765e35068b5bb593fc93169ad4969df9"
+  },
+  "domain_config_sha256": "ec48961db7118e3ff1b3e35edcc1248dd5c75ec8e508f729c2e5ea8d1a612b04",
+  "plan_sha256": "9166bf4c4026f0fec60ba7f64622e951edcabaf78b8d961548d6b3de132f8c24",
+  "methodology_sha256": {
+    "documents/01_методика.md": "8f15ead666eefe5a04bfd47da7f80bdc30469d4a977e4c7e54b70d4a022d5b9e",
+    "documents/02_рынок_труда.md": "45e86b827dbed2f6a5a82169fae20256e3d32941173278ea4073fdc798a4864a"
+  },
+  "facts": 35170,
+  "documents": 3938,
+  "missing_values": {},
+  "facts_per_split": {
+    "train": 20517,
+    "validation": 7006,
+    "test": 7647
+  },
+  "documents_per_split": {
+    "train": 2304,
+    "validation": 782,
+    "test": 850,
+    "shared": 2
+  },
+  "output_sha256": {
+    "facts.jsonl": "66f0f223263eacdf39e39bb755a6bc0cfa285c63e9c2cf9a724d47c34e186f32",
+    "documents.jsonl": "77972827c63f6e4f7b203a3fc064f72fd51ee1b848af2e0b6e75acd228042bdc",
+    "splits.json": "98d9948dc0346c07b059da689586f5de5de83ce256f13c330dc4363ba4f6565d"
+  }
+}

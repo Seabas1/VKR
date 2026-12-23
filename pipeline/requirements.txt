@@ -1,0 +1,43 @@
+# Зависимости конвейера.
+#
+# torch ставится ОТДЕЛЬНО со своего индекса (см. scripts/setup_env.ps1):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#
+# ПРИМЕЧАНИЕ: проект ставится в режиме разработки с флагом --no-build-isolation,
+# иначе pip зависает на изоляции сборки:
+#   pip install -e . --no-build-isolation --no-deps
+
+# --- конфигурация и утилиты ---
+pyyaml>=6.0
+pydantic>=2.5
+numpy>=1.26
+tqdm>=4.66
+rich>=13.7
+python-dotenv>=1.0
+
+# --- работа с моделями ---
+transformers>=5.0
+datasets>=4.0
+accelerate>=1.0
+peft>=0.20
+bitsandbytes>=0.50
+trl>=1.10
+sentence-transformers>=6.0
+
+# --- поиск ---
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+
+# --- оценка и трекинг ---
+ragas>=0.4
+# КРИТИЧНО: ragas 0.4.x импортирует langchain_community.chat_models.vertexai,
+# который удалён в langchain-community 0.4. Без этого пина падает import ragas.
+langchain-community<0.4
+mlflow>=3.0
+optuna>=5.0
+
+# --- разработка ---
+pytest>=8.0
+pytest-cov>=5.0
+ruff>=0.6
+ipykernel>=6.29

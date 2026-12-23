@@ -1,0 +1,41 @@
+{
+  "corpus_manifest_sha256": "51e0a6f8eedde6632f513573ace49c4fbf2e1ed247ef3fdbdd4a8b9b9308d657",
+  "pilot_manifest_sha256": "a59b49eb0e9888f9c3d5a8d6fc6e63b8d19066dc16a01365f0b3a70958a349d8",
+  "seed": 2026,
+  "counts": {
+    "validation": 40,
+    "test": 120
+  },
+  "by_task": {
+    "validation": {
+      "salary_gap": 6,
+      "relative_change": 6,
+      "absent": 4,
+      "three_month_mean": 6,
+      "interpretation": 6,
+      "lookup": 4,
+      "comparison": 4,
+      "difference": 4
+    },
+    "test": {
+      "three_month_mean": 20,
+      "interpretation": 20,
+      "absent": 10,
+      "difference": 10,
+      "relative_change": 20,
+      "salary_gap": 20,
+      "lookup": 10,
+      "comparison": 10
+    }
+  },
+  "answerable": {
+    "validation": 36,
+    "test": 110
+  },
+  "review_status": "automatic",
+  "human_review_required_for_final_test": true,
+  "output_sha256": {
+    "validation.jsonl": "34a7c3b05fa64343b9cf35dcc9264979e1f7ac749451dbc4adb6427a36356768",
+    "test.jsonl": "69e5e16d4b3ebebd4eeaabe6c3a855bbda5736cdab0dd9c9460da6181fd05a42"
+  }
+}

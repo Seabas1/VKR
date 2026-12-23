@@ -1,0 +1,48 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "tokenizer_sha256": {
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+  },
+  "sft_manifest_sha256": "d7a78dce54cffbf86dba979017dbeb0c369bde96d87c849eab444403ff822f08",
+  "qa_manifest_sha256": "a59b49eb0e9888f9c3d5a8d6fc6e63b8d19066dc16a01365f0b3a70958a349d8",
+  "counts": {
+    "train": 500,
+    "validation": 50
+  },
+  "lengths": {
+    "train": {
+      "max": 1151,
+      "min": 426,
+      "mean": 596.612,
+      "max_completion": 86
+    },
+    "validation": {
+      "max": 1151,
+      "min": 432,
+      "mean": 629.64,
+      "max_completion": 78
+    }
+  },
+  "supervised_tokens": {
+    "train": 22356,
+    "validation": 2156
+  },
+  "exact_tokenization_and_loss_masks_verified": true,
+  "test_examples": 100,
+  "test_examples_in_sft": 0,
+  "environment": {
+    "torch": "2.6.0+cu124",
+    "bitsandbytes": "0.50.2",
+    "peft": "0.21.2",
+    "transformers": "5.21.0",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_memory_bytes": 4294443008
+  },
+  "optimizer_steps": 0,
+  "backward_passes": 0
+}
